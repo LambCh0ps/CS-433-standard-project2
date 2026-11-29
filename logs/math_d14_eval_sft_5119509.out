@@ -1,0 +1,25 @@
+Autodetected device type: cuda
+Model: sft:d14_math | official solver | config: {'num_samples': 1, 'temperature': 0.0, 'top_k': 50, 'max_new_tokens': 512, 'math_aggregation': 'first', 'code_selection': 'first'}
+Evaluating on 638 problems from data/val
+  [256/638] running accuracy 8.98% | 20s
+  [512/638] running accuracy 14.06% | 38s
+  [638/638] running accuracy 13.01% | 51s
+================================================================================
+              code/mbpp_easy:   1.10%  (n=91)
+            code/python_math:  27.00%  (n=200)
+             math/arithmetic:   9.00%  (n=200)
+             math/gsm8k_easy:   6.80%  (n=147)
+                 family code:  14.05%
+                 family math:   7.90%
+                 FINAL SCORE:  10.98
+--------------------------------------------------------------------------------
+      inference tokens: mean 266 / max 660 per problem (allowance 16,384; inference FLOPs, not charged: 8.96e+10 per problem)
+            C_pretrain: 2.941e+18 FLOPs ( 98.04% of budget)
+                 C_SFT: 2.390e+16 FLOPs (  0.80% of budget)
+                  C_RL: 0.000e+00 FLOPs (  0.00% of budget)
+               C_total: 2.965e+18 FLOPs ( 98.84% of budget B=3.0e+18)
+                status: OK, within budget
+     C_data (not in B): 0.000e+00 FLOPs declared for data selection
+Evaluation time: 51s
+Wrote results/axe1_math_sft_eval.json
+Wrote results/axe1_math_sft_outputs.jsonl

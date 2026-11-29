@@ -1,0 +1,16 @@
+2026-11-28 21:05:42,336 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 1
+2026-11-28 22:33:42,023 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /work/cs-433/faconsta/nanochat/base_checkpoints/d14_math/model_001000.pt
+2026-11-28 22:33:42,026 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /work/cs-433/faconsta/nanochat/base_checkpoints/d14_math/meta_001000.json
+2026-11-28 22:33:42,953 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /work/cs-433/faconsta/nanochat/base_checkpoints/d14_math/optim_001000_rank0.pt
+2026-11-28 23:59:37,195 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /work/cs-433/faconsta/nanochat/base_checkpoints/d14_math/model_002000.pt
+2026-11-28 23:59:37,196 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /work/cs-433/faconsta/nanochat/base_checkpoints/d14_math/meta_002000.json
+2026-11-28 23:59:38,144 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /work/cs-433/faconsta/nanochat/base_checkpoints/d14_math/optim_002000_rank0.pt
+2026-11-29 01:25:28,051 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /work/cs-433/faconsta/nanochat/base_checkpoints/d14_math/model_003000.pt
+2026-11-29 01:25:28,052 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /work/cs-433/faconsta/nanochat/base_checkpoints/d14_math/meta_003000.json
+2026-11-29 01:25:29,003 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /work/cs-433/faconsta/nanochat/base_checkpoints/d14_math/optim_003000_rank0.pt
+2026-11-29 02:50:40,575 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /work/cs-433/faconsta/nanochat/base_checkpoints/d14_math/model_004000.pt
+2026-11-29 02:50:40,585 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /work/cs-433/faconsta/nanochat/base_checkpoints/d14_math/meta_004000.json
+2026-11-29 02:50:41,562 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /work/cs-433/faconsta/nanochat/base_checkpoints/d14_math/optim_004000_rank0.pt
+2026-11-29 04:09:30,144 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /work/cs-433/faconsta/nanochat/base_checkpoints/d14_math/model_004923.pt
+2026-11-29 04:09:30,148 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /work/cs-433/faconsta/nanochat/base_checkpoints/d14_math/meta_004923.json
+2026-11-29 04:09:31,140 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /work/cs-433/faconsta/nanochat/base_checkpoints/d14_math/optim_004923_rank0.pt

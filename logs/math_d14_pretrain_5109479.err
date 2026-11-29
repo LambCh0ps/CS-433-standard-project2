@@ -1,0 +1,2 @@
+2026-11-28 13:55:15,388 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 1
+slurmstepd: error: *** JOB 5109479 ON kl009 CANCELLED AT 2026-11-28T19:54:18 DUE TO TIME LIMIT ***

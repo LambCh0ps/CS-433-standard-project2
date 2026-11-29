@@ -1,0 +1,3 @@
+2026-11-29 15:49:16,171 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 1
+2026-11-29 15:49:16,173 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /work/cs-433/faconsta/nanochat/chatsft_checkpoints/d14_math with step 40
+2026-11-29 15:49:19,555 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 14, 'n_head': 7, 'n_kv_head': 7, 'n_embd': 896, 'window_pattern': 'L'}

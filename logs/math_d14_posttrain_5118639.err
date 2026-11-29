@@ -1,0 +1,23 @@
+2026-11-29 14:49:56,379 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 1
+2026-11-29 14:49:56,382 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /work/cs-433/faconsta/nanochat/base_checkpoints/d14_math with step 4923
+2026-11-29 14:49:58,578 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 14, 'n_head': 7, 'n_kv_head': 7, 'n_embd': 896, 'window_pattern': 'L'}
+2026-11-29 14:50:02,378 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading optimizer state from /work/cs-433/faconsta/nanochat/base_checkpoints/d14_math/optim_004923_rank0.pt
+2026-11-29 14:55:27,895 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /work/cs-433/faconsta/nanochat/chatsft_checkpoints/d14_math/model_000040.pt
+2026-11-29 14:55:27,913 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /work/cs-433/faconsta/nanochat/chatsft_checkpoints/d14_math/meta_000040.json
+2026-11-29 14:55:28,950 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /work/cs-433/faconsta/nanochat/chatsft_checkpoints/d14_math/optim_000040_rank0.pt
+2026-11-29 14:55:35,148 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 1
+2026-11-29 14:55:35,148 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /work/cs-433/faconsta/nanochat/chatsft_checkpoints/d14_math with step 40
+2026-11-29 14:55:35,626 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 14, 'n_head': 7, 'n_kv_head': 7, 'n_embd': 896, 'window_pattern': 'L'}
+2026-11-29 15:03:28,207 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /work/cs-433/faconsta/nanochat/chatrl_checkpoints/d14_math/model_000100.pt
+2026-11-29 15:03:28,208 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /work/cs-433/faconsta/nanochat/chatrl_checkpoints/d14_math/meta_000100.json
+2026-11-29 15:10:30,373 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /work/cs-433/faconsta/nanochat/chatrl_checkpoints/d14_math/model_000200.pt
+2026-11-29 15:10:30,374 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /work/cs-433/faconsta/nanochat/chatrl_checkpoints/d14_math/meta_000200.json
+2026-11-29 15:17:21,804 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /work/cs-433/faconsta/nanochat/chatrl_checkpoints/d14_math/model_000300.pt
+2026-11-29 15:17:21,805 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /work/cs-433/faconsta/nanochat/chatrl_checkpoints/d14_math/meta_000300.json
+2026-11-29 15:24:13,911 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /work/cs-433/faconsta/nanochat/chatrl_checkpoints/d14_math/model_000400.pt
+2026-11-29 15:24:13,913 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /work/cs-433/faconsta/nanochat/chatrl_checkpoints/d14_math/meta_000400.json
+2026-11-29 15:29:43,975 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /work/cs-433/faconsta/nanochat/chatrl_checkpoints/d14_math/model_000480.pt
+2026-11-29 15:29:43,975 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /work/cs-433/faconsta/nanochat/chatrl_checkpoints/d14_math/meta_000480.json
+2026-11-29 15:30:01,143 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 1
+2026-11-29 15:30:01,144 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /work/cs-433/faconsta/nanochat/chatrl_checkpoints/d14_math with step 480
+2026-11-29 15:30:01,641 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 14, 'n_head': 7, 'n_kv_head': 7, 'n_embd': 896, 'window_pattern': 'L'}
