@@ -1,0 +1,11 @@
+{
+  "comment": "Tiny sweep to test scripts/sweep_isoflop.py end to end in a few minutes (CPU or GPU), on the data of runs/smoke_cpu.sh (run that first, with the same NANOCHAT_BASE_DIR). The scores are ~0: only the plumbing is tested.",
+  "name": "smoke",
+  "data_config": "configs/data/smoke.json",
+  "pretrain_mixture": "finemath:0.8,codeparrot:0.2",
+  "model": {"aspect_ratio": 64, "head_dim": 64, "max_seq_len": 256, "window_pattern": "L"},
+  "batch_size": 16,
+  "device_batch_size": 8,
+  "sft": {"mixture": "gsm8k:0.2,mbpp:1", "batch_size": 16},
+  "grid": {"2e13": [2, 4]}
+}

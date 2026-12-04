@@ -1,0 +1,17 @@
+{
+  "comment": "Iso-FLOP sweep v1: model size vs. pretraining tokens at fixed pretraining budgets, on the stand-in math+code mixture. Every run uses the same data and the same SFT recipe, so only the size changes. Run: python -m scripts.sweep_isoflop --config configs/sweeps/isoflop_v1.json --dry-run",
+  "name": "isoflop_v1",
+  "data_config": "configs/data/example_math_code.json",
+  "pretrain_mixture": "configs/mixtures/example_math_code.json",
+  "model": {"aspect_ratio": 64, "head_dim": 128, "max_seq_len": 1024, "window_pattern": "L"},
+  "device_batch_size": 32,
+  "sft": {
+    "mixture": "gsm8k:4,mbpp:8,tinygsm:0.1,smoltalk:1",
+    "batch_size": 512
+  },
+  "grid": {
+    "1e17": [4, 6, 8, 10],
+    "3e17": [6, 8, 10, 12],
+    "1e18": [8, 10, 12, 14]
+  }
+}
