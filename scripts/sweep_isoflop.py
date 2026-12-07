@@ -215,6 +215,8 @@ def collect(out_dir):
             continue
         with open(os.path.join(out_dir, name), "r", encoding="utf-8") as f:
             r = json.load(f)
+        if "plan" not in r or "eval" not in r: # not a sweep point (scaling_fit.json of scripts/fit_scaling.py)
+            continue
         p, ev = r["plan"], r["eval"]
         row = {k: p[k] for k in ("tag", "budget", "depth", "width", "scaling_params", "tokens", "tokens_per_param",
                                  "steps", "batch_size", "c_pretrain")}
