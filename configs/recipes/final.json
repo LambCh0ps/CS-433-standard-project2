@@ -1,0 +1,8 @@
+{
+  "comment": "The team's recipe, read by scripts/allocate_budget.py: edit the choices here, the pretraining steps follow. tinygsm:0.5 of this data config's 200K documents = 100K conversations.",
+  "data_config": "configs/data/example_math_code.json",
+  "model": {"depth": 14},
+  "pretrain": {"mixture": "fineweb:0.65,finemath:0.35", "batch_size": 512},
+  "sft": {"mixture": "gsm8k:4,tinygsm:0.5,smoltalk:1", "steps": 40, "batch_size": 512},
+  "rl": {"math_tokens": 4e7, "code_tokens": 0}
+}
