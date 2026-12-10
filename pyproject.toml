@@ -12,6 +12,7 @@ dependencies = [
     "pyarrow>=21.0.0",
     "requests>=2.31.0",
     "rustbpe>=0.1.0",
+    "setuptools>=84.2.1",
     "tiktoken>=0.11.0",
     "torch==2.9.1",
     "wandb>=0.21.3",

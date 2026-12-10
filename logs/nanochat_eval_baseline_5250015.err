@@ -1,0 +1,15 @@
+2026-12-09 18:44:21,315 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 1
+2026-12-09 18:44:21,318 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d12_baseline with step 25
+2026-12-09 18:44:23,012 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 12, 'n_head': 6, 'n_kv_head': 6, 'n_embd': 768, 'window_pattern': 'L'}
+2026-12-09 18:45:22,612 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 1
+2026-12-09 18:45:22,615 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d12_baseline with step 50
+2026-12-09 18:45:40,442 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 12, 'n_head': 6, 'n_kv_head': 6, 'n_embd': 768, 'window_pattern': 'L'}
+2026-12-09 18:47:11,149 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 1
+2026-12-09 18:47:11,151 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d12_baseline with step 75
+2026-12-09 18:47:12,604 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 12, 'n_head': 6, 'n_kv_head': 6, 'n_embd': 768, 'window_pattern': 'L'}
+2026-12-09 18:48:20,013 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 1
+2026-12-09 18:48:20,013 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d12_baseline with step 84
+2026-12-09 18:48:22,263 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 12, 'n_head': 6, 'n_kv_head': 6, 'n_embd': 768, 'window_pattern': 'L'}
+2026-12-09 18:49:08,399 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 1
+2026-12-09 18:49:08,403 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from submission_baseline/policy with step 84
+2026-12-09 18:49:09,684 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 12, 'n_head': 6, 'n_kv_head': 6, 'n_embd': 768, 'window_pattern': 'L'}

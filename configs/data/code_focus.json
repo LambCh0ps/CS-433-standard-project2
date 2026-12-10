@@ -1,0 +1,16 @@
+{
+  "comment": "Code-focused recipe. Build with: python -m scripts.prepare_data --config configs/data/code_focus.json. Use with configs/mixtures/code_focus.json and runs/code_focus.sh.",
+  "pretrain": {
+    "fineweb": {"registry": "fineweb", "num_shards": 4},
+    "finemath": {"registry": "finemath", "num_shards": 8},
+    "codeparrot_q": {"registry": "codeparrot", "num_shards": 10, "filter": "my_filters:python_quality",
+                     "notes": "rule-based quality filter (no autogen, contains def, sane line lengths, alpha fraction); free"}
+  },
+  "sft": {
+    "gsm8k": {"registry": "gsm8k"},
+    "mbpp": {"registry": "mbpp"},
+    "tinygsm": {"registry": "tinygsm", "max_docs": 150000},
+    "magicoder": {"registry": "magicoder"},
+    "smoltalk": {"registry": "smoltalk", "max_docs": 15000}
+  }
+}

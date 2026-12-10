@@ -1,0 +1,67 @@
+Resolved 152 packages in 18ms
+Checked 93 packages in 58ms
+2026-12-10 00:17:30,458 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 4
+2026-12-10 00:17:30,461 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /home/nstaehel/.cache/nanochat/base_checkpoints/d14_code with step 4482
+2026-12-10 00:17:34,201 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 14, 'n_head': 7, 'n_kv_head': 7, 'n_embd': 896, 'window_pattern': 'L'}
+2026-12-10 00:17:37,747 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading optimizer state from /home/nstaehel/.cache/nanochat/base_checkpoints/d14_code/optim_004482_rank0.pt
+2026-12-10 00:19:25,988 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code/optim_000025_rank1.pt
+2026-12-10 00:19:25,988 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code/optim_000025_rank3.pt
+2026-12-10 00:19:25,988 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code/optim_000025_rank2.pt
+2026-12-10 00:19:26,506 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code/model_000025.pt
+2026-12-10 00:19:26,510 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code/meta_000025.json
+2026-12-10 00:19:26,775 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code/optim_000025_rank0.pt
+2026-12-10 00:20:02,428 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code/optim_000050_rank1.pt
+2026-12-10 00:20:02,437 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code/optim_000050_rank3.pt
+2026-12-10 00:20:02,464 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code/optim_000050_rank2.pt
+2026-12-10 00:20:02,997 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code/model_000050.pt
+2026-12-10 00:20:02,999 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code/meta_000050.json
+2026-12-10 00:20:03,254 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code/optim_000050_rank0.pt
+2026-12-10 00:20:38,950 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code/optim_000075_rank1.pt
+2026-12-10 00:20:38,953 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code/optim_000075_rank2.pt
+2026-12-10 00:20:38,959 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code/optim_000075_rank3.pt
+2026-12-10 00:20:39,547 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code/model_000075.pt
+2026-12-10 00:20:39,548 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code/meta_000075.json
+2026-12-10 00:20:39,788 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code/optim_000075_rank0.pt
+2026-12-10 00:21:15,499 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code/optim_000100_rank3.pt
+2026-12-10 00:21:15,520 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code/optim_000100_rank1.pt
+2026-12-10 00:21:15,539 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code/optim_000100_rank2.pt
+2026-12-10 00:21:16,093 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code/model_000100.pt
+2026-12-10 00:21:16,096 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code/meta_000100.json
+2026-12-10 00:21:16,361 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code/optim_000100_rank0.pt
+2026-12-10 00:21:52,168 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code/optim_000125_rank2.pt
+2026-12-10 00:21:52,174 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code/optim_000125_rank1.pt
+2026-12-10 00:21:52,222 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code/optim_000125_rank3.pt
+2026-12-10 00:21:52,727 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code/model_000125.pt
+2026-12-10 00:21:52,728 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code/meta_000125.json
+2026-12-10 00:21:52,972 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code/optim_000125_rank0.pt
+2026-12-10 00:22:43,578 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code/optim_000150_rank2.pt
+2026-12-10 00:22:43,582 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code/optim_000150_rank1.pt
+2026-12-10 00:22:43,614 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code/optim_000150_rank3.pt
+2026-12-10 00:22:44,090 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code/model_000150.pt
+2026-12-10 00:22:44,092 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code/meta_000150.json
+2026-12-10 00:22:44,350 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code/optim_000150_rank0.pt
+2026-12-10 00:22:56,217 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 4
+2026-12-10 00:22:56,217 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code with step 150
+2026-12-10 00:22:56,880 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 14, 'n_head': 7, 'n_kv_head': 7, 'n_embd': 896, 'window_pattern': 'L'}
+2026-12-10 00:23:20,370 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 4
+2026-12-10 00:23:20,371 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code with step 150
+2026-12-10 00:23:20,817 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 14, 'n_head': 7, 'n_kv_head': 7, 'n_embd': 896, 'window_pattern': 'L'}
+2026-12-10 00:34:24,115 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code/model_000100.pt
+2026-12-10 00:34:24,148 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code/meta_000100.json
+2026-12-10 00:43:42,099 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code/model_000200.pt
+2026-12-10 00:43:42,100 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code/meta_000200.json
+2026-12-10 00:53:08,065 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code/model_000300.pt
+2026-12-10 00:53:08,066 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code/meta_000300.json
+2026-12-10 01:02:46,711 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code/model_000400.pt
+2026-12-10 01:02:46,712 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code/meta_000400.json
+2026-12-10 01:12:53,513 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code/model_000500.pt
+2026-12-10 01:12:53,525 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code/meta_000500.json
+2026-12-10 01:22:47,919 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code/model_000600.pt
+2026-12-10 01:22:47,920 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code/meta_000600.json
+2026-12-10 01:32:51,904 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code/model_000700.pt
+2026-12-10 01:32:51,905 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code/meta_000700.json
+2026-12-10 01:34:32,472 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code/model_000717.pt
+2026-12-10 01:34:32,478 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code/meta_000717.json
+2026-12-10 01:34:58,870 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 4
+2026-12-10 01:34:58,871 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code with step 717
+2026-12-10 01:34:59,387 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 14, 'n_head': 7, 'n_kv_head': 7, 'n_embd': 896, 'window_pattern': 'L'}

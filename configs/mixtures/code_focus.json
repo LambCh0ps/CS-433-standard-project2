@@ -1,0 +1,8 @@
+{
+  "comment": "Code-focused pretraining mixture (token proportions). Sources built by configs/data/code_focus.json.",
+  "sources": {
+    "fineweb": 0.40,
+    "codeparrot_q": 0.35,
+    "finemath": 0.25
+  }
+}

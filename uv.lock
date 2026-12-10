@@ -3,16 +3,16 @@ revision = 3
 requires-python = ">=3.10"
 resolution-markers = [
     "python_full_version >= '3.12' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version == '3.11.*' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version < '3.11' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version >= '3.12' and sys_platform != 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version == '3.11.*' and sys_platform != 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version < '3.11' and sys_platform != 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version >= '3.12' and sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version == '3.11.*' and sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version < '3.11' and sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version >= '3.12' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version == '3.11.*' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version == '3.11.*' and sys_platform != 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version == '3.11.*' and sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version == '3.11.*' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version < '3.11' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version < '3.11' and sys_platform != 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version < '3.11' and sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version < '3.11' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
 ]
 conflicts = [[
@@ -704,6 +704,7 @@ dependencies = [
     { name = "pyarrow", version = "26.0.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11' or (extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu')" },
     { name = "requests" },
     { name = "rustbpe" },
+    { name = "setuptools" },
     { name = "tiktoken" },
     { name = "torch", version = "2.9.1", source = { registry = "https://download.pytorch.org/whl/cpu" }, marker = "(sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu') or (extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu')" },
     { name = "torch", version = "2.9.1", source = { registry = "https://pypi.org/simple" }, marker = "(extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu') or (extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu')" },
@@ -739,6 +740,7 @@ requires-dist = [
     { name = "pyarrow", specifier = ">=21.0.0" },
     { name = "requests", specifier = ">=2.31.0" },
     { name = "rustbpe", specifier = ">=0.1.0" },
+    { name = "setuptools", specifier = ">=84.2.1" },
     { name = "setuptools", marker = "extra == 'cpu'", specifier = ">=65.0.0" },
     { name = "tiktoken", specifier = ">=0.11.0" },
     { name = "torch", specifier = "==2.9.1" },
@@ -852,12 +854,12 @@ version = "2.9.0"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
     "python_full_version >= '3.12' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version == '3.11.*' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version >= '3.12' and sys_platform != 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version == '3.11.*' and sys_platform != 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version >= '3.12' and sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version == '3.11.*' and sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version >= '3.12' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version == '3.11.*' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version == '3.11.*' and sys_platform != 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version == '3.11.*' and sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version == '3.11.*' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/ef/4a/50822184bd67cc6493f0fb6a880749158fcd31ab3fa07409acfd91f9fc85/dnspython-2.9.0.tar.gz", hash = "sha256:b44dc6b18f07a8b1c56676a19fbfdb5209415b046a9cece286baafa87ff3f7f1", size = 423560, upload-time = "2026-10-09T00:07:24.352Z" }
@@ -921,12 +923,12 @@ version = "4.2.4"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
     "python_full_version >= '3.12' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version == '3.11.*' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version >= '3.12' and sys_platform != 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version == '3.11.*' and sys_platform != 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version >= '3.12' and sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version == '3.11.*' and sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version >= '3.12' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version == '3.11.*' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version == '3.11.*' and sys_platform != 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version == '3.11.*' and sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version == '3.11.*' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/d8/28/3893324bcadf8f89b1616637468d766af3f625008c0735bf704fdfa86617/filelock-4.2.4.tar.gz", hash = "sha256:c6d8663535e1650ee430507b4ffbac7b464dd64b7647ea0112a9f406499d163d", size = 652444, upload-time = "2026-10-19T01:57:51.001Z" }
@@ -1019,12 +1021,12 @@ version = "4.67.0"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
     "python_full_version >= '3.12' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version == '3.11.*' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version >= '3.12' and sys_platform != 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version == '3.11.*' and sys_platform != 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version >= '3.12' and sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version == '3.11.*' and sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version >= '3.12' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version == '3.11.*' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version == '3.11.*' and sys_platform != 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version == '3.11.*' and sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version == '3.11.*' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/94/36/102e180f8f5dbaee88b26595b01ca8aa80bf4e62128d9aa94265b3996c96/fonttools-4.67.0.tar.gz", hash = "sha256:3cb57e6600ca77c0b1729cf8adc23bc0652633a37f18cfa934d9c7bc3de25519", size = 3750028, upload-time = "2026-10-14T13:20:28.294Z" }
@@ -1180,12 +1182,12 @@ version = "2.16.0"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
     "python_full_version >= '3.12' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version == '3.11.*' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version >= '3.12' and sys_platform != 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version == '3.11.*' and sys_platform != 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version >= '3.12' and sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version == '3.11.*' and sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version >= '3.12' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version == '3.11.*' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version == '3.11.*' and sys_platform != 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version == '3.11.*' and sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version == '3.11.*' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
 ]
 dependencies = [
@@ -1240,12 +1242,12 @@ version = "2.16.0"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
     "python_full_version >= '3.12' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version == '3.11.*' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version >= '3.12' and sys_platform != 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version == '3.11.*' and sys_platform != 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version >= '3.12' and sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version == '3.11.*' and sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version >= '3.12' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version == '3.11.*' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version == '3.11.*' and sys_platform != 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version == '3.11.*' and sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version == '3.11.*' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
 ]
 dependencies = [
@@ -1359,12 +1361,12 @@ version = "7.4.0"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
     "python_full_version >= '3.12' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version == '3.11.*' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version >= '3.12' and sys_platform != 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version == '3.11.*' and sys_platform != 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version >= '3.12' and sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version == '3.11.*' and sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version >= '3.12' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version == '3.11.*' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version == '3.11.*' and sys_platform != 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version == '3.11.*' and sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version == '3.11.*' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
 ]
 dependencies = [
@@ -1420,12 +1422,12 @@ version = "9.17.1"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
     "python_full_version >= '3.12' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version == '3.11.*' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version >= '3.12' and sys_platform != 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version == '3.11.*' and sys_platform != 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version >= '3.12' and sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version == '3.11.*' and sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version >= '3.12' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version == '3.11.*' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version == '3.11.*' and sys_platform != 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version == '3.11.*' and sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version == '3.11.*' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
 ]
 dependencies = [
@@ -1948,12 +1950,12 @@ version = "3.11.2"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
     "python_full_version >= '3.12' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version == '3.11.*' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version >= '3.12' and sys_platform != 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version == '3.11.*' and sys_platform != 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version >= '3.12' and sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version == '3.11.*' and sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version >= '3.12' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version == '3.11.*' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version == '3.11.*' and sys_platform != 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version == '3.11.*' and sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version == '3.11.*' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
 ]
 dependencies = [
@@ -2386,7 +2388,7 @@ name = "nvidia-cudnn-cu12"
 version = "9.10.2.21"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "nvidia-cublas-cu12", marker = "extra == 'extra-25-cs433-compute-limited-llm-gpu'" },
+    { name = "nvidia-cublas-cu12", marker = "extra == 'extra-25-cs433-compute-limited-llm-gpu' or extra != 'extra-25-cs433-compute-limited-llm-cpu'" },
 ]
 wheels = [
     { url = "https://files.pythonhosted.org/packages/fa/41/e79269ce215c857c935fd86bcfe91a451a584dfc27f1e068f568b9ad1ab7/nvidia_cudnn_cu12-9.10.2.21-py3-none-manylinux_2_27_aarch64.whl", hash = "sha256:c9132cc3f8958447b4910a1720036d9eff5928cc3179b0a51fb6d167c6cc87d8", size = 705026878, upload-time = "2025-06-06T21:52:51.348Z" },
@@ -2399,7 +2401,7 @@ name = "nvidia-cufft-cu12"
 version = "11.3.3.83"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "nvidia-nvjitlink-cu12", marker = "extra == 'extra-25-cs433-compute-limited-llm-gpu'" },
+    { name = "nvidia-nvjitlink-cu12", marker = "extra == 'extra-25-cs433-compute-limited-llm-gpu' or extra != 'extra-25-cs433-compute-limited-llm-cpu'" },
 ]
 wheels = [
     { url = "https://files.pythonhosted.org/packages/60/bc/7771846d3a0272026c416fbb7e5f4c1f146d6d80704534d0b187dd6f4800/nvidia_cufft_cu12-11.3.3.83-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:848ef7224d6305cdb2a4df928759dca7b1201874787083b6e7550dd6765ce69a", size = 193109211, upload-time = "2025-03-07T01:44:56.873Z" },
@@ -2431,9 +2433,9 @@ name = "nvidia-cusolver-cu12"
 version = "11.7.3.90"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "nvidia-cublas-cu12", marker = "extra == 'extra-25-cs433-compute-limited-llm-gpu'" },
-    { name = "nvidia-cusparse-cu12", marker = "extra == 'extra-25-cs433-compute-limited-llm-gpu'" },
-    { name = "nvidia-nvjitlink-cu12", marker = "extra == 'extra-25-cs433-compute-limited-llm-gpu'" },
+    { name = "nvidia-cublas-cu12", marker = "extra == 'extra-25-cs433-compute-limited-llm-gpu' or extra != 'extra-25-cs433-compute-limited-llm-cpu'" },
+    { name = "nvidia-cusparse-cu12", marker = "extra == 'extra-25-cs433-compute-limited-llm-gpu' or extra != 'extra-25-cs433-compute-limited-llm-cpu'" },
+    { name = "nvidia-nvjitlink-cu12", marker = "extra == 'extra-25-cs433-compute-limited-llm-gpu' or extra != 'extra-25-cs433-compute-limited-llm-cpu'" },
 ]
 wheels = [
     { url = "https://files.pythonhosted.org/packages/c8/32/f7cd6ce8a7690544d084ea21c26e910a97e077c9b7f07bf5de623ee19981/nvidia_cusolver_cu12-11.7.3.90-py3-none-manylinux_2_27_aarch64.whl", hash = "sha256:db9ed69dbef9715071232caa9b69c52ac7de3a95773c2db65bdba85916e4e5c0", size = 267229841, upload-time = "2025-03-07T01:46:54.356Z" },
@@ -2446,7 +2448,7 @@ name = "nvidia-cusparse-cu12"
 version = "12.5.8.93"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "nvidia-nvjitlink-cu12", marker = "extra == 'extra-25-cs433-compute-limited-llm-gpu'" },
+    { name = "nvidia-nvjitlink-cu12", marker = "extra == 'extra-25-cs433-compute-limited-llm-gpu' or extra != 'extra-25-cs433-compute-limited-llm-cpu'" },
 ]
 wheels = [
     { url = "https://files.pythonhosted.org/packages/bc/f7/cd777c4109681367721b00a106f491e0d0d15cfa1fd59672ce580ce42a97/nvidia_cusparse_cu12-12.5.8.93-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:9b6c161cb130be1a07a27ea6923df8141f3c295852f4b260c65f18f3e0a091dc", size = 288117129, upload-time = "2025-03-07T01:47:40.407Z" },
@@ -2750,12 +2752,12 @@ version = "13.0.0"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
     "python_full_version >= '3.12' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version == '3.11.*' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version >= '3.12' and sys_platform != 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version == '3.11.*' and sys_platform != 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version >= '3.12' and sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version == '3.11.*' and sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version >= '3.12' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version == '3.11.*' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version == '3.11.*' and sys_platform != 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version == '3.11.*' and sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version == '3.11.*' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/ce/a4/9cc30690a394a8305e8be4c9036aa16d0dfddadd09079860b582f562496d/pillow-13.0.0.tar.gz", hash = "sha256:cdcd1ba258178f7356d74170c9a81ba4eab6a5d55748bc402a5a2a6fe6be3510", size = 47058631, upload-time = "2026-10-16T22:18:09.718Z" }
@@ -2865,12 +2867,12 @@ version = "4.13.5"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
     "python_full_version >= '3.12' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version == '3.11.*' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version >= '3.12' and sys_platform != 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version == '3.11.*' and sys_platform != 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version >= '3.12' and sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version == '3.11.*' and sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version >= '3.12' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version == '3.11.*' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version == '3.11.*' and sys_platform != 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version == '3.11.*' and sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version == '3.11.*' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/58/e6/d0abbb256b44e6a05748c6942511ff67db8dbb068de0c35b24bf1b395b09/platformdirs-4.13.5.tar.gz", hash = "sha256:05831adf87d392760f4b5c3a0a95579ab5a10b18b9b9bd43680dcb47544788a0", size = 62362, upload-time = "2026-10-19T01:02:11.778Z" }
@@ -3013,12 +3015,12 @@ version = "26.0.0"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
     "python_full_version >= '3.12' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version == '3.11.*' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version >= '3.12' and sys_platform != 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version == '3.11.*' and sys_platform != 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version >= '3.12' and sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version == '3.11.*' and sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version >= '3.12' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version == '3.11.*' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version == '3.11.*' and sys_platform != 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version == '3.11.*' and sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version == '3.11.*' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/ec/34/17c34cb38e5d940e38f0f0d9fdfa0e8a506676409ea9b85aff7e3079f831/pyarrow-26.0.0.tar.gz", hash = "sha256:0cccd36e00ea3afeb52ded61f2721ce71f604853d70c45365c58324eb773d6ae", size = 1239433, upload-time = "2026-10-09T08:26:25.315Z" }
@@ -3095,12 +3097,12 @@ version = "3.12"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
     "python_full_version >= '3.12' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version == '3.11.*' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version >= '3.12' and sys_platform != 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version == '3.11.*' and sys_platform != 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version >= '3.12' and sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version == '3.11.*' and sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version >= '3.12' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version == '3.11.*' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version == '3.11.*' and sys_platform != 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version == '3.11.*' and sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version == '3.11.*' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/cb/27/eeb9f307bf07060f3d9f9aa0fb8c15b01bdfded0a941e4b2719c7f94cacd/pycparser-3.12.tar.gz", hash = "sha256:f03387877eab82ce01bbdfd0ba7252ee55a90b1c708d5129e2ce915475cf1db6", size = 158785, upload-time = "2026-10-22T13:40:03.56Z" }
@@ -4005,8 +4007,24 @@ dependencies = [
     { name = "networkx", version = "3.4.2", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version < '3.11' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu') or (extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu')" },
     { name = "networkx", version = "3.6.1", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version == '3.11.*' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu') or (extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu')" },
     { name = "networkx", version = "3.7", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version >= '3.12' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu') or (extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu')" },
+    { name = "nvidia-cublas-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu') or (extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu')" },
+    { name = "nvidia-cuda-cupti-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu') or (extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu')" },
+    { name = "nvidia-cuda-nvrtc-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu') or (extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu')" },
+    { name = "nvidia-cuda-runtime-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu') or (extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu')" },
+    { name = "nvidia-cudnn-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu') or (extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu')" },
+    { name = "nvidia-cufft-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu') or (extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu')" },
+    { name = "nvidia-cufile-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu') or (extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu')" },
+    { name = "nvidia-curand-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu') or (extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu')" },
+    { name = "nvidia-cusolver-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu') or (extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu')" },
+    { name = "nvidia-cusparse-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu') or (extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu')" },
+    { name = "nvidia-cusparselt-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu') or (extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu')" },
+    { name = "nvidia-nccl-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu') or (extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu')" },
+    { name = "nvidia-nvjitlink-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu') or (extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu')" },
+    { name = "nvidia-nvshmem-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu') or (extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu')" },
+    { name = "nvidia-nvtx-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu') or (extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu')" },
     { name = "setuptools", marker = "(python_full_version >= '3.12' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu') or (extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu')" },
     { name = "sympy", marker = "(extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu') or (extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu')" },
+    { name = "triton", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu') or (extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu')" },
     { name = "typing-extensions", marker = "(extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu') or (extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu')" },
 ]
 wheels = [
@@ -4178,12 +4196,12 @@ version = "6.6"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
     "python_full_version >= '3.12' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version == '3.11.*' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version >= '3.12' and sys_platform != 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version == '3.11.*' and sys_platform != 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version >= '3.12' and sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
-    "python_full_version == '3.11.*' and sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version >= '3.12' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version == '3.11.*' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra == 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version == '3.11.*' and sys_platform != 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
+    "python_full_version == '3.11.*' and sys_platform == 'darwin' and extra == 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
     "python_full_version == '3.11.*' and extra != 'extra-25-cs433-compute-limited-llm-cpu' and extra != 'extra-25-cs433-compute-limited-llm-gpu'",
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/d0/02/5f549b1ad5da6267ed1e1fac2eef69257b1979cc812497002499b7895ff9/tornado-6.6.tar.gz", hash = "sha256:34c4aa916d7f2b2d5cadee2c6850f5a4a7f3d688cbf58399ea9bd3057af4abd5", size = 617998, upload-time = "2026-10-21T15:31:04.733Z" }

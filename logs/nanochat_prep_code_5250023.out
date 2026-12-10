@@ -1,0 +1,95 @@
+=== pretrain source 'fineweb': {'registry': 'fineweb', 'num_shards': 4}
+[fineweb] already built (fingerprint 3ffcc40e161c), skipping
+=== pretrain source 'finemath': {'registry': 'finemath', 'num_shards': 8}
+Downloaded 00003.parquet
+Downloaded 00007.parquet
+Downloaded 00001.parquet
+Downloaded 00005.parquet
+Downloaded 00004.parquet
+Downloaded 00000.parquet
+Downloaded 00006.parquet
+Downloaded 00002.parquet
+[finemath] part 1/8: 104,680 unique documents, 0 contaminated
+[finemath] part 2/8: 104,680 unique documents, 1 contaminated
+[finemath] part 3/8: 104,680 unique documents, 1 contaminated
+[finemath] part 4/8: 104,680 unique documents, 0 contaminated
+[finemath] part 5/8: 104,680 unique documents, 0 contaminated
+[finemath] part 6/8: 104,680 unique documents, 1 contaminated
+[finemath] part 7/8: 104,680 unique documents, 2 contaminated
+[finemath] part 8/8: 104,680 unique documents, 2 contaminated
+[finemath] built: {'raw': 837440, 'empty': 0, 'filtered': 0, 'duplicates': 0, 'contaminated': 7, 'train': 835433, 'val': 2000} -> /home/nstaehel/.cache/nanochat/data/finemath (fingerprint 5f89612bf9f8)
+=== pretrain source 'codeparrot_q': {'registry': 'codeparrot', 'num_shards': 10, 'filter': 'my_filters:python_quality', 'notes': 'rule-based quality filter (no autogen, contains def, sane line lengths, alpha fraction); free'}
+Downloaded 00009.parquet
+Downloaded 00008.parquet
+Downloaded 00005.parquet
+Downloaded 00007.parquet
+Downloaded 00002.parquet
+Downloaded 00001.parquet
+Downloaded 00000.parquet
+Downloaded 00003.parquet
+Downloaded 00006.parquet
+Downloaded 00004.parquet
+[codeparrot_q] part 1/10: 42,335 unique documents, 0 contaminated
+[codeparrot_q] part 2/10: 41,132 unique documents, 0 contaminated
+[codeparrot_q] part 3/10: 39,983 unique documents, 0 contaminated
+[codeparrot_q] part 4/10: 41,464 unique documents, 0 contaminated
+[codeparrot_q] part 5/10: 39,762 unique documents, 0 contaminated
+[codeparrot_q] part 6/10: 41,233 unique documents, 0 contaminated
+[codeparrot_q] part 7/10: 40,573 unique documents, 0 contaminated
+[codeparrot_q] part 8/10: 40,785 unique documents, 0 contaminated
+[codeparrot_q] part 9/10: 40,189 unique documents, 0 contaminated
+[codeparrot_q] part 10/10: 35,149 unique documents, 0 contaminated
+[codeparrot_q] built: {'raw': 477028, 'empty': 0, 'filtered': 70302, 'duplicates': 4121, 'contaminated': 0, 'train': 400605, 'val': 2000} -> /home/nstaehel/.cache/nanochat/data/codeparrot_q (fingerprint a2db56ba66db)
+=== sft source 'gsm8k': {'registry': 'gsm8k'}
+[gsm8k] already built (fingerprint 041b5f20507a), skipping
+=== sft source 'mbpp': {'registry': 'mbpp'}
+[mbpp] already built (fingerprint b141a30b4cec), skipping
+=== sft source 'tinygsm': {'registry': 'tinygsm', 'max_docs': 150000}
+[tinygsm] spec, pipeline or evaluation suite changed: rebuilding
+[tinygsm] part 1/1: 679,633 unique documents, 1 contaminated
+[tinygsm] built: {'raw': 696830, 'empty': 0, 'filtered': 0, 'duplicates': 17197, 'contaminated': 1, 'train': 150000, 'val': 500} -> /home/nstaehel/.cache/nanochat/data/sft/tinygsm (fingerprint 6d945ac221c7)
+=== sft source 'magicoder': {'registry': 'magicoder'}
+Downloading https://huggingface.co/api/datasets/ise-uiuc/Magicoder-OSS-Instruct-75K/parquet/default/train/0.parquet ...
+[magicoder] part 1/1: 38,284 unique documents, 0 contaminated
+[magicoder] built: {'raw': 38284, 'empty': 0, 'filtered': 0, 'duplicates': 0, 'contaminated': 0, 'train': 37784, 'val': 500} -> /home/nstaehel/.cache/nanochat/data/sft/magicoder (fingerprint bd343186f6f0)
+=== sft source 'smoltalk': {'registry': 'smoltalk', 'max_docs': 15000}
+[smoltalk] spec, pipeline or evaluation suite changed: rebuilding
+[smoltalk] part 1/1: 460,212 unique documents, 5 contaminated
+[smoltalk] built: {'raw': 460341, 'empty': 0, 'filtered': 0, 'duplicates': 129, 'contaminated': 5, 'train': 15000, 'val': 500} -> /home/nstaehel/.cache/nanochat/data/sft/smoltalk (fingerprint af4ab481d1af)
+
+Summary:
+  pretrain            fineweb: train 4,182,360 | val 2,000 | duplicates 4,070 | contaminated 0 | fingerprint 3ffcc40e161c
+  pretrain           finemath: train 835,433 | val 2,000 | duplicates 0 | contaminated 7 | fingerprint 5f89612bf9f8
+  pretrain       codeparrot_q: train 400,605 | val 2,000 | duplicates 4,121 | contaminated 0 | fingerprint a2db56ba66db
+       sft              gsm8k: train 7,100 | val 373 | duplicates 0 | contaminated 0 | fingerprint 041b5f20507a
+       sft               mbpp: train 446 | val 23 | duplicates 0 | contaminated 5 | fingerprint b141a30b4cec
+       sft            tinygsm: train 150,000 | val 500 | duplicates 17,197 | contaminated 1 | fingerprint 6d945ac221c7
+       sft          magicoder: train 37,784 | val 500 | duplicates 0 | contaminated 0 | fingerprint bd343186f6f0
+       sft           smoltalk: train 15,000 | val 500 | duplicates 129 | contaminated 5 | fingerprint af4ab481d1af
+=== rl source 'gsm8k': {'registry': 'gsm8k'}
+[gsm8k] part 1/1: 7,471 unique documents, 0 contaminated
+[gsm8k] built: {'raw': 7473, 'empty': 0, 'filtered': 0, 'duplicates': 0, 'contaminated': 2, 'train': 7098, 'val': 373} -> /home/nstaehel/.cache/nanochat/data/rl/gsm8k (fingerprint e03f6abf66c5)
+=== rl source 'tinygsm': {'registry': 'tinygsm', 'max_docs': 50000}
+[tinygsm] part 1/1: 679,578 unique documents, 0 contaminated
+[tinygsm] built: {'raw': 696830, 'empty': 0, 'filtered': 0, 'duplicates': 17197, 'contaminated': 55, 'train': 50000, 'val': 500} -> /home/nstaehel/.cache/nanochat/data/rl/tinygsm (fingerprint 063b14ebd412)
+=== rl source 'mbpp': {'registry': 'mbpp'}
+[mbpp] part 1/1: 442 unique documents, 0 contaminated
+[mbpp] built: {'raw': 474, 'empty': 0, 'filtered': 0, 'duplicates': 0, 'contaminated': 32, 'train': 420, 'val': 22} -> /home/nstaehel/.cache/nanochat/data/rl/mbpp (fingerprint 8261ef1acc2f)
+
+Summary:
+        rl              gsm8k: train 7,098 | val 373 | duplicates 0 | contaminated 2 | fingerprint e03f6abf66c5
+        rl            tinygsm: train 50,000 | val 500 | duplicates 17,197 | contaminated 55 | fingerprint 063b14ebd412
+        rl               mbpp: train 420 | val 22 | duplicates 0 | contaminated 32 | fingerprint 8261ef1acc2f
+The dataset catalog (the only allowed training data). [built] = a source of that name exists in your base dir.
+  pretrain            fineweb [built] HuggingFaceFW/fineweb: FineWeb, 10BT sample: general web text (lightly filtered Common Crawl, not deduplicated across dumps; 15 files of ~0.7B tokens). Filter fields: text, url, language_score, token_count
+  pretrain           finemath [built] HuggingFaceTB/finemath: FineMath-4+: educational math web pages (~10B tokens, 64 files). Filter fields: text
+  pretrain         codeparrot [    -] codeparrot/codeparrot-clean: CodeParrot-clean: deduplicated Python files from GitHub (partial parquet export, 10 files). Filter fields: content
+  sft                   gsm8k [built]: GSM8K train (7.5K problems, calculator tool calls, answer after ####)
+  sft                    mbpp [built]: MBPP train/prompt/validation splits (474 problems, never the test split)
+  sft                 tinygsm [built]: TinyGSM, first shard (~700K problems with Python solutions, python_math format; LLM-generated)
+  sft              metamathqa [    -]: MetaMathQA, GSM8K-derived subset (~240K; LLM-generated)
+  sft               magicoder [built]: Magicoder OSS-Instruct, Python subset (~38K problems with solutions; LLM-generated)
+  sft                smoltalk [built]: smol-smoltalk general chat (460K conversations; LLM-generated)
+  rl                    gsm8k [built]: fixed RL problems from the post-training dataset 'gsm8k' {'registry': 'gsm8k'} (--rl)
+  rl                  tinygsm [built]: fixed RL problems from the post-training dataset 'tinygsm' {'registry': 'tinygsm', 'max_docs': 50000} (--rl)
+  rl                     mbpp [built]: fixed RL problems from the post-training dataset 'mbpp' {'registry': 'mbpp'} (--rl)
