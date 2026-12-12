@@ -1,5 +1,5 @@
 {
-  "comment": "The team's recipe, read by scripts/allocate_budget.py: edit the choices here, the pretraining steps follow. tinygsm:0.5 of this data config's 200K documents = 100K conversations.",
+  "comment": "Our recipe, read by scripts/allocate_budget.py. tinygsm:0.5 of 200K documents = 100K.",
   "data_config": "configs/data/example_math_code.json",
   "model": {"depth": 14},
   "pretrain": {"mixture": "fineweb:0.65,finemath:0.35", "batch_size": 512},

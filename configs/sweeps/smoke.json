@@ -1,5 +1,5 @@
 {
-  "comment": "Tiny sweep to test scripts/sweep_isoflop.py end to end in a few minutes (CPU or GPU), on the data of runs/smoke_cpu.sh (run that first, with the same NANOCHAT_BASE_DIR). The scores are ~0: only the plumbing is tested.",
+  "comment": "Tiny sweep to test scripts/sweep_isoflop.py, on the data of runs/smoke_cpu.sh.",
   "name": "smoke",
   "data_config": "configs/data/smoke.json",
   "pretrain_mixture": "finemath:0.8,codeparrot:0.2",

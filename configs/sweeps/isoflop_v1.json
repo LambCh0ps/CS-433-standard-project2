@@ -1,5 +1,5 @@
 {
-  "comment": "Iso-FLOP sweep v1: model size vs. pretraining tokens at fixed pretraining budgets, on the stand-in math+code mixture. Every run uses the same data and the same SFT recipe, so only the size changes. Run: python -m scripts.sweep_isoflop --config configs/sweeps/isoflop_v1.json --dry-run",
+  "comment": "Iso-FLOP sweep of scripts/sweep_isoflop.py, on the example math+code data.",
   "name": "isoflop_v1",
   "data_config": "configs/data/example_math_code.json",
   "pretrain_mixture": "configs/mixtures/example_math_code.json",
