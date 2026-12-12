@@ -1,8 +1,8 @@
 {
-  "comment": "Our recipe, read by scripts/allocate_budget.py. tinygsm:0.5 of 200K documents = 100K.",
-  "data_config": "configs/data/example_math_code.json",
+  "comment": "Our recipe, read by scripts/allocate_budget.py and runs/experiment.sh.",
+  "data_config": "configs/data/final.json",
   "model": {"depth": 14},
   "pretrain": {"mixture": "fineweb:0.65,finemath:0.35", "batch_size": 512},
-  "sft": {"mixture": "gsm8k:4,tinygsm:0.5,smoltalk:1", "steps": 40, "batch_size": 512},
-  "rl": {"math_tokens": 4e7, "code_tokens": 0}
+  "sft": {"mixture": "gsm8k:4,mbpp:8,tinygsm:1,smoltalk:1", "steps": 40, "batch_size": 512},
+  "rl": {"math_tokens": 4e7, "code_tokens": 2e7}
 }
