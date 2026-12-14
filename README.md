@@ -108,6 +108,7 @@ partition `l40s`); change them for another cluster/logins. The results of our ru
 | Amount of RL (6 runs) | `sbatch runs/rl_scaling.sbatch` | Felix's d14_math SFT checkpoint | `sweeps/rl_scaling/` |
 | Code in pretraining vs. MBPP in SFT | `sbatch runs/d14_code.sbatch` | Felix's d14_math base checkpoint | `sweeps/d14_code/` |
 | RL on the code-focused model | `sbatch runs/noe_rl.sbatch` | Noé's SFT checkpoint | `sweeps/noe_rl/` |
+| Code error analysis | `evaluate --submission submission/ --families code --save-outputs results/final_code_outputs.jsonl`, then `python -m scripts.code_errors --outputs results/final_code_outputs.jsonl` | the submission | printed |
 
 The recipe lives in [`configs/recipes/final.json`](configs/recipes/final.json); the runner reads the pretraining steps
 from [`scripts/allocate_budget.py`](scripts/allocate_budget.py), so a change of recipe stays on budget.
@@ -156,6 +157,7 @@ budget and scaling section
 │   ├── allocate_budget.py                  # Pretraining steps = budget left after SFT and RL
 │   ├── sweep_isoflop.py                    # Runs and collects the iso-FLOP sweep
 │   ├── fit_scaling.py                      # Iso-FLOP minima, L(N, D) fit, bootstrap, plot
+│   ├── code_errors.py                      # Failed code answers sorted by kind of failure
 │   └── ...                                 # Course scripts: data, tokenizer, training, evaluation, packaging
 
 ├── artifacts/
