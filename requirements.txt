@@ -1,6 +1,6 @@
-# Direct dependencies, pinned to uv.lock. The supported install is `uv sync --extra gpu` (what runs/experiment.sh does).
+# Direct dependencies, pinned to uv.lock. The supported install is `uv sync --extra gpu` (runs/experiment.sh does it automatically to work on cluster easily).
 # With pip, torch must come from the CUDA 12.8 index:
-#   pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cu128
+# pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cu128
 filelock==4.2.4
 kernels==0.17.2
 numpy==2.5.4
