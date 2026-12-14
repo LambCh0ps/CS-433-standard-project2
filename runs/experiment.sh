@@ -41,4 +41,4 @@ $LAUNCH scripts.chat_rl $SEP --model-tag=$TAG --math-tokens=$RL_MATH_TOKENS --co
 # Step 6: evaluation on the validation suite
 $LAUNCH scripts.evaluate $SEP --model=rl:$TAG --output=results/${TAG}_rl.json
 # Step 7: packaging
-python -m scripts.make_submission --model rl:$TAG --runner runs/experiment.sh --out submission/
+python -m scripts.make_submission --model rl:$TAG --runner runs/experiment.sh --data-card configs/data_card.json --out submission/

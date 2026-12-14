@@ -1,0 +1,12 @@
+{
+  "team": "overfit.exe",
+  "sources": [
+    {"name": "fineweb", "how_used": "Pretraining, 65% of the mixture (4 shards, unchanged default entry)."},
+    {"name": "finemath", "how_used": "Pretraining, 35% of the mixture (5 shards), to strengthen math."},
+    {"name": "gsm8k", "how_used": "SFT (weight 4 in the mixture) and RL math problems (default RL set)."},
+    {"name": "mbpp", "how_used": "SFT (weight 8, upweighted for code format) and RL code problems (default RL set)."},
+    {"name": "tinygsm", "how_used": "SFT (weight 1, capped at 100k docs) and RL math problems (default RL set, 50k docs)."},
+    {"name": "smoltalk", "how_used": "SFT (weight 1, capped at 23k docs) to keep general chat format."}
+  ],
+  "notes": "Only registry datasets, built with scripts/prepare_data.py and its default contamination filter against the validation suite; no synthetic data, no extra filtering or dedup, no data-selection compute (C_data = 0). Pretraining mixture fineweb:0.65,finemath:0.35 for 4813 steps of 512x1024 tokens (~2.5B tokens). SFT mixture gsm8k:4,mbpp:8,tinygsm:1,smoltalk:1 for 40 steps. RL: 4e7 math + 2e7 code tokens from the default RL sets. The mixtures and RL amounts were chosen on the validation suite."
+}
