@@ -1,0 +1,99 @@
+{
+  "plan": {
+    "tag": "isoflop_v1_1e18_d14",
+    "sweep": "isoflop_v1",
+    "budget": 1e+18,
+    "depth": 14,
+    "width": 896,
+    "scaling_params": 164233804,
+    "flops_per_token": 1139543640,
+    "batch_size": 512,
+    "device_batch_size": 32,
+    "max_seq_len": 1024,
+    "steps": 1674,
+    "tokens": 877658112,
+    "tokens_per_param": 5.343955328465753,
+    "c_pretrain": 1000129719624007680,
+    "sft_batch_size": 512,
+    "sft_device_batch_size": 32
+  },
+  "model_spec": {
+    "depth": 14,
+    "aspect_ratio": 64,
+    "head_dim": 128,
+    "max_seq_len": 1024,
+    "window_pattern": "L",
+    "vocab_size": 32768
+  },
+  "config": {
+    "data_config": "configs/data/example_math_code.json",
+    "pretrain_mixture": "configs/mixtures/example_math_code.json",
+    "sft": {
+      "mixture": "gsm8k:4,mbpp:8,tinygsm:0.1,smoltalk:1",
+      "batch_size": 512
+    }
+  },
+  "base": {
+    "val_bpb": 0.9765201181785065,
+    "min_val_bpb": 0.9765201181785065,
+    "train_time_min": 136.4454326669375,
+    "mixture": {
+      "fineweb": 0.5,
+      "finemath": 0.3,
+      "codeparrot": 0.2
+    }
+  },
+  "sft": {
+    "steps": 53
+  },
+  "eval": {
+    "subsets": {
+      "code/mbpp_easy": {
+        "n": 91,
+        "accuracy": 0.04395604395604396
+      },
+      "code/python_math": {
+        "n": 200,
+        "accuracy": 0.295
+      },
+      "math/arithmetic": {
+        "n": 200,
+        "accuracy": 0.07
+      },
+      "math/gsm8k_easy": {
+        "n": 147,
+        "accuracy": 0.061224489795918366
+      }
+    },
+    "families": {
+      "code": 0.16947802197802198,
+      "math": 0.0656122448979592
+    },
+    "final_score": 0.11754513343799058,
+    "num_problems": 638,
+    "inference_tokens_per_problem": {
+      "mean": 250.1630094043887,
+      "max": 648,
+      "allowance": 16384,
+      "over_allowance": 0
+    },
+    "inference_flops_per_problem": 84415004154.63322
+  },
+  "budget_report": {
+    "budget_flops": 3e+18,
+    "pretrain_flops": 1.0001297196240077e+18,
+    "sft_flops": 3.166479996420096e+16,
+    "rl_flops": 0.0,
+    "total_flops": 1.0317945195882086e+18,
+    "fraction_of_budget": 0.34393150652940285,
+    "within_budget": true,
+    "data_flops": 0.0
+  },
+  "wall_time_s": {
+    "base_train_s": 8520.595194101334,
+    "chat_sft_s": 360.70097398757935,
+    "evaluate_s": 71.93321633338928
+  },
+  "nproc": 1,
+  "git_commit": "2014ec606bd7ad227ab2c2315dde14a90a2ef651"
+}

@@ -1,0 +1,111 @@
+{
+  "team": "overfit.exe",
+  "sources": [
+    {
+      "name": "finemath",
+      "kind": "pretrain",
+      "spec": {
+        "registry": "finemath",
+        "num_shards": 5
+      },
+      "train_docs": 521398,
+      "contaminated_removed": 2,
+      "data_flops": 0.0,
+      "how_used": "Pretraining, 35% of the mixture (5 shards), to strengthen math."
+    },
+    {
+      "name": "fineweb",
+      "kind": "pretrain",
+      "spec": {
+        "registry": "fineweb",
+        "num_shards": 4
+      },
+      "train_docs": 4182360,
+      "contaminated_removed": 0,
+      "data_flops": 0.0,
+      "how_used": "Pretraining, 65% of the mixture (4 shards, unchanged default entry)."
+    },
+    {
+      "name": "gsm8k",
+      "kind": "rl",
+      "spec": {
+        "registry": "gsm8k"
+      },
+      "train_docs": 7098,
+      "contaminated_removed": 2,
+      "data_flops": 0.0,
+      "how_used": "SFT (weight 4 in the mixture) and RL math problems (default RL set)."
+    },
+    {
+      "name": "mbpp",
+      "kind": "rl",
+      "spec": {
+        "registry": "mbpp"
+      },
+      "train_docs": 420,
+      "contaminated_removed": 32,
+      "data_flops": 0.0,
+      "how_used": "SFT (weight 8, upweighted for code format) and RL code problems (default RL set)."
+    },
+    {
+      "name": "tinygsm",
+      "kind": "rl",
+      "spec": {
+        "registry": "tinygsm",
+        "max_docs": 50000
+      },
+      "train_docs": 50000,
+      "contaminated_removed": 55,
+      "data_flops": 0.0,
+      "how_used": "SFT (weight 1, capped at 100k docs) and RL math problems (default RL set, 50k docs)."
+    },
+    {
+      "name": "gsm8k",
+      "kind": "sft",
+      "spec": {
+        "registry": "gsm8k"
+      },
+      "train_docs": 7100,
+      "contaminated_removed": 0,
+      "data_flops": 0.0,
+      "how_used": "SFT (weight 4 in the mixture) and RL math problems (default RL set)."
+    },
+    {
+      "name": "mbpp",
+      "kind": "sft",
+      "spec": {
+        "registry": "mbpp"
+      },
+      "train_docs": 446,
+      "contaminated_removed": 5,
+      "data_flops": 0.0,
+      "how_used": "SFT (weight 8, upweighted for code format) and RL code problems (default RL set)."
+    },
+    {
+      "name": "smoltalk",
+      "kind": "sft",
+      "spec": {
+        "registry": "smoltalk",
+        "max_docs": 23000
+      },
+      "train_docs": 23000,
+      "contaminated_removed": 5,
+      "data_flops": 0.0,
+      "how_used": "SFT (weight 1, capped at 23k docs) to keep general chat format."
+    },
+    {
+      "name": "tinygsm",
+      "kind": "sft",
+      "spec": {
+        "registry": "tinygsm",
+        "max_docs": 100000
+      },
+      "train_docs": 100000,
+      "contaminated_removed": 1,
+      "data_flops": 0.0,
+      "how_used": "SFT (weight 1, capped at 100k docs) and RL math problems (default RL set, 50k docs)."
+    }
+  ],
+  "notes": "Only registry datasets, built with scripts/prepare_data.py and its default contamination filter against the validation suite; no synthetic data, no extra filtering or dedup, no data-selection compute (C_data = 0). Pretraining mixture fineweb:0.65,finemath:0.35 for 4813 steps of 512x1024 tokens (~2.5B tokens). SFT mixture gsm8k:4,mbpp:8,tinygsm:1,smoltalk:1 for 40 steps. RL: 4e7 math + 2e7 code tokens from the default RL sets. The mixtures and RL amounts were chosen on the validation suite.",
+  "data_flops": 0.0
+}

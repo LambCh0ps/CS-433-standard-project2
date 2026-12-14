@@ -1,0 +1,8 @@
+{
+  "models": {
+    "policy": "policy"
+  },
+  "data_card": "data_card.json",
+  "data_manifest": "data_manifest.json",
+  "runner": "experiment.sh"
+}
