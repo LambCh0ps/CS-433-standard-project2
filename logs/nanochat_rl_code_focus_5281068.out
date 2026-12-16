@@ -1,0 +1,1087 @@
+Autodetected device type: cuda
+Model: rl:d14_code:100 | official solver | config: {'num_samples': 1, 'temperature': 0.0, 'top_k': 50, 'max_new_tokens': 512, 'math_aggregation': 'first', 'code_selection': 'first'}
+Evaluating on 638 problems from data/val
+  [640/638] running accuracy 37.50% | 14s
+================================================================================
+              code/mbpp_easy:   1.10%  (n=91)
+            code/python_math:  58.50%  (n=200)
+             math/arithmetic:  34.00%  (n=200)
+             math/gsm8k_easy:  19.05%  (n=147)
+                 family code:  29.80%
+                 family math:  26.52%
+                 FINAL SCORE:  28.16
+--------------------------------------------------------------------------------
+      inference tokens: mean 153 / max 802 per problem (allowance 16,384; inference FLOPs, not charged: 5.10e+10 per problem)
+            C_pretrain: 2.678e+18 FLOPs ( 89.26% of budget)
+                 C_SFT: 8.962e+16 FLOPs (  2.99% of budget)
+                  C_RL: 9.195e+15 FLOPs (  0.31% of budget)
+               C_total: 2.777e+18 FLOPs ( 92.55% of budget B=3.0e+18)
+                status: OK, within budget
+     C_data (not in B): 0.000e+00 FLOPs declared for data selection
+Evaluation time: 14s
+Wrote results/rl_d14_code_s100.json
+Wrote results/rl_d14_code_s100_outputs.jsonl
+Autodetected device type: cuda
+Model: rl:d14_code:200 | official solver | config: {'num_samples': 1, 'temperature': 0.0, 'top_k': 50, 'max_new_tokens': 512, 'math_aggregation': 'first', 'code_selection': 'first'}
+Evaluating on 638 problems from data/val
+  [640/638] running accuracy 30.63% | 12s
+================================================================================
+              code/mbpp_easy:   4.40%  (n=91)
+            code/python_math:  60.00%  (n=200)
+             math/arithmetic:  19.50%  (n=200)
+             math/gsm8k_easy:  21.77%  (n=147)
+                 family code:  32.20%
+                 family math:  20.63%
+                 FINAL SCORE:  26.42
+--------------------------------------------------------------------------------
+      inference tokens: mean 148 / max 802 per problem (allowance 16,384; inference FLOPs, not charged: 4.93e+10 per problem)
+            C_pretrain: 2.678e+18 FLOPs ( 89.26% of budget)
+                 C_SFT: 8.962e+16 FLOPs (  2.99% of budget)
+                  C_RL: 1.838e+16 FLOPs (  0.61% of budget)
+               C_total: 2.786e+18 FLOPs ( 92.86% of budget B=3.0e+18)
+                status: OK, within budget
+     C_data (not in B): 0.000e+00 FLOPs declared for data selection
+Evaluation time: 32s
+Wrote results/rl_d14_code_s200.json
+Wrote results/rl_d14_code_s200_outputs.jsonl
+Autodetected device type: cuda
+Model: rl:d14_code:300 | official solver | config: {'num_samples': 1, 'temperature': 0.0, 'top_k': 50, 'max_new_tokens': 512, 'math_aggregation': 'first', 'code_selection': 'first'}
+Evaluating on 638 problems from data/val
+  [640/638] running accuracy 26.25% | 11s
+================================================================================
+              code/mbpp_easy:   4.40%  (n=91)
+            code/python_math:  60.00%  (n=200)
+             math/arithmetic:   6.00%  (n=200)
+             math/gsm8k_easy:  19.05%  (n=147)
+                 family code:  32.20%
+                 family math:  12.52%
+                 FINAL SCORE:  22.36
+--------------------------------------------------------------------------------
+      inference tokens: mean 165 / max 595 per problem (allowance 16,384; inference FLOPs, not charged: 5.50e+10 per problem)
+            C_pretrain: 2.678e+18 FLOPs ( 89.26% of budget)
+                 C_SFT: 8.962e+16 FLOPs (  2.99% of budget)
+                  C_RL: 2.796e+16 FLOPs (  0.93% of budget)
+               C_total: 2.795e+18 FLOPs ( 93.18% of budget B=3.0e+18)
+                status: OK, within budget
+     C_data (not in B): 0.000e+00 FLOPs declared for data selection
+Evaluation time: 31s
+Wrote results/rl_d14_code_s300.json
+Wrote results/rl_d14_code_s300_outputs.jsonl
+Autodetected device type: cuda
+Model: rl:d14_code:400 | official solver | config: {'num_samples': 1, 'temperature': 0.0, 'top_k': 50, 'max_new_tokens': 512, 'math_aggregation': 'first', 'code_selection': 'first'}
+Evaluating on 638 problems from data/val
+  [640/638] running accuracy 29.38% | 12s
+================================================================================
+              code/mbpp_easy:   4.40%  (n=91)
+            code/python_math:  49.00%  (n=200)
+             math/arithmetic:   9.50%  (n=200)
+             math/gsm8k_easy:  26.53%  (n=147)
+                 family code:  26.70%
+                 family math:  18.02%
+                 FINAL SCORE:  22.36
+--------------------------------------------------------------------------------
+      inference tokens: mean 149 / max 610 per problem (allowance 16,384; inference FLOPs, not charged: 4.97e+10 per problem)
+            C_pretrain: 2.678e+18 FLOPs ( 89.26% of budget)
+                 C_SFT: 8.962e+16 FLOPs (  2.99% of budget)
+                  C_RL: 3.779e+16 FLOPs (  1.26% of budget)
+               C_total: 2.805e+18 FLOPs ( 93.51% of budget B=3.0e+18)
+                status: OK, within budget
+     C_data (not in B): 0.000e+00 FLOPs declared for data selection
+Evaluation time: 31s
+Wrote results/rl_d14_code_s400.json
+Wrote results/rl_d14_code_s400_outputs.jsonl
+Autodetected device type: cuda
+Model: rl:d14_code:500 | official solver | config: {'num_samples': 1, 'temperature': 0.0, 'top_k': 50, 'max_new_tokens': 512, 'math_aggregation': 'first', 'code_selection': 'first'}
+Evaluating on 638 problems from data/val
+  [640/638] running accuracy 27.50% | 30s
+================================================================================
+              code/mbpp_easy:   6.59%  (n=91)
+            code/python_math:  53.00%  (n=200)
+             math/arithmetic:  12.00%  (n=200)
+             math/gsm8k_easy:  21.77%  (n=147)
+                 family code:  29.80%
+                 family math:  16.88%
+                 FINAL SCORE:  23.34
+--------------------------------------------------------------------------------
+      inference tokens: mean 144 / max 576 per problem (allowance 16,384; inference FLOPs, not charged: 4.81e+10 per problem)
+            C_pretrain: 2.678e+18 FLOPs ( 89.26% of budget)
+                 C_SFT: 8.962e+16 FLOPs (  2.99% of budget)
+                  C_RL: 4.829e+16 FLOPs (  1.61% of budget)
+               C_total: 2.816e+18 FLOPs ( 93.86% of budget B=3.0e+18)
+                status: OK, within budget
+     C_data (not in B): 0.000e+00 FLOPs declared for data selection
+Evaluation time: 31s
+Wrote results/rl_d14_code_s500.json
+Wrote results/rl_d14_code_s500_outputs.jsonl
+Autodetected device type: cuda
+Model: rl:d14_code:600 | official solver | config: {'num_samples': 1, 'temperature': 0.0, 'top_k': 50, 'max_new_tokens': 512, 'math_aggregation': 'first', 'code_selection': 'first'}
+Evaluating on 638 problems from data/val
+  [640/638] running accuracy 26.25% | 12s
+================================================================================
+              code/mbpp_easy:   6.59%  (n=91)
+            code/python_math:  49.50%  (n=200)
+             math/arithmetic:  10.00%  (n=200)
+             math/gsm8k_easy:  22.45%  (n=147)
+                 family code:  28.05%
+                 family math:  16.22%
+                 FINAL SCORE:  22.14
+--------------------------------------------------------------------------------
+      inference tokens: mean 143 / max 526 per problem (allowance 16,384; inference FLOPs, not charged: 4.77e+10 per problem)
+            C_pretrain: 2.678e+18 FLOPs ( 89.26% of budget)
+                 C_SFT: 8.962e+16 FLOPs (  2.99% of budget)
+                  C_RL: 5.852e+16 FLOPs (  1.95% of budget)
+               C_total: 2.826e+18 FLOPs ( 94.20% of budget B=3.0e+18)
+                status: OK, within budget
+     C_data (not in B): 0.000e+00 FLOPs declared for data selection
+Evaluation time: 31s
+Wrote results/rl_d14_code_s600.json
+Wrote results/rl_d14_code_s600_outputs.jsonl
+Autodetected device type: cuda
+Model: rl:d14_code:700 | official solver | config: {'num_samples': 1, 'temperature': 0.0, 'top_k': 50, 'max_new_tokens': 512, 'math_aggregation': 'first', 'code_selection': 'first'}
+Evaluating on 638 problems from data/val
+  [640/638] running accuracy 24.38% | 12s
+================================================================================
+              code/mbpp_easy:   7.69%  (n=91)
+            code/python_math:  51.50%  (n=200)
+             math/arithmetic:   9.50%  (n=200)
+             math/gsm8k_easy:  19.73%  (n=147)
+                 family code:  29.60%
+                 family math:  14.61%
+                 FINAL SCORE:  22.11
+--------------------------------------------------------------------------------
+      inference tokens: mean 148 / max 573 per problem (allowance 16,384; inference FLOPs, not charged: 4.93e+10 per problem)
+            C_pretrain: 2.678e+18 FLOPs ( 89.26% of budget)
+                 C_SFT: 8.962e+16 FLOPs (  2.99% of budget)
+                  C_RL: 6.885e+16 FLOPs (  2.30% of budget)
+               C_total: 2.836e+18 FLOPs ( 94.54% of budget B=3.0e+18)
+                status: OK, within budget
+     C_data (not in B): 0.000e+00 FLOPs declared for data selection
+Evaluation time: 31s
+Wrote results/rl_d14_code_s700.json
+Wrote results/rl_d14_code_s700_outputs.jsonl
+Autodetected device type: cuda
+Model: rl:d14_code:717 | official solver | config: {'num_samples': 1, 'temperature': 0.0, 'top_k': 50, 'max_new_tokens': 512, 'math_aggregation': 'first', 'code_selection': 'first'}
+Evaluating on 638 problems from data/val
+  [640/638] running accuracy 25.00% | 12s
+================================================================================
+              code/mbpp_easy:   5.49%  (n=91)
+            code/python_math:  51.00%  (n=200)
+             math/arithmetic:   7.50%  (n=200)
+             math/gsm8k_easy:  21.77%  (n=147)
+                 family code:  28.25%
+                 family math:  14.63%
+                 FINAL SCORE:  21.44
+--------------------------------------------------------------------------------
+      inference tokens: mean 146 / max 560 per problem (allowance 16,384; inference FLOPs, not charged: 4.84e+10 per problem)
+            C_pretrain: 2.678e+18 FLOPs ( 89.26% of budget)
+                 C_SFT: 8.962e+16 FLOPs (  2.99% of budget)
+                  C_RL: 7.061e+16 FLOPs (  2.35% of budget)
+               C_total: 2.838e+18 FLOPs ( 94.60% of budget B=3.0e+18)
+                status: OK, within budget
+     C_data (not in B): 0.000e+00 FLOPs declared for data selection
+Evaluation time: 31s
+Wrote results/rl_d14_code_s717.json
+Wrote results/rl_d14_code_s717_outputs.jsonl
+Autodetected device type: cuda
+RL budget: 2e+07 math tokens + 1e+07 code tokens | sources: ['gsm8k', 'tinygsm', 'mbpp']
+Step 1 | math | mean reward 0.031 | math 5.32e+04/2e+07 code 0/1e+07 tokens | 35s
+Step 2 | code | mean reward 0.469 | math 5.32e+04/2e+07 code 5.12e+04/1e+07 tokens | 40s
+Step 3 | math | mean reward 0.027 | math 1.12e+05/2e+07 code 5.12e+04/1e+07 tokens | 43s
+Step 4 | code | mean reward 0.348 | math 1.12e+05/2e+07 code 9.87e+04/1e+07 tokens | 49s
+Step 5 | math | mean reward 0.035 | math 1.7e+05/2e+07 code 9.87e+04/1e+07 tokens | 52s
+Step 6 | math | mean reward 0.105 | math 2.27e+05/2e+07 code 9.87e+04/1e+07 tokens | 55s
+Step 7 | code | mean reward 0.242 | math 2.27e+05/2e+07 code 1.6e+05/1e+07 tokens | 61s
+Step 8 | math | mean reward 0.055 | math 2.84e+05/2e+07 code 1.6e+05/1e+07 tokens | 64s
+Step 9 | math | mean reward 0.039 | math 3.36e+05/2e+07 code 1.6e+05/1e+07 tokens | 66s
+Step 10 | code | mean reward 0.391 | math 3.36e+05/2e+07 code 2.12e+05/1e+07 tokens | 72s
+Step 11 | math | mean reward 0.043 | math 3.93e+05/2e+07 code 2.12e+05/1e+07 tokens | 75s
+Step 12 | math | mean reward 0.039 | math 4.54e+05/2e+07 code 2.12e+05/1e+07 tokens | 78s
+Step 13 | code | mean reward 0.480 | math 4.54e+05/2e+07 code 2.61e+05/1e+07 tokens | 84s
+Step 14 | math | mean reward 0.059 | math 5.11e+05/2e+07 code 2.61e+05/1e+07 tokens | 87s
+Step 15 | math | mean reward 0.020 | math 5.7e+05/2e+07 code 2.61e+05/1e+07 tokens | 90s
+Step 16 | code | mean reward 0.402 | math 5.7e+05/2e+07 code 3.14e+05/1e+07 tokens | 96s
+Step 17 | math | mean reward 0.039 | math 6.21e+05/2e+07 code 3.14e+05/1e+07 tokens | 99s
+Step 18 | math | mean reward 0.059 | math 6.77e+05/2e+07 code 3.14e+05/1e+07 tokens | 102s
+Step 19 | code | mean reward 0.504 | math 6.77e+05/2e+07 code 3.63e+05/1e+07 tokens | 110s
+Step 20 | math | mean reward 0.020 | math 7.32e+05/2e+07 code 3.63e+05/1e+07 tokens | 113s
+Step 21 | code | mean reward 0.555 | math 7.32e+05/2e+07 code 4.09e+05/1e+07 tokens | 118s
+Step 22 | math | mean reward 0.043 | math 7.89e+05/2e+07 code 4.09e+05/1e+07 tokens | 121s
+Step 23 | math | mean reward 0.051 | math 8.4e+05/2e+07 code 4.09e+05/1e+07 tokens | 124s
+Step 24 | code | mean reward 0.449 | math 8.4e+05/2e+07 code 4.6e+05/1e+07 tokens | 133s
+Step 25 | math | mean reward 0.059 | math 8.92e+05/2e+07 code 4.6e+05/1e+07 tokens | 136s
+Step 26 | math | mean reward 0.055 | math 9.44e+05/2e+07 code 4.6e+05/1e+07 tokens | 139s
+Step 27 | code | mean reward 0.434 | math 9.44e+05/2e+07 code 5.14e+05/1e+07 tokens | 145s
+Step 28 | math | mean reward 0.062 | math 9.96e+05/2e+07 code 5.14e+05/1e+07 tokens | 148s
+Step 29 | math | mean reward 0.039 | math 1.05e+06/2e+07 code 5.14e+05/1e+07 tokens | 151s
+Step 30 | code | mean reward 0.488 | math 1.05e+06/2e+07 code 5.62e+05/1e+07 tokens | 156s
+Step 31 | math | mean reward 0.039 | math 1.1e+06/2e+07 code 5.62e+05/1e+07 tokens | 159s
+Step 32 | math | mean reward 0.055 | math 1.16e+06/2e+07 code 5.62e+05/1e+07 tokens | 162s
+Step 33 | code | mean reward 0.602 | math 1.16e+06/2e+07 code 6.12e+05/1e+07 tokens | 167s
+Step 34 | math | mean reward 0.070 | math 1.21e+06/2e+07 code 6.12e+05/1e+07 tokens | 170s
+Step 35 | math | mean reward 0.059 | math 1.27e+06/2e+07 code 6.12e+05/1e+07 tokens | 173s
+Step 36 | code | mean reward 0.402 | math 1.27e+06/2e+07 code 6.63e+05/1e+07 tokens | 182s
+Step 37 | math | mean reward 0.078 | math 1.32e+06/2e+07 code 6.63e+05/1e+07 tokens | 185s
+Step 38 | math | mean reward 0.039 | math 1.38e+06/2e+07 code 6.63e+05/1e+07 tokens | 188s
+Step 39 | code | mean reward 0.488 | math 1.38e+06/2e+07 code 7.12e+05/1e+07 tokens | 199s
+Step 40 | math | mean reward 0.055 | math 1.43e+06/2e+07 code 7.12e+05/1e+07 tokens | 201s
+Step 41 | code | mean reward 0.492 | math 1.43e+06/2e+07 code 7.67e+05/1e+07 tokens | 207s
+Step 42 | math | mean reward 0.039 | math 1.48e+06/2e+07 code 7.67e+05/1e+07 tokens | 210s
+Step 43 | math | mean reward 0.062 | math 1.53e+06/2e+07 code 7.67e+05/1e+07 tokens | 213s
+Step 44 | math | mean reward 0.098 | math 1.58e+06/2e+07 code 7.67e+05/1e+07 tokens | 216s
+Step 45 | code | mean reward 0.453 | math 1.58e+06/2e+07 code 8.19e+05/1e+07 tokens | 221s
+Step 46 | math | mean reward 0.035 | math 1.64e+06/2e+07 code 8.19e+05/1e+07 tokens | 224s
+Step 47 | math | mean reward 0.082 | math 1.68e+06/2e+07 code 8.19e+05/1e+07 tokens | 227s
+Step 48 | code | mean reward 0.680 | math 1.68e+06/2e+07 code 8.69e+05/1e+07 tokens | 233s
+Step 49 | math | mean reward 0.055 | math 1.73e+06/2e+07 code 8.69e+05/1e+07 tokens | 235s
+Step 50 | math | mean reward 0.047 | math 1.79e+06/2e+07 code 8.69e+05/1e+07 tokens | 238s
+Step 51 | code | mean reward 0.445 | math 1.79e+06/2e+07 code 9.19e+05/1e+07 tokens | 244s
+Step 52 | math | mean reward 0.094 | math 1.83e+06/2e+07 code 9.19e+05/1e+07 tokens | 247s
+Step 53 | math | mean reward 0.070 | math 1.88e+06/2e+07 code 9.19e+05/1e+07 tokens | 250s
+Step 54 | code | mean reward 0.328 | math 1.88e+06/2e+07 code 9.72e+05/1e+07 tokens | 256s
+Step 55 | math | mean reward 0.152 | math 1.93e+06/2e+07 code 9.72e+05/1e+07 tokens | 259s
+Step 56 | math | mean reward 0.090 | math 1.98e+06/2e+07 code 9.72e+05/1e+07 tokens | 262s
+Step 57 | code | mean reward 0.523 | math 1.98e+06/2e+07 code 1.03e+06/1e+07 tokens | 267s
+Step 58 | math | mean reward 0.066 | math 2.03e+06/2e+07 code 1.03e+06/1e+07 tokens | 270s
+Step 59 | math | mean reward 0.086 | math 2.08e+06/2e+07 code 1.03e+06/1e+07 tokens | 273s
+Step 60 | code | mean reward 0.488 | math 2.08e+06/2e+07 code 1.07e+06/1e+07 tokens | 279s
+Step 61 | math | mean reward 0.074 | math 2.12e+06/2e+07 code 1.07e+06/1e+07 tokens | 282s
+Step 62 | math | mean reward 0.043 | math 2.17e+06/2e+07 code 1.07e+06/1e+07 tokens | 285s
+Step 63 | code | mean reward 0.457 | math 2.17e+06/2e+07 code 1.13e+06/1e+07 tokens | 291s
+Step 64 | math | mean reward 0.113 | math 2.22e+06/2e+07 code 1.13e+06/1e+07 tokens | 294s
+Step 65 | math | mean reward 0.012 | math 2.28e+06/2e+07 code 1.13e+06/1e+07 tokens | 297s
+Step 66 | code | mean reward 0.391 | math 2.28e+06/2e+07 code 1.19e+06/1e+07 tokens | 303s
+Step 67 | math | mean reward 0.141 | math 2.32e+06/2e+07 code 1.19e+06/1e+07 tokens | 306s
+Step 68 | math | mean reward 0.047 | math 2.37e+06/2e+07 code 1.19e+06/1e+07 tokens | 308s
+Step 69 | math | mean reward 0.016 | math 2.41e+06/2e+07 code 1.19e+06/1e+07 tokens | 311s
+Step 70 | code | mean reward 0.422 | math 2.41e+06/2e+07 code 1.24e+06/1e+07 tokens | 317s
+Step 71 | math | mean reward 0.062 | math 2.46e+06/2e+07 code 1.24e+06/1e+07 tokens | 320s
+Step 72 | math | mean reward 0.070 | math 2.51e+06/2e+07 code 1.24e+06/1e+07 tokens | 323s
+Step 73 | code | mean reward 0.520 | math 2.51e+06/2e+07 code 1.29e+06/1e+07 tokens | 333s
+Step 74 | math | mean reward 0.090 | math 2.55e+06/2e+07 code 1.29e+06/1e+07 tokens | 336s
+Step 75 | math | mean reward 0.129 | math 2.6e+06/2e+07 code 1.29e+06/1e+07 tokens | 339s
+Step 76 | code | mean reward 0.492 | math 2.6e+06/2e+07 code 1.34e+06/1e+07 tokens | 345s
+Step 77 | math | mean reward 0.078 | math 2.64e+06/2e+07 code 1.34e+06/1e+07 tokens | 348s
+Step 78 | math | mean reward 0.109 | math 2.69e+06/2e+07 code 1.34e+06/1e+07 tokens | 351s
+Step 79 | code | mean reward 0.500 | math 2.69e+06/2e+07 code 1.38e+06/1e+07 tokens | 356s
+Step 80 | math | mean reward 0.184 | math 2.73e+06/2e+07 code 1.38e+06/1e+07 tokens | 359s
+Step 81 | math | mean reward 0.043 | math 2.78e+06/2e+07 code 1.38e+06/1e+07 tokens | 362s
+Step 82 | code | mean reward 0.402 | math 2.78e+06/2e+07 code 1.43e+06/1e+07 tokens | 368s
+Step 83 | math | mean reward 0.137 | math 2.83e+06/2e+07 code 1.43e+06/1e+07 tokens | 371s
+Step 84 | math | mean reward 0.082 | math 2.87e+06/2e+07 code 1.43e+06/1e+07 tokens | 374s
+Step 85 | code | mean reward 0.422 | math 2.87e+06/2e+07 code 1.49e+06/1e+07 tokens | 383s
+Step 86 | math | mean reward 0.129 | math 2.92e+06/2e+07 code 1.49e+06/1e+07 tokens | 386s
+Step 87 | math | mean reward 0.141 | math 2.96e+06/2e+07 code 1.49e+06/1e+07 tokens | 389s
+Step 88 | math | mean reward 0.082 | math 3.01e+06/2e+07 code 1.49e+06/1e+07 tokens | 392s
+Step 89 | code | mean reward 0.422 | math 3.01e+06/2e+07 code 1.54e+06/1e+07 tokens | 398s
+Step 90 | math | mean reward 0.090 | math 3.05e+06/2e+07 code 1.54e+06/1e+07 tokens | 400s
+Step 91 | math | mean reward 0.066 | math 3.1e+06/2e+07 code 1.54e+06/1e+07 tokens | 403s
+Step 92 | code | mean reward 0.633 | math 3.1e+06/2e+07 code 1.59e+06/1e+07 tokens | 412s
+Step 93 | math | mean reward 0.074 | math 3.14e+06/2e+07 code 1.59e+06/1e+07 tokens | 415s
+Step 94 | math | mean reward 0.141 | math 3.18e+06/2e+07 code 1.59e+06/1e+07 tokens | 418s
+Step 95 | code | mean reward 0.469 | math 3.18e+06/2e+07 code 1.64e+06/1e+07 tokens | 429s
+Step 96 | math | mean reward 0.082 | math 3.23e+06/2e+07 code 1.64e+06/1e+07 tokens | 432s
+Step 97 | math | mean reward 0.129 | math 3.27e+06/2e+07 code 1.64e+06/1e+07 tokens | 435s
+Step 98 | math | mean reward 0.133 | math 3.32e+06/2e+07 code 1.64e+06/1e+07 tokens | 437s
+Step 99 | code | mean reward 0.191 | math 3.32e+06/2e+07 code 1.7e+06/1e+07 tokens | 448s
+Step 100 | math | mean reward 0.113 | math 3.36e+06/2e+07 code 1.7e+06/1e+07 tokens | 451s
+Saved /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code_m2c1 step 100: C_RL = 9.173e+15 FLOPs | cumulative 2.777e+18 (92.6% of budget)
+Step 101 | math | mean reward 0.066 | math 3.4e+06/2e+07 code 1.7e+06/1e+07 tokens | 454s
+Step 102 | math | mean reward 0.043 | math 3.45e+06/2e+07 code 1.7e+06/1e+07 tokens | 457s
+Step 103 | code | mean reward 0.348 | math 3.45e+06/2e+07 code 1.75e+06/1e+07 tokens | 467s
+Step 104 | math | mean reward 0.109 | math 3.49e+06/2e+07 code 1.75e+06/1e+07 tokens | 470s
+Step 105 | math | mean reward 0.145 | math 3.54e+06/2e+07 code 1.75e+06/1e+07 tokens | 473s
+Step 106 | code | mean reward 0.434 | math 3.54e+06/2e+07 code 1.8e+06/1e+07 tokens | 479s
+Step 107 | math | mean reward 0.121 | math 3.59e+06/2e+07 code 1.8e+06/1e+07 tokens | 482s
+Step 108 | math | mean reward 0.199 | math 3.63e+06/2e+07 code 1.8e+06/1e+07 tokens | 485s
+Step 109 | code | mean reward 0.418 | math 3.63e+06/2e+07 code 1.86e+06/1e+07 tokens | 494s
+Step 110 | math | mean reward 0.086 | math 3.67e+06/2e+07 code 1.86e+06/1e+07 tokens | 497s
+Step 111 | math | mean reward 0.117 | math 3.72e+06/2e+07 code 1.86e+06/1e+07 tokens | 500s
+Step 112 | math | mean reward 0.121 | math 3.76e+06/2e+07 code 1.86e+06/1e+07 tokens | 503s
+Step 113 | code | mean reward 0.281 | math 3.76e+06/2e+07 code 1.91e+06/1e+07 tokens | 509s
+Step 114 | math | mean reward 0.059 | math 3.81e+06/2e+07 code 1.91e+06/1e+07 tokens | 512s
+Step 115 | math | mean reward 0.125 | math 3.85e+06/2e+07 code 1.91e+06/1e+07 tokens | 515s
+Step 116 | code | mean reward 0.418 | math 3.85e+06/2e+07 code 1.96e+06/1e+07 tokens | 520s
+Step 117 | math | mean reward 0.121 | math 3.89e+06/2e+07 code 1.96e+06/1e+07 tokens | 523s
+Step 118 | math | mean reward 0.168 | math 3.93e+06/2e+07 code 1.96e+06/1e+07 tokens | 526s
+Step 119 | code | mean reward 0.383 | math 3.93e+06/2e+07 code 2.01e+06/1e+07 tokens | 536s
+Step 120 | math | mean reward 0.117 | math 3.97e+06/2e+07 code 2.01e+06/1e+07 tokens | 539s
+Step 121 | math | mean reward 0.156 | math 4.02e+06/2e+07 code 2.01e+06/1e+07 tokens | 542s
+Step 122 | math | mean reward 0.164 | math 4.06e+06/2e+07 code 2.01e+06/1e+07 tokens | 545s
+Step 123 | code | mean reward 0.254 | math 4.06e+06/2e+07 code 2.07e+06/1e+07 tokens | 553s
+Step 124 | math | mean reward 0.195 | math 4.1e+06/2e+07 code 2.07e+06/1e+07 tokens | 556s
+Step 125 | math | mean reward 0.094 | math 4.15e+06/2e+07 code 2.07e+06/1e+07 tokens | 559s
+Step 126 | code | mean reward 0.332 | math 4.15e+06/2e+07 code 2.13e+06/1e+07 tokens | 565s
+Step 127 | math | mean reward 0.094 | math 4.19e+06/2e+07 code 2.13e+06/1e+07 tokens | 568s
+Step 128 | math | mean reward 0.109 | math 4.24e+06/2e+07 code 2.13e+06/1e+07 tokens | 570s
+Step 129 | math | mean reward 0.168 | math 4.29e+06/2e+07 code 2.13e+06/1e+07 tokens | 573s
+Step 130 | code | mean reward 0.359 | math 4.29e+06/2e+07 code 2.18e+06/1e+07 tokens | 579s
+Step 131 | math | mean reward 0.129 | math 4.33e+06/2e+07 code 2.18e+06/1e+07 tokens | 582s
+Step 132 | math | mean reward 0.070 | math 4.37e+06/2e+07 code 2.18e+06/1e+07 tokens | 585s
+Step 133 | code | mean reward 0.312 | math 4.37e+06/2e+07 code 2.24e+06/1e+07 tokens | 591s
+Step 134 | math | mean reward 0.164 | math 4.42e+06/2e+07 code 2.24e+06/1e+07 tokens | 594s
+Step 135 | math | mean reward 0.285 | math 4.46e+06/2e+07 code 2.24e+06/1e+07 tokens | 597s
+Step 136 | math | mean reward 0.148 | math 4.5e+06/2e+07 code 2.24e+06/1e+07 tokens | 599s
+Step 137 | code | mean reward 0.078 | math 4.5e+06/2e+07 code 2.3e+06/1e+07 tokens | 606s
+Step 138 | math | mean reward 0.020 | math 4.55e+06/2e+07 code 2.3e+06/1e+07 tokens | 608s
+Step 139 | math | mean reward 0.109 | math 4.59e+06/2e+07 code 2.3e+06/1e+07 tokens | 611s
+Step 140 | math | mean reward 0.121 | math 4.63e+06/2e+07 code 2.3e+06/1e+07 tokens | 614s
+Step 141 | code | mean reward 0.316 | math 4.63e+06/2e+07 code 2.36e+06/1e+07 tokens | 620s
+Step 142 | math | mean reward 0.152 | math 4.67e+06/2e+07 code 2.36e+06/1e+07 tokens | 623s
+Step 143 | math | mean reward 0.047 | math 4.72e+06/2e+07 code 2.36e+06/1e+07 tokens | 625s
+Step 144 | math | mean reward 0.082 | math 4.76e+06/2e+07 code 2.36e+06/1e+07 tokens | 628s
+Step 145 | code | mean reward 0.176 | math 4.76e+06/2e+07 code 2.42e+06/1e+07 tokens | 634s
+Step 146 | math | mean reward 0.266 | math 4.8e+06/2e+07 code 2.42e+06/1e+07 tokens | 637s
+Step 147 | math | mean reward 0.184 | math 4.84e+06/2e+07 code 2.42e+06/1e+07 tokens | 640s
+Step 148 | math | mean reward 0.070 | math 4.88e+06/2e+07 code 2.42e+06/1e+07 tokens | 642s
+Step 149 | code | mean reward 0.250 | math 4.88e+06/2e+07 code 2.48e+06/1e+07 tokens | 649s
+Step 150 | math | mean reward 0.211 | math 4.93e+06/2e+07 code 2.48e+06/1e+07 tokens | 651s
+Step 151 | math | mean reward 0.090 | math 4.97e+06/2e+07 code 2.48e+06/1e+07 tokens | 654s
+Step 152 | code | mean reward 0.238 | math 4.97e+06/2e+07 code 2.54e+06/1e+07 tokens | 660s
+Step 153 | math | mean reward 0.164 | math 5.02e+06/2e+07 code 2.54e+06/1e+07 tokens | 663s
+Step 154 | math | mean reward 0.203 | math 5.06e+06/2e+07 code 2.54e+06/1e+07 tokens | 666s
+Step 155 | math | mean reward 0.105 | math 5.1e+06/2e+07 code 2.54e+06/1e+07 tokens | 669s
+Step 156 | code | mean reward 0.090 | math 5.1e+06/2e+07 code 2.6e+06/1e+07 tokens | 674s
+Step 157 | math | mean reward 0.090 | math 5.14e+06/2e+07 code 2.6e+06/1e+07 tokens | 677s
+Step 158 | math | mean reward 0.102 | math 5.18e+06/2e+07 code 2.6e+06/1e+07 tokens | 680s
+Step 159 | math | mean reward 0.160 | math 5.23e+06/2e+07 code 2.6e+06/1e+07 tokens | 683s
+Step 160 | code | mean reward 0.219 | math 5.23e+06/2e+07 code 2.66e+06/1e+07 tokens | 689s
+Step 161 | math | mean reward 0.129 | math 5.27e+06/2e+07 code 2.66e+06/1e+07 tokens | 692s
+Step 162 | math | mean reward 0.156 | math 5.31e+06/2e+07 code 2.66e+06/1e+07 tokens | 695s
+Step 163 | math | mean reward 0.098 | math 5.36e+06/2e+07 code 2.66e+06/1e+07 tokens | 698s
+Step 164 | code | mean reward 0.230 | math 5.36e+06/2e+07 code 2.72e+06/1e+07 tokens | 704s
+Step 165 | math | mean reward 0.195 | math 5.4e+06/2e+07 code 2.72e+06/1e+07 tokens | 706s
+Step 166 | math | mean reward 0.164 | math 5.44e+06/2e+07 code 2.72e+06/1e+07 tokens | 709s
+Step 167 | code | mean reward 0.195 | math 5.44e+06/2e+07 code 2.77e+06/1e+07 tokens | 715s
+Step 168 | math | mean reward 0.086 | math 5.49e+06/2e+07 code 2.77e+06/1e+07 tokens | 718s
+Step 169 | math | mean reward 0.125 | math 5.53e+06/2e+07 code 2.77e+06/1e+07 tokens | 721s
+Step 170 | math | mean reward 0.074 | math 5.57e+06/2e+07 code 2.77e+06/1e+07 tokens | 724s
+Step 171 | code | mean reward 0.137 | math 5.57e+06/2e+07 code 2.82e+06/1e+07 tokens | 730s
+Step 172 | math | mean reward 0.145 | math 5.61e+06/2e+07 code 2.82e+06/1e+07 tokens | 733s
+Step 173 | math | mean reward 0.273 | math 5.66e+06/2e+07 code 2.82e+06/1e+07 tokens | 736s
+Step 174 | code | mean reward 0.191 | math 5.66e+06/2e+07 code 2.87e+06/1e+07 tokens | 742s
+Step 175 | math | mean reward 0.156 | math 5.7e+06/2e+07 code 2.87e+06/1e+07 tokens | 745s
+Step 176 | math | mean reward 0.055 | math 5.74e+06/2e+07 code 2.87e+06/1e+07 tokens | 747s
+Step 177 | code | mean reward 0.207 | math 5.74e+06/2e+07 code 2.92e+06/1e+07 tokens | 753s
+Step 178 | math | mean reward 0.125 | math 5.79e+06/2e+07 code 2.92e+06/1e+07 tokens | 756s
+Step 179 | math | mean reward 0.074 | math 5.83e+06/2e+07 code 2.92e+06/1e+07 tokens | 759s
+Step 180 | math | mean reward 0.219 | math 5.87e+06/2e+07 code 2.92e+06/1e+07 tokens | 762s
+Step 181 | code | mean reward 0.168 | math 5.87e+06/2e+07 code 2.97e+06/1e+07 tokens | 771s
+Step 182 | math | mean reward 0.082 | math 5.91e+06/2e+07 code 2.97e+06/1e+07 tokens | 774s
+Step 183 | math | mean reward 0.102 | math 5.95e+06/2e+07 code 2.97e+06/1e+07 tokens | 777s
+Step 184 | code | mean reward 0.238 | math 5.95e+06/2e+07 code 3.02e+06/1e+07 tokens | 783s
+Step 185 | math | mean reward 0.195 | math 6e+06/2e+07 code 3.02e+06/1e+07 tokens | 786s
+Step 186 | math | mean reward 0.227 | math 6.04e+06/2e+07 code 3.02e+06/1e+07 tokens | 789s
+Step 187 | math | mean reward 0.098 | math 6.08e+06/2e+07 code 3.02e+06/1e+07 tokens | 792s
+Step 188 | code | mean reward 0.242 | math 6.08e+06/2e+07 code 3.07e+06/1e+07 tokens | 797s
+Step 189 | math | mean reward 0.176 | math 6.12e+06/2e+07 code 3.07e+06/1e+07 tokens | 800s
+Step 190 | math | mean reward 0.168 | math 6.16e+06/2e+07 code 3.07e+06/1e+07 tokens | 803s
+Step 191 | code | mean reward 0.250 | math 6.16e+06/2e+07 code 3.12e+06/1e+07 tokens | 809s
+Step 192 | math | mean reward 0.086 | math 6.2e+06/2e+07 code 3.12e+06/1e+07 tokens | 812s
+Step 193 | math | mean reward 0.195 | math 6.24e+06/2e+07 code 3.12e+06/1e+07 tokens | 814s
+Step 194 | math | mean reward 0.203 | math 6.29e+06/2e+07 code 3.12e+06/1e+07 tokens | 817s
+Step 195 | code | mean reward 0.188 | math 6.29e+06/2e+07 code 3.17e+06/1e+07 tokens | 823s
+Step 196 | math | mean reward 0.160 | math 6.33e+06/2e+07 code 3.17e+06/1e+07 tokens | 826s
+Step 197 | math | mean reward 0.062 | math 6.37e+06/2e+07 code 3.17e+06/1e+07 tokens | 829s
+Step 198 | code | mean reward 0.090 | math 6.37e+06/2e+07 code 3.22e+06/1e+07 tokens | 838s
+Step 199 | math | mean reward 0.062 | math 6.41e+06/2e+07 code 3.22e+06/1e+07 tokens | 840s
+Step 200 | math | mean reward 0.090 | math 6.46e+06/2e+07 code 3.22e+06/1e+07 tokens | 843s
+Saved /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code_m2c1 step 200: C_RL = 1.776e+16 FLOPs | cumulative 2.785e+18 (92.8% of budget)
+Step 201 | code | mean reward 0.074 | math 6.46e+06/2e+07 code 3.28e+06/1e+07 tokens | 854s
+Step 202 | math | mean reward 0.105 | math 6.5e+06/2e+07 code 3.28e+06/1e+07 tokens | 857s
+Step 203 | math | mean reward 0.102 | math 6.54e+06/2e+07 code 3.28e+06/1e+07 tokens | 860s
+Step 204 | math | mean reward 0.156 | math 6.59e+06/2e+07 code 3.28e+06/1e+07 tokens | 863s
+Step 205 | code | mean reward 0.289 | math 6.59e+06/2e+07 code 3.33e+06/1e+07 tokens | 869s
+Step 206 | math | mean reward 0.133 | math 6.62e+06/2e+07 code 3.33e+06/1e+07 tokens | 871s
+Step 207 | math | mean reward 0.191 | math 6.67e+06/2e+07 code 3.33e+06/1e+07 tokens | 874s
+Step 208 | code | mean reward 0.281 | math 6.67e+06/2e+07 code 3.38e+06/1e+07 tokens | 880s
+Step 209 | math | mean reward 0.148 | math 6.71e+06/2e+07 code 3.38e+06/1e+07 tokens | 883s
+Step 210 | math | mean reward 0.082 | math 6.76e+06/2e+07 code 3.38e+06/1e+07 tokens | 886s
+Step 211 | code | mean reward 0.344 | math 6.76e+06/2e+07 code 3.42e+06/1e+07 tokens | 891s
+Step 212 | math | mean reward 0.223 | math 6.8e+06/2e+07 code 3.42e+06/1e+07 tokens | 894s
+Step 213 | math | mean reward 0.188 | math 6.84e+06/2e+07 code 3.42e+06/1e+07 tokens | 897s
+Step 214 | math | mean reward 0.164 | math 6.88e+06/2e+07 code 3.42e+06/1e+07 tokens | 900s
+Step 215 | code | mean reward 0.262 | math 6.88e+06/2e+07 code 3.47e+06/1e+07 tokens | 906s
+Step 216 | math | mean reward 0.070 | math 6.92e+06/2e+07 code 3.47e+06/1e+07 tokens | 908s
+Step 217 | math | mean reward 0.074 | math 6.96e+06/2e+07 code 3.47e+06/1e+07 tokens | 910s
+Step 218 | code | mean reward 0.344 | math 6.96e+06/2e+07 code 3.52e+06/1e+07 tokens | 916s
+Step 219 | math | mean reward 0.129 | math 7.01e+06/2e+07 code 3.52e+06/1e+07 tokens | 919s
+Step 220 | math | mean reward 0.164 | math 7.05e+06/2e+07 code 3.52e+06/1e+07 tokens | 921s
+Step 221 | code | mean reward 0.121 | math 7.05e+06/2e+07 code 3.58e+06/1e+07 tokens | 927s
+Step 222 | math | mean reward 0.172 | math 7.09e+06/2e+07 code 3.58e+06/1e+07 tokens | 930s
+Step 223 | math | mean reward 0.152 | math 7.13e+06/2e+07 code 3.58e+06/1e+07 tokens | 933s
+Step 224 | math | mean reward 0.164 | math 7.17e+06/2e+07 code 3.58e+06/1e+07 tokens | 936s
+Step 225 | code | mean reward 0.262 | math 7.17e+06/2e+07 code 3.63e+06/1e+07 tokens | 942s
+Step 226 | math | mean reward 0.113 | math 7.21e+06/2e+07 code 3.63e+06/1e+07 tokens | 944s
+Step 227 | math | mean reward 0.094 | math 7.25e+06/2e+07 code 3.63e+06/1e+07 tokens | 946s
+Step 228 | math | mean reward 0.172 | math 7.29e+06/2e+07 code 3.63e+06/1e+07 tokens | 948s
+Step 229 | code | mean reward 0.250 | math 7.29e+06/2e+07 code 3.68e+06/1e+07 tokens | 954s
+Step 230 | math | mean reward 0.277 | math 7.33e+06/2e+07 code 3.68e+06/1e+07 tokens | 957s
+Step 231 | math | mean reward 0.117 | math 7.37e+06/2e+07 code 3.68e+06/1e+07 tokens | 960s
+Step 232 | code | mean reward 0.285 | math 7.37e+06/2e+07 code 3.74e+06/1e+07 tokens | 966s
+Step 233 | math | mean reward 0.117 | math 7.41e+06/2e+07 code 3.74e+06/1e+07 tokens | 969s
+Step 234 | math | mean reward 0.145 | math 7.45e+06/2e+07 code 3.74e+06/1e+07 tokens | 972s
+Step 235 | math | mean reward 0.113 | math 7.49e+06/2e+07 code 3.74e+06/1e+07 tokens | 974s
+Step 236 | code | mean reward 0.293 | math 7.49e+06/2e+07 code 3.79e+06/1e+07 tokens | 979s
+Step 237 | math | mean reward 0.164 | math 7.53e+06/2e+07 code 3.79e+06/1e+07 tokens | 982s
+Step 238 | math | mean reward 0.148 | math 7.57e+06/2e+07 code 3.79e+06/1e+07 tokens | 985s
+Step 239 | math | mean reward 0.199 | math 7.61e+06/2e+07 code 3.79e+06/1e+07 tokens | 987s
+Step 240 | code | mean reward 0.375 | math 7.61e+06/2e+07 code 3.85e+06/1e+07 tokens | 993s
+Step 241 | math | mean reward 0.184 | math 7.65e+06/2e+07 code 3.85e+06/1e+07 tokens | 996s
+Step 242 | math | mean reward 0.102 | math 7.69e+06/2e+07 code 3.85e+06/1e+07 tokens | 998s
+Step 243 | math | mean reward 0.102 | math 7.73e+06/2e+07 code 3.85e+06/1e+07 tokens | 1001s
+Step 244 | code | mean reward 0.355 | math 7.73e+06/2e+07 code 3.9e+06/1e+07 tokens | 1007s
+Step 245 | math | mean reward 0.387 | math 7.77e+06/2e+07 code 3.9e+06/1e+07 tokens | 1009s
+Step 246 | math | mean reward 0.211 | math 7.82e+06/2e+07 code 3.9e+06/1e+07 tokens | 1012s
+Step 247 | code | mean reward 0.223 | math 7.82e+06/2e+07 code 3.96e+06/1e+07 tokens | 1018s
+Step 248 | math | mean reward 0.188 | math 7.86e+06/2e+07 code 3.96e+06/1e+07 tokens | 1021s
+Step 249 | math | mean reward 0.066 | math 7.9e+06/2e+07 code 3.96e+06/1e+07 tokens | 1023s
+Step 250 | math | mean reward 0.141 | math 7.94e+06/2e+07 code 3.96e+06/1e+07 tokens | 1026s
+Step 251 | code | mean reward 0.355 | math 7.94e+06/2e+07 code 4.02e+06/1e+07 tokens | 1032s
+Step 252 | math | mean reward 0.156 | math 7.99e+06/2e+07 code 4.02e+06/1e+07 tokens | 1034s
+Step 253 | math | mean reward 0.148 | math 8.03e+06/2e+07 code 4.02e+06/1e+07 tokens | 1037s
+Step 254 | math | mean reward 0.164 | math 8.07e+06/2e+07 code 4.02e+06/1e+07 tokens | 1039s
+Step 255 | code | mean reward 0.207 | math 8.07e+06/2e+07 code 4.07e+06/1e+07 tokens | 1045s
+Step 256 | math | mean reward 0.137 | math 8.11e+06/2e+07 code 4.07e+06/1e+07 tokens | 1048s
+Step 257 | math | mean reward 0.250 | math 8.14e+06/2e+07 code 4.07e+06/1e+07 tokens | 1050s
+Step 258 | code | mean reward 0.301 | math 8.14e+06/2e+07 code 4.13e+06/1e+07 tokens | 1056s
+Step 259 | math | mean reward 0.254 | math 8.18e+06/2e+07 code 4.13e+06/1e+07 tokens | 1059s
+Step 260 | math | mean reward 0.180 | math 8.23e+06/2e+07 code 4.13e+06/1e+07 tokens | 1062s
+Step 261 | math | mean reward 0.066 | math 8.27e+06/2e+07 code 4.13e+06/1e+07 tokens | 1065s
+Step 262 | code | mean reward 0.312 | math 8.27e+06/2e+07 code 4.19e+06/1e+07 tokens | 1071s
+Step 263 | math | mean reward 0.266 | math 8.31e+06/2e+07 code 4.19e+06/1e+07 tokens | 1073s
+Step 264 | math | mean reward 0.188 | math 8.35e+06/2e+07 code 4.19e+06/1e+07 tokens | 1076s
+Step 265 | math | mean reward 0.336 | math 8.39e+06/2e+07 code 4.19e+06/1e+07 tokens | 1079s
+Step 266 | code | mean reward 0.219 | math 8.39e+06/2e+07 code 4.24e+06/1e+07 tokens | 1085s
+Step 267 | math | mean reward 0.227 | math 8.43e+06/2e+07 code 4.24e+06/1e+07 tokens | 1088s
+Step 268 | math | mean reward 0.105 | math 8.48e+06/2e+07 code 4.24e+06/1e+07 tokens | 1090s
+Step 269 | math | mean reward 0.211 | math 8.52e+06/2e+07 code 4.24e+06/1e+07 tokens | 1093s
+Step 270 | code | mean reward 0.344 | math 8.52e+06/2e+07 code 4.29e+06/1e+07 tokens | 1099s
+Step 271 | math | mean reward 0.254 | math 8.56e+06/2e+07 code 4.29e+06/1e+07 tokens | 1101s
+Step 272 | math | mean reward 0.160 | math 8.6e+06/2e+07 code 4.29e+06/1e+07 tokens | 1104s
+Step 273 | code | mean reward 0.148 | math 8.6e+06/2e+07 code 4.35e+06/1e+07 tokens | 1109s
+Step 274 | math | mean reward 0.102 | math 8.64e+06/2e+07 code 4.35e+06/1e+07 tokens | 1112s
+Step 275 | math | mean reward 0.090 | math 8.68e+06/2e+07 code 4.35e+06/1e+07 tokens | 1115s
+Step 276 | math | mean reward 0.137 | math 8.72e+06/2e+07 code 4.35e+06/1e+07 tokens | 1118s
+Step 277 | code | mean reward 0.203 | math 8.72e+06/2e+07 code 4.41e+06/1e+07 tokens | 1123s
+Step 278 | math | mean reward 0.125 | math 8.77e+06/2e+07 code 4.41e+06/1e+07 tokens | 1126s
+Step 279 | math | mean reward 0.086 | math 8.81e+06/2e+07 code 4.41e+06/1e+07 tokens | 1129s
+Step 280 | math | mean reward 0.156 | math 8.85e+06/2e+07 code 4.41e+06/1e+07 tokens | 1131s
+Step 281 | code | mean reward 0.320 | math 8.85e+06/2e+07 code 4.46e+06/1e+07 tokens | 1137s
+Step 282 | math | mean reward 0.207 | math 8.89e+06/2e+07 code 4.46e+06/1e+07 tokens | 1140s
+Step 283 | math | mean reward 0.168 | math 8.94e+06/2e+07 code 4.46e+06/1e+07 tokens | 1143s
+Step 284 | code | mean reward 0.195 | math 8.94e+06/2e+07 code 4.52e+06/1e+07 tokens | 1149s
+Step 285 | math | mean reward 0.160 | math 8.98e+06/2e+07 code 4.52e+06/1e+07 tokens | 1152s
+Step 286 | math | mean reward 0.164 | math 9.02e+06/2e+07 code 4.52e+06/1e+07 tokens | 1155s
+Step 287 | math | mean reward 0.078 | math 9.06e+06/2e+07 code 4.52e+06/1e+07 tokens | 1158s
+Step 288 | code | mean reward 0.309 | math 9.06e+06/2e+07 code 4.57e+06/1e+07 tokens | 1163s
+Step 289 | math | mean reward 0.180 | math 9.1e+06/2e+07 code 4.57e+06/1e+07 tokens | 1166s
+Step 290 | math | mean reward 0.211 | math 9.14e+06/2e+07 code 4.57e+06/1e+07 tokens | 1169s
+Step 291 | math | mean reward 0.023 | math 9.19e+06/2e+07 code 4.57e+06/1e+07 tokens | 1172s
+Step 292 | code | mean reward 0.184 | math 9.19e+06/2e+07 code 4.63e+06/1e+07 tokens | 1178s
+Step 293 | math | mean reward 0.152 | math 9.23e+06/2e+07 code 4.63e+06/1e+07 tokens | 1181s
+Step 294 | math | mean reward 0.168 | math 9.27e+06/2e+07 code 4.63e+06/1e+07 tokens | 1183s
+Step 295 | code | mean reward 0.246 | math 9.27e+06/2e+07 code 4.68e+06/1e+07 tokens | 1189s
+Step 296 | math | mean reward 0.230 | math 9.31e+06/2e+07 code 4.68e+06/1e+07 tokens | 1192s
+Step 297 | math | mean reward 0.188 | math 9.36e+06/2e+07 code 4.68e+06/1e+07 tokens | 1194s
+Step 298 | math | mean reward 0.098 | math 9.4e+06/2e+07 code 4.68e+06/1e+07 tokens | 1197s
+Step 299 | code | mean reward 0.414 | math 9.4e+06/2e+07 code 4.73e+06/1e+07 tokens | 1203s
+Step 300 | math | mean reward 0.039 | math 9.45e+06/2e+07 code 4.73e+06/1e+07 tokens | 1206s
+Saved /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code_m2c1 step 300: C_RL = 2.597e+16 FLOPs | cumulative 2.793e+18 (93.1% of budget)
+Step 301 | math | mean reward 0.105 | math 9.49e+06/2e+07 code 4.73e+06/1e+07 tokens | 1209s
+Step 302 | code | mean reward 0.234 | math 9.49e+06/2e+07 code 4.79e+06/1e+07 tokens | 1216s
+Step 303 | math | mean reward 0.152 | math 9.53e+06/2e+07 code 4.79e+06/1e+07 tokens | 1218s
+Step 304 | math | mean reward 0.148 | math 9.57e+06/2e+07 code 4.79e+06/1e+07 tokens | 1221s
+Step 305 | math | mean reward 0.105 | math 9.61e+06/2e+07 code 4.79e+06/1e+07 tokens | 1224s
+Step 306 | code | mean reward 0.367 | math 9.61e+06/2e+07 code 4.84e+06/1e+07 tokens | 1230s
+Step 307 | math | mean reward 0.254 | math 9.65e+06/2e+07 code 4.84e+06/1e+07 tokens | 1233s
+Step 308 | math | mean reward 0.223 | math 9.69e+06/2e+07 code 4.84e+06/1e+07 tokens | 1235s
+Step 309 | code | mean reward 0.270 | math 9.69e+06/2e+07 code 4.9e+06/1e+07 tokens | 1242s
+Step 310 | math | mean reward 0.098 | math 9.73e+06/2e+07 code 4.9e+06/1e+07 tokens | 1244s
+Step 311 | math | mean reward 0.145 | math 9.78e+06/2e+07 code 4.9e+06/1e+07 tokens | 1247s
+Step 312 | math | mean reward 0.254 | math 9.82e+06/2e+07 code 4.9e+06/1e+07 tokens | 1250s
+Step 313 | code | mean reward 0.145 | math 9.82e+06/2e+07 code 4.95e+06/1e+07 tokens | 1256s
+Step 314 | math | mean reward 0.207 | math 9.86e+06/2e+07 code 4.95e+06/1e+07 tokens | 1258s
+Step 315 | math | mean reward 0.246 | math 9.9e+06/2e+07 code 4.95e+06/1e+07 tokens | 1261s
+Step 316 | math | mean reward 0.234 | math 9.94e+06/2e+07 code 4.95e+06/1e+07 tokens | 1263s
+Step 317 | code | mean reward 0.309 | math 9.94e+06/2e+07 code 5.01e+06/1e+07 tokens | 1269s
+Step 318 | math | mean reward 0.156 | math 9.98e+06/2e+07 code 5.01e+06/1e+07 tokens | 1272s
+Step 319 | math | mean reward 0.172 | math 1e+07/2e+07 code 5.01e+06/1e+07 tokens | 1275s
+Step 320 | math | mean reward 0.160 | math 1.01e+07/2e+07 code 5.01e+06/1e+07 tokens | 1278s
+Step 321 | code | mean reward 0.352 | math 1.01e+07/2e+07 code 5.07e+06/1e+07 tokens | 1284s
+Step 322 | math | mean reward 0.125 | math 1.01e+07/2e+07 code 5.07e+06/1e+07 tokens | 1286s
+Step 323 | math | mean reward 0.137 | math 1.01e+07/2e+07 code 5.07e+06/1e+07 tokens | 1289s
+Step 324 | code | mean reward 0.391 | math 1.01e+07/2e+07 code 5.13e+06/1e+07 tokens | 1295s
+Step 325 | math | mean reward 0.160 | math 1.02e+07/2e+07 code 5.13e+06/1e+07 tokens | 1297s
+Step 326 | math | mean reward 0.203 | math 1.02e+07/2e+07 code 5.13e+06/1e+07 tokens | 1300s
+Step 327 | math | mean reward 0.336 | math 1.03e+07/2e+07 code 5.13e+06/1e+07 tokens | 1302s
+Step 328 | code | mean reward 0.340 | math 1.03e+07/2e+07 code 5.18e+06/1e+07 tokens | 1309s
+Step 329 | math | mean reward 0.145 | math 1.03e+07/2e+07 code 5.18e+06/1e+07 tokens | 1311s
+Step 330 | math | mean reward 0.164 | math 1.03e+07/2e+07 code 5.18e+06/1e+07 tokens | 1314s
+Step 331 | math | mean reward 0.172 | math 1.04e+07/2e+07 code 5.18e+06/1e+07 tokens | 1316s
+Step 332 | code | mean reward 0.242 | math 1.04e+07/2e+07 code 5.24e+06/1e+07 tokens | 1322s
+Step 333 | math | mean reward 0.188 | math 1.04e+07/2e+07 code 5.24e+06/1e+07 tokens | 1325s
+Step 334 | math | mean reward 0.141 | math 1.05e+07/2e+07 code 5.24e+06/1e+07 tokens | 1328s
+Step 335 | math | mean reward 0.184 | math 1.05e+07/2e+07 code 5.24e+06/1e+07 tokens | 1330s
+Step 336 | code | mean reward 0.367 | math 1.05e+07/2e+07 code 5.3e+06/1e+07 tokens | 1337s
+Step 337 | math | mean reward 0.191 | math 1.05e+07/2e+07 code 5.3e+06/1e+07 tokens | 1339s
+Step 338 | math | mean reward 0.062 | math 1.06e+07/2e+07 code 5.3e+06/1e+07 tokens | 1342s
+Step 339 | math | mean reward 0.102 | math 1.06e+07/2e+07 code 5.3e+06/1e+07 tokens | 1344s
+Step 340 | code | mean reward 0.383 | math 1.06e+07/2e+07 code 5.35e+06/1e+07 tokens | 1350s
+Step 341 | math | mean reward 0.145 | math 1.07e+07/2e+07 code 5.35e+06/1e+07 tokens | 1352s
+Step 342 | math | mean reward 0.145 | math 1.07e+07/2e+07 code 5.35e+06/1e+07 tokens | 1355s
+Step 343 | math | mean reward 0.164 | math 1.07e+07/2e+07 code 5.35e+06/1e+07 tokens | 1358s
+Step 344 | code | mean reward 0.227 | math 1.07e+07/2e+07 code 5.42e+06/1e+07 tokens | 1364s
+Step 345 | math | mean reward 0.207 | math 1.08e+07/2e+07 code 5.42e+06/1e+07 tokens | 1366s
+Step 346 | math | mean reward 0.133 | math 1.08e+07/2e+07 code 5.42e+06/1e+07 tokens | 1369s
+Step 347 | math | mean reward 0.227 | math 1.09e+07/2e+07 code 5.42e+06/1e+07 tokens | 1372s
+Step 348 | code | mean reward 0.422 | math 1.09e+07/2e+07 code 5.48e+06/1e+07 tokens | 1378s
+Step 349 | math | mean reward 0.109 | math 1.09e+07/2e+07 code 5.48e+06/1e+07 tokens | 1381s
+Step 350 | math | mean reward 0.117 | math 1.09e+07/2e+07 code 5.48e+06/1e+07 tokens | 1384s
+Step 351 | math | mean reward 0.117 | math 1.1e+07/2e+07 code 5.48e+06/1e+07 tokens | 1386s
+Step 352 | code | mean reward 0.449 | math 1.1e+07/2e+07 code 5.53e+06/1e+07 tokens | 1393s
+Step 353 | math | mean reward 0.168 | math 1.1e+07/2e+07 code 5.53e+06/1e+07 tokens | 1395s
+Step 354 | math | mean reward 0.141 | math 1.11e+07/2e+07 code 5.53e+06/1e+07 tokens | 1398s
+Step 355 | code | mean reward 0.352 | math 1.11e+07/2e+07 code 5.59e+06/1e+07 tokens | 1404s
+Step 356 | math | mean reward 0.207 | math 1.11e+07/2e+07 code 5.59e+06/1e+07 tokens | 1407s
+Step 357 | math | mean reward 0.152 | math 1.11e+07/2e+07 code 5.59e+06/1e+07 tokens | 1409s
+Step 358 | math | mean reward 0.445 | math 1.12e+07/2e+07 code 5.59e+06/1e+07 tokens | 1412s
+Step 359 | code | mean reward 0.219 | math 1.12e+07/2e+07 code 5.64e+06/1e+07 tokens | 1418s
+Step 360 | math | mean reward 0.168 | math 1.12e+07/2e+07 code 5.64e+06/1e+07 tokens | 1421s
+Step 361 | math | mean reward 0.125 | math 1.13e+07/2e+07 code 5.64e+06/1e+07 tokens | 1423s
+Step 362 | math | mean reward 0.270 | math 1.13e+07/2e+07 code 5.64e+06/1e+07 tokens | 1426s
+Step 363 | code | mean reward 0.320 | math 1.13e+07/2e+07 code 5.69e+06/1e+07 tokens | 1432s
+Step 364 | math | mean reward 0.250 | math 1.13e+07/2e+07 code 5.69e+06/1e+07 tokens | 1435s
+Step 365 | math | mean reward 0.191 | math 1.14e+07/2e+07 code 5.69e+06/1e+07 tokens | 1437s
+Step 366 | math | mean reward 0.098 | math 1.14e+07/2e+07 code 5.69e+06/1e+07 tokens | 1440s
+Step 367 | code | mean reward 0.242 | math 1.14e+07/2e+07 code 5.75e+06/1e+07 tokens | 1446s
+Step 368 | math | mean reward 0.160 | math 1.15e+07/2e+07 code 5.75e+06/1e+07 tokens | 1449s
+Step 369 | math | mean reward 0.203 | math 1.15e+07/2e+07 code 5.75e+06/1e+07 tokens | 1451s
+Step 370 | math | mean reward 0.137 | math 1.15e+07/2e+07 code 5.75e+06/1e+07 tokens | 1454s
+Step 371 | code | mean reward 0.258 | math 1.15e+07/2e+07 code 5.81e+06/1e+07 tokens | 1463s
+Step 372 | math | mean reward 0.117 | math 1.16e+07/2e+07 code 5.81e+06/1e+07 tokens | 1466s
+Step 373 | math | mean reward 0.102 | math 1.16e+07/2e+07 code 5.81e+06/1e+07 tokens | 1468s
+Step 374 | math | mean reward 0.086 | math 1.17e+07/2e+07 code 5.81e+06/1e+07 tokens | 1471s
+Step 375 | code | mean reward 0.504 | math 1.17e+07/2e+07 code 5.86e+06/1e+07 tokens | 1477s
+Step 376 | math | mean reward 0.109 | math 1.17e+07/2e+07 code 5.86e+06/1e+07 tokens | 1480s
+Step 377 | math | mean reward 0.102 | math 1.17e+07/2e+07 code 5.86e+06/1e+07 tokens | 1482s
+Step 378 | code | mean reward 0.164 | math 1.17e+07/2e+07 code 5.93e+06/1e+07 tokens | 1488s
+Step 379 | math | mean reward 0.121 | math 1.18e+07/2e+07 code 5.93e+06/1e+07 tokens | 1491s
+Step 380 | math | mean reward 0.109 | math 1.18e+07/2e+07 code 5.93e+06/1e+07 tokens | 1494s
+Step 381 | math | mean reward 0.176 | math 1.19e+07/2e+07 code 5.93e+06/1e+07 tokens | 1497s
+Step 382 | code | mean reward 0.188 | math 1.19e+07/2e+07 code 5.99e+06/1e+07 tokens | 1503s
+Step 383 | math | mean reward 0.117 | math 1.19e+07/2e+07 code 5.99e+06/1e+07 tokens | 1506s
+Step 384 | math | mean reward 0.098 | math 1.19e+07/2e+07 code 5.99e+06/1e+07 tokens | 1509s
+Step 385 | math | mean reward 0.172 | math 1.2e+07/2e+07 code 5.99e+06/1e+07 tokens | 1511s
+Step 386 | math | mean reward 0.227 | math 1.2e+07/2e+07 code 5.99e+06/1e+07 tokens | 1514s
+Step 387 | code | mean reward 0.297 | math 1.2e+07/2e+07 code 6.05e+06/1e+07 tokens | 1520s
+Step 388 | math | mean reward 0.152 | math 1.21e+07/2e+07 code 6.05e+06/1e+07 tokens | 1523s
+Step 389 | math | mean reward 0.195 | math 1.21e+07/2e+07 code 6.05e+06/1e+07 tokens | 1526s
+Step 390 | math | mean reward 0.203 | math 1.21e+07/2e+07 code 6.05e+06/1e+07 tokens | 1529s
+Step 391 | code | mean reward 0.488 | math 1.21e+07/2e+07 code 6.1e+06/1e+07 tokens | 1534s
+Step 392 | math | mean reward 0.320 | math 1.22e+07/2e+07 code 6.1e+06/1e+07 tokens | 1537s
+Step 393 | math | mean reward 0.160 | math 1.22e+07/2e+07 code 6.1e+06/1e+07 tokens | 1540s
+Step 394 | code | mean reward 0.273 | math 1.22e+07/2e+07 code 6.16e+06/1e+07 tokens | 1546s
+Step 395 | math | mean reward 0.094 | math 1.22e+07/2e+07 code 6.16e+06/1e+07 tokens | 1549s
+Step 396 | math | mean reward 0.184 | math 1.23e+07/2e+07 code 6.16e+06/1e+07 tokens | 1551s
+Step 397 | math | mean reward 0.195 | math 1.23e+07/2e+07 code 6.16e+06/1e+07 tokens | 1554s
+Step 398 | code | mean reward 0.262 | math 1.23e+07/2e+07 code 6.22e+06/1e+07 tokens | 1560s
+Step 399 | math | mean reward 0.121 | math 1.24e+07/2e+07 code 6.22e+06/1e+07 tokens | 1563s
+Step 400 | math | mean reward 0.160 | math 1.24e+07/2e+07 code 6.22e+06/1e+07 tokens | 1566s
+Saved /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code_m2c1 step 400: C_RL = 3.414e+16 FLOPs | cumulative 2.802e+18 (93.4% of budget)
+Step 401 | math | mean reward 0.105 | math 1.25e+07/2e+07 code 6.22e+06/1e+07 tokens | 1570s
+Step 402 | code | mean reward 0.324 | math 1.25e+07/2e+07 code 6.28e+06/1e+07 tokens | 1576s
+Step 403 | math | mean reward 0.281 | math 1.25e+07/2e+07 code 6.28e+06/1e+07 tokens | 1578s
+Step 404 | math | mean reward 0.211 | math 1.25e+07/2e+07 code 6.28e+06/1e+07 tokens | 1581s
+Step 405 | math | mean reward 0.070 | math 1.26e+07/2e+07 code 6.28e+06/1e+07 tokens | 1584s
+Step 406 | code | mean reward 0.320 | math 1.26e+07/2e+07 code 6.33e+06/1e+07 tokens | 1590s
+Step 407 | math | mean reward 0.234 | math 1.26e+07/2e+07 code 6.33e+06/1e+07 tokens | 1593s
+Step 408 | math | mean reward 0.121 | math 1.26e+07/2e+07 code 6.33e+06/1e+07 tokens | 1596s
+Step 409 | math | mean reward 0.113 | math 1.27e+07/2e+07 code 6.33e+06/1e+07 tokens | 1599s
+Step 410 | code | mean reward 0.340 | math 1.27e+07/2e+07 code 6.39e+06/1e+07 tokens | 1609s
+Step 411 | math | mean reward 0.066 | math 1.27e+07/2e+07 code 6.39e+06/1e+07 tokens | 1612s
+Step 412 | math | mean reward 0.156 | math 1.28e+07/2e+07 code 6.39e+06/1e+07 tokens | 1615s
+Step 413 | code | mean reward 0.168 | math 1.28e+07/2e+07 code 6.45e+06/1e+07 tokens | 1621s
+Step 414 | math | mean reward 0.137 | math 1.28e+07/2e+07 code 6.45e+06/1e+07 tokens | 1624s
+Step 415 | math | mean reward 0.133 | math 1.29e+07/2e+07 code 6.45e+06/1e+07 tokens | 1627s
+Step 416 | math | mean reward 0.219 | math 1.29e+07/2e+07 code 6.45e+06/1e+07 tokens | 1629s
+Step 417 | code | mean reward 0.316 | math 1.29e+07/2e+07 code 6.5e+06/1e+07 tokens | 1636s
+Step 418 | math | mean reward 0.102 | math 1.29e+07/2e+07 code 6.5e+06/1e+07 tokens | 1638s
+Step 419 | math | mean reward 0.105 | math 1.3e+07/2e+07 code 6.5e+06/1e+07 tokens | 1641s
+Step 420 | math | mean reward 0.117 | math 1.3e+07/2e+07 code 6.5e+06/1e+07 tokens | 1644s
+Step 421 | code | mean reward 0.375 | math 1.3e+07/2e+07 code 6.56e+06/1e+07 tokens | 1650s
+Step 422 | math | mean reward 0.098 | math 1.31e+07/2e+07 code 6.56e+06/1e+07 tokens | 1653s
+Step 423 | math | mean reward 0.152 | math 1.31e+07/2e+07 code 6.56e+06/1e+07 tokens | 1656s
+Step 424 | math | mean reward 0.293 | math 1.31e+07/2e+07 code 6.56e+06/1e+07 tokens | 1658s
+Step 425 | code | mean reward 0.078 | math 1.31e+07/2e+07 code 6.63e+06/1e+07 tokens | 1669s
+Step 426 | math | mean reward 0.156 | math 1.32e+07/2e+07 code 6.63e+06/1e+07 tokens | 1672s
+Step 427 | math | mean reward 0.129 | math 1.32e+07/2e+07 code 6.63e+06/1e+07 tokens | 1674s
+Step 428 | math | mean reward 0.199 | math 1.33e+07/2e+07 code 6.63e+06/1e+07 tokens | 1677s
+Step 429 | code | mean reward 0.426 | math 1.33e+07/2e+07 code 6.68e+06/1e+07 tokens | 1683s
+Step 430 | math | mean reward 0.129 | math 1.33e+07/2e+07 code 6.68e+06/1e+07 tokens | 1686s
+Step 431 | math | mean reward 0.117 | math 1.33e+07/2e+07 code 6.68e+06/1e+07 tokens | 1689s
+Step 432 | math | mean reward 0.172 | math 1.34e+07/2e+07 code 6.68e+06/1e+07 tokens | 1692s
+Step 433 | code | mean reward 0.453 | math 1.34e+07/2e+07 code 6.74e+06/1e+07 tokens | 1698s
+Step 434 | math | mean reward 0.102 | math 1.34e+07/2e+07 code 6.74e+06/1e+07 tokens | 1701s
+Step 435 | math | mean reward 0.090 | math 1.35e+07/2e+07 code 6.74e+06/1e+07 tokens | 1704s
+Step 436 | math | mean reward 0.129 | math 1.35e+07/2e+07 code 6.74e+06/1e+07 tokens | 1707s
+Step 437 | code | mean reward 0.418 | math 1.35e+07/2e+07 code 6.8e+06/1e+07 tokens | 1713s
+Step 438 | math | mean reward 0.148 | math 1.36e+07/2e+07 code 6.8e+06/1e+07 tokens | 1716s
+Step 439 | math | mean reward 0.109 | math 1.36e+07/2e+07 code 6.8e+06/1e+07 tokens | 1719s
+Step 440 | math | mean reward 0.188 | math 1.36e+07/2e+07 code 6.8e+06/1e+07 tokens | 1721s
+Step 441 | code | mean reward 0.441 | math 1.36e+07/2e+07 code 6.85e+06/1e+07 tokens | 1728s
+Step 442 | math | mean reward 0.180 | math 1.37e+07/2e+07 code 6.85e+06/1e+07 tokens | 1730s
+Step 443 | math | mean reward 0.121 | math 1.37e+07/2e+07 code 6.85e+06/1e+07 tokens | 1733s
+Step 444 | code | mean reward 0.238 | math 1.37e+07/2e+07 code 6.92e+06/1e+07 tokens | 1739s
+Step 445 | math | mean reward 0.086 | math 1.38e+07/2e+07 code 6.92e+06/1e+07 tokens | 1742s
+Step 446 | math | mean reward 0.203 | math 1.38e+07/2e+07 code 6.92e+06/1e+07 tokens | 1745s
+Step 447 | math | mean reward 0.137 | math 1.39e+07/2e+07 code 6.92e+06/1e+07 tokens | 1748s
+Step 448 | code | mean reward 0.477 | math 1.39e+07/2e+07 code 6.97e+06/1e+07 tokens | 1754s
+Step 449 | math | mean reward 0.105 | math 1.39e+07/2e+07 code 6.97e+06/1e+07 tokens | 1757s
+Step 450 | math | mean reward 0.094 | math 1.39e+07/2e+07 code 6.97e+06/1e+07 tokens | 1760s
+Step 451 | code | mean reward 0.371 | math 1.39e+07/2e+07 code 7.02e+06/1e+07 tokens | 1768s
+Step 452 | math | mean reward 0.121 | math 1.4e+07/2e+07 code 7.02e+06/1e+07 tokens | 1771s
+Step 453 | math | mean reward 0.098 | math 1.4e+07/2e+07 code 7.02e+06/1e+07 tokens | 1774s
+Step 454 | math | mean reward 0.160 | math 1.41e+07/2e+07 code 7.02e+06/1e+07 tokens | 1777s
+Step 455 | code | mean reward 0.133 | math 1.41e+07/2e+07 code 7.09e+06/1e+07 tokens | 1787s
+Step 456 | math | mean reward 0.059 | math 1.41e+07/2e+07 code 7.09e+06/1e+07 tokens | 1790s
+Step 457 | math | mean reward 0.160 | math 1.42e+07/2e+07 code 7.09e+06/1e+07 tokens | 1793s
+Step 458 | math | mean reward 0.117 | math 1.42e+07/2e+07 code 7.09e+06/1e+07 tokens | 1796s
+Step 459 | code | mean reward 0.398 | math 1.42e+07/2e+07 code 7.14e+06/1e+07 tokens | 1802s
+Step 460 | math | mean reward 0.211 | math 1.42e+07/2e+07 code 7.14e+06/1e+07 tokens | 1805s
+Step 461 | math | mean reward 0.129 | math 1.43e+07/2e+07 code 7.14e+06/1e+07 tokens | 1807s
+Step 462 | code | mean reward 0.379 | math 1.43e+07/2e+07 code 7.19e+06/1e+07 tokens | 1813s
+Step 463 | math | mean reward 0.164 | math 1.43e+07/2e+07 code 7.19e+06/1e+07 tokens | 1816s
+Step 464 | math | mean reward 0.180 | math 1.44e+07/2e+07 code 7.19e+06/1e+07 tokens | 1819s
+Step 465 | math | mean reward 0.172 | math 1.44e+07/2e+07 code 7.19e+06/1e+07 tokens | 1822s
+Step 466 | code | mean reward 0.234 | math 1.44e+07/2e+07 code 7.25e+06/1e+07 tokens | 1833s
+Step 467 | math | mean reward 0.203 | math 1.45e+07/2e+07 code 7.25e+06/1e+07 tokens | 1836s
+Step 468 | math | mean reward 0.055 | math 1.45e+07/2e+07 code 7.25e+06/1e+07 tokens | 1839s
+Step 469 | code | mean reward 0.355 | math 1.45e+07/2e+07 code 7.31e+06/1e+07 tokens | 1845s
+Step 470 | math | mean reward 0.148 | math 1.46e+07/2e+07 code 7.31e+06/1e+07 tokens | 1848s
+Step 471 | math | mean reward 0.133 | math 1.46e+07/2e+07 code 7.31e+06/1e+07 tokens | 1850s
+Step 472 | math | mean reward 0.141 | math 1.46e+07/2e+07 code 7.31e+06/1e+07 tokens | 1853s
+Step 473 | code | mean reward 0.426 | math 1.46e+07/2e+07 code 7.36e+06/1e+07 tokens | 1859s
+Step 474 | math | mean reward 0.105 | math 1.47e+07/2e+07 code 7.36e+06/1e+07 tokens | 1862s
+Step 475 | math | mean reward 0.043 | math 1.48e+07/2e+07 code 7.36e+06/1e+07 tokens | 1865s
+Step 476 | code | mean reward 0.340 | math 1.48e+07/2e+07 code 7.42e+06/1e+07 tokens | 1871s
+Step 477 | math | mean reward 0.094 | math 1.48e+07/2e+07 code 7.42e+06/1e+07 tokens | 1874s
+Step 478 | math | mean reward 0.160 | math 1.49e+07/2e+07 code 7.42e+06/1e+07 tokens | 1877s
+Step 479 | code | mean reward 0.176 | math 1.49e+07/2e+07 code 7.49e+06/1e+07 tokens | 1884s
+Step 480 | math | mean reward 0.047 | math 1.49e+07/2e+07 code 7.49e+06/1e+07 tokens | 1886s
+Step 481 | math | mean reward 0.070 | math 1.5e+07/2e+07 code 7.49e+06/1e+07 tokens | 1889s
+Step 482 | math | mean reward 0.121 | math 1.5e+07/2e+07 code 7.49e+06/1e+07 tokens | 1892s
+Step 483 | code | mean reward 0.215 | math 1.5e+07/2e+07 code 7.55e+06/1e+07 tokens | 1898s
+Step 484 | math | mean reward 0.125 | math 1.51e+07/2e+07 code 7.55e+06/1e+07 tokens | 1901s
+Step 485 | math | mean reward 0.031 | math 1.51e+07/2e+07 code 7.55e+06/1e+07 tokens | 1904s
+Step 486 | code | mean reward 0.242 | math 1.51e+07/2e+07 code 7.61e+06/1e+07 tokens | 1910s
+Step 487 | math | mean reward 0.184 | math 1.52e+07/2e+07 code 7.61e+06/1e+07 tokens | 1913s
+Step 488 | math | mean reward 0.074 | math 1.52e+07/2e+07 code 7.61e+06/1e+07 tokens | 1916s
+Step 489 | math | mean reward 0.055 | math 1.53e+07/2e+07 code 7.61e+06/1e+07 tokens | 1919s
+Step 490 | code | mean reward 0.152 | math 1.53e+07/2e+07 code 7.67e+06/1e+07 tokens | 1925s
+Step 491 | math | mean reward 0.148 | math 1.53e+07/2e+07 code 7.67e+06/1e+07 tokens | 1928s
+Step 492 | math | mean reward 0.062 | math 1.54e+07/2e+07 code 7.67e+06/1e+07 tokens | 1931s
+Step 493 | code | mean reward 0.223 | math 1.54e+07/2e+07 code 7.73e+06/1e+07 tokens | 1942s
+Step 494 | math | mean reward 0.137 | math 1.54e+07/2e+07 code 7.73e+06/1e+07 tokens | 1945s
+Step 495 | math | mean reward 0.172 | math 1.55e+07/2e+07 code 7.73e+06/1e+07 tokens | 1948s
+Step 496 | code | mean reward 0.113 | math 1.55e+07/2e+07 code 7.8e+06/1e+07 tokens | 1954s
+Step 497 | math | mean reward 0.078 | math 1.56e+07/2e+07 code 7.8e+06/1e+07 tokens | 1957s
+Step 498 | math | mean reward 0.113 | math 1.56e+07/2e+07 code 7.8e+06/1e+07 tokens | 1960s
+Step 499 | code | mean reward 0.121 | math 1.56e+07/2e+07 code 7.85e+06/1e+07 tokens | 1966s
+Step 500 | math | mean reward 0.164 | math 1.57e+07/2e+07 code 7.85e+06/1e+07 tokens | 1969s
+Saved /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code_m2c1 step 500: C_RL = 4.339e+16 FLOPs | cumulative 2.811e+18 (93.7% of budget)
+Step 501 | math | mean reward 0.094 | math 1.57e+07/2e+07 code 7.85e+06/1e+07 tokens | 1973s
+Step 502 | code | mean reward 0.234 | math 1.57e+07/2e+07 code 7.91e+06/1e+07 tokens | 1980s
+Step 503 | math | mean reward 0.160 | math 1.58e+07/2e+07 code 7.91e+06/1e+07 tokens | 1983s
+Step 504 | math | mean reward 0.043 | math 1.58e+07/2e+07 code 7.91e+06/1e+07 tokens | 1986s
+Step 505 | code | mean reward 0.215 | math 1.58e+07/2e+07 code 7.97e+06/1e+07 tokens | 1992s
+Step 506 | math | mean reward 0.035 | math 1.59e+07/2e+07 code 7.97e+06/1e+07 tokens | 1995s
+Step 507 | math | mean reward 0.055 | math 1.59e+07/2e+07 code 7.97e+06/1e+07 tokens | 1998s
+Step 508 | code | mean reward 0.211 | math 1.59e+07/2e+07 code 8.02e+06/1e+07 tokens | 2004s
+Step 509 | math | mean reward 0.098 | math 1.6e+07/2e+07 code 8.02e+06/1e+07 tokens | 2007s
+Step 510 | math | mean reward 0.102 | math 1.61e+07/2e+07 code 8.02e+06/1e+07 tokens | 2010s
+Step 511 | code | mean reward 0.340 | math 1.61e+07/2e+07 code 8.08e+06/1e+07 tokens | 2016s
+Step 512 | math | mean reward 0.047 | math 1.61e+07/2e+07 code 8.08e+06/1e+07 tokens | 2019s
+Step 513 | math | mean reward 0.105 | math 1.62e+07/2e+07 code 8.08e+06/1e+07 tokens | 2022s
+Step 514 | code | mean reward 0.273 | math 1.62e+07/2e+07 code 8.13e+06/1e+07 tokens | 2028s
+Step 515 | math | mean reward 0.066 | math 1.62e+07/2e+07 code 8.13e+06/1e+07 tokens | 2031s
+Step 516 | math | mean reward 0.062 | math 1.63e+07/2e+07 code 8.13e+06/1e+07 tokens | 2034s
+Step 517 | code | mean reward 0.422 | math 1.63e+07/2e+07 code 8.18e+06/1e+07 tokens | 2040s
+Step 518 | math | mean reward 0.109 | math 1.63e+07/2e+07 code 8.18e+06/1e+07 tokens | 2043s
+Step 519 | math | mean reward 0.023 | math 1.64e+07/2e+07 code 8.18e+06/1e+07 tokens | 2046s
+Step 520 | code | mean reward 0.145 | math 1.64e+07/2e+07 code 8.24e+06/1e+07 tokens | 2052s
+Step 521 | math | mean reward 0.047 | math 1.65e+07/2e+07 code 8.24e+06/1e+07 tokens | 2055s
+Step 522 | math | mean reward 0.137 | math 1.65e+07/2e+07 code 8.24e+06/1e+07 tokens | 2058s
+Step 523 | code | mean reward 0.332 | math 1.65e+07/2e+07 code 8.3e+06/1e+07 tokens | 2064s
+Step 524 | math | mean reward 0.039 | math 1.66e+07/2e+07 code 8.3e+06/1e+07 tokens | 2067s
+Step 525 | math | mean reward 0.027 | math 1.66e+07/2e+07 code 8.3e+06/1e+07 tokens | 2070s
+Step 526 | code | mean reward 0.164 | math 1.66e+07/2e+07 code 8.35e+06/1e+07 tokens | 2076s
+Step 527 | math | mean reward 0.098 | math 1.67e+07/2e+07 code 8.35e+06/1e+07 tokens | 2079s
+Step 528 | math | mean reward 0.113 | math 1.67e+07/2e+07 code 8.35e+06/1e+07 tokens | 2082s
+Step 529 | code | mean reward 0.270 | math 1.67e+07/2e+07 code 8.4e+06/1e+07 tokens | 2088s
+Step 530 | math | mean reward 0.043 | math 1.68e+07/2e+07 code 8.4e+06/1e+07 tokens | 2091s
+Step 531 | math | mean reward 0.094 | math 1.69e+07/2e+07 code 8.4e+06/1e+07 tokens | 2094s
+Step 532 | code | mean reward 0.078 | math 1.69e+07/2e+07 code 8.46e+06/1e+07 tokens | 2100s
+Step 533 | math | mean reward 0.051 | math 1.69e+07/2e+07 code 8.46e+06/1e+07 tokens | 2103s
+Step 534 | math | mean reward 0.230 | math 1.7e+07/2e+07 code 8.46e+06/1e+07 tokens | 2106s
+Step 535 | code | mean reward 0.219 | math 1.7e+07/2e+07 code 8.52e+06/1e+07 tokens | 2112s
+Step 536 | math | mean reward 0.152 | math 1.7e+07/2e+07 code 8.52e+06/1e+07 tokens | 2115s
+Step 537 | math | mean reward 0.105 | math 1.71e+07/2e+07 code 8.52e+06/1e+07 tokens | 2118s
+Step 538 | code | mean reward 0.160 | math 1.71e+07/2e+07 code 8.57e+06/1e+07 tokens | 2124s
+Step 539 | math | mean reward 0.074 | math 1.71e+07/2e+07 code 8.57e+06/1e+07 tokens | 2127s
+Step 540 | math | mean reward 0.133 | math 1.72e+07/2e+07 code 8.57e+06/1e+07 tokens | 2130s
+Step 541 | code | mean reward 0.121 | math 1.72e+07/2e+07 code 8.63e+06/1e+07 tokens | 2136s
+Step 542 | math | mean reward 0.066 | math 1.72e+07/2e+07 code 8.63e+06/1e+07 tokens | 2139s
+Step 543 | math | mean reward 0.035 | math 1.73e+07/2e+07 code 8.63e+06/1e+07 tokens | 2142s
+Step 544 | code | mean reward 0.172 | math 1.73e+07/2e+07 code 8.68e+06/1e+07 tokens | 2153s
+Step 545 | math | mean reward 0.082 | math 1.73e+07/2e+07 code 8.68e+06/1e+07 tokens | 2155s
+Step 546 | math | mean reward 0.074 | math 1.74e+07/2e+07 code 8.68e+06/1e+07 tokens | 2158s
+Step 547 | math | mean reward 0.062 | math 1.74e+07/2e+07 code 8.68e+06/1e+07 tokens | 2161s
+Step 548 | code | mean reward 0.219 | math 1.74e+07/2e+07 code 8.74e+06/1e+07 tokens | 2168s
+Step 549 | math | mean reward 0.094 | math 1.75e+07/2e+07 code 8.74e+06/1e+07 tokens | 2170s
+Step 550 | math | mean reward 0.082 | math 1.75e+07/2e+07 code 8.74e+06/1e+07 tokens | 2173s
+Step 551 | code | mean reward 0.254 | math 1.75e+07/2e+07 code 8.79e+06/1e+07 tokens | 2179s
+Step 552 | math | mean reward 0.027 | math 1.76e+07/2e+07 code 8.79e+06/1e+07 tokens | 2182s
+Step 553 | math | mean reward 0.035 | math 1.76e+07/2e+07 code 8.79e+06/1e+07 tokens | 2185s
+Step 554 | code | mean reward 0.156 | math 1.76e+07/2e+07 code 8.85e+06/1e+07 tokens | 2191s
+Step 555 | math | mean reward 0.055 | math 1.76e+07/2e+07 code 8.85e+06/1e+07 tokens | 2194s
+Step 556 | math | mean reward 0.074 | math 1.77e+07/2e+07 code 8.85e+06/1e+07 tokens | 2197s
+Step 557 | code | mean reward 0.219 | math 1.77e+07/2e+07 code 8.9e+06/1e+07 tokens | 2203s
+Step 558 | math | mean reward 0.062 | math 1.77e+07/2e+07 code 8.9e+06/1e+07 tokens | 2206s
+Step 559 | math | mean reward 0.184 | math 1.78e+07/2e+07 code 8.9e+06/1e+07 tokens | 2209s
+Step 560 | math | mean reward 0.051 | math 1.78e+07/2e+07 code 8.9e+06/1e+07 tokens | 2212s
+Step 561 | code | mean reward 0.195 | math 1.78e+07/2e+07 code 8.96e+06/1e+07 tokens | 2223s
+Step 562 | math | mean reward 0.078 | math 1.79e+07/2e+07 code 8.96e+06/1e+07 tokens | 2226s
+Step 563 | math | mean reward 0.047 | math 1.79e+07/2e+07 code 8.96e+06/1e+07 tokens | 2229s
+Step 564 | code | mean reward 0.195 | math 1.79e+07/2e+07 code 9.01e+06/1e+07 tokens | 2235s
+Step 565 | math | mean reward 0.133 | math 1.8e+07/2e+07 code 9.01e+06/1e+07 tokens | 2238s
+Step 566 | math | mean reward 0.070 | math 1.8e+07/2e+07 code 9.01e+06/1e+07 tokens | 2240s
+Step 567 | math | mean reward 0.020 | math 1.81e+07/2e+07 code 9.01e+06/1e+07 tokens | 2243s
+Step 568 | code | mean reward 0.281 | math 1.81e+07/2e+07 code 9.07e+06/1e+07 tokens | 2249s
+Step 569 | math | mean reward 0.047 | math 1.81e+07/2e+07 code 9.07e+06/1e+07 tokens | 2252s
+Step 570 | math | mean reward 0.094 | math 1.82e+07/2e+07 code 9.07e+06/1e+07 tokens | 2255s
+Step 571 | code | mean reward 0.254 | math 1.82e+07/2e+07 code 9.13e+06/1e+07 tokens | 2261s
+Step 572 | math | mean reward 0.105 | math 1.82e+07/2e+07 code 9.13e+06/1e+07 tokens | 2264s
+Step 573 | math | mean reward 0.113 | math 1.82e+07/2e+07 code 9.13e+06/1e+07 tokens | 2267s
+Step 574 | math | mean reward 0.047 | math 1.83e+07/2e+07 code 9.13e+06/1e+07 tokens | 2270s
+Step 575 | code | mean reward 0.254 | math 1.83e+07/2e+07 code 9.18e+06/1e+07 tokens | 2276s
+Step 576 | math | mean reward 0.090 | math 1.83e+07/2e+07 code 9.18e+06/1e+07 tokens | 2279s
+Step 577 | math | mean reward 0.082 | math 1.84e+07/2e+07 code 9.18e+06/1e+07 tokens | 2281s
+Step 578 | code | mean reward 0.090 | math 1.84e+07/2e+07 code 9.23e+06/1e+07 tokens | 2288s
+Step 579 | math | mean reward 0.023 | math 1.84e+07/2e+07 code 9.23e+06/1e+07 tokens | 2291s
+Step 580 | math | mean reward 0.074 | math 1.85e+07/2e+07 code 9.23e+06/1e+07 tokens | 2293s
+Step 581 | code | mean reward 0.152 | math 1.85e+07/2e+07 code 9.29e+06/1e+07 tokens | 2300s
+Step 582 | math | mean reward 0.148 | math 1.85e+07/2e+07 code 9.29e+06/1e+07 tokens | 2302s
+Step 583 | math | mean reward 0.066 | math 1.86e+07/2e+07 code 9.29e+06/1e+07 tokens | 2305s
+Step 584 | math | mean reward 0.082 | math 1.86e+07/2e+07 code 9.29e+06/1e+07 tokens | 2308s
+Step 585 | code | mean reward 0.246 | math 1.86e+07/2e+07 code 9.34e+06/1e+07 tokens | 2317s
+Step 586 | math | mean reward 0.105 | math 1.86e+07/2e+07 code 9.34e+06/1e+07 tokens | 2320s
+Step 587 | math | mean reward 0.129 | math 1.87e+07/2e+07 code 9.34e+06/1e+07 tokens | 2323s
+Step 588 | math | mean reward 0.109 | math 1.87e+07/2e+07 code 9.34e+06/1e+07 tokens | 2325s
+Step 589 | code | mean reward 0.070 | math 1.87e+07/2e+07 code 9.4e+06/1e+07 tokens | 2332s
+Step 590 | math | mean reward 0.098 | math 1.88e+07/2e+07 code 9.4e+06/1e+07 tokens | 2334s
+Step 591 | math | mean reward 0.031 | math 1.88e+07/2e+07 code 9.4e+06/1e+07 tokens | 2337s
+Step 592 | code | mean reward 0.227 | math 1.88e+07/2e+07 code 9.45e+06/1e+07 tokens | 2343s
+Step 593 | math | mean reward 0.129 | math 1.88e+07/2e+07 code 9.45e+06/1e+07 tokens | 2346s
+Step 594 | math | mean reward 0.047 | math 1.89e+07/2e+07 code 9.45e+06/1e+07 tokens | 2349s
+Step 595 | math | mean reward 0.082 | math 1.89e+07/2e+07 code 9.45e+06/1e+07 tokens | 2352s
+Step 596 | code | mean reward 0.219 | math 1.89e+07/2e+07 code 9.5e+06/1e+07 tokens | 2358s
+Step 597 | math | mean reward 0.078 | math 1.9e+07/2e+07 code 9.5e+06/1e+07 tokens | 2361s
+Step 598 | math | mean reward 0.055 | math 1.9e+07/2e+07 code 9.5e+06/1e+07 tokens | 2364s
+Step 599 | code | mean reward 0.293 | math 1.9e+07/2e+07 code 9.56e+06/1e+07 tokens | 2370s
+Step 600 | math | mean reward 0.074 | math 1.91e+07/2e+07 code 9.56e+06/1e+07 tokens | 2373s
+Saved /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code_m2c1 step 600: C_RL = 5.316e+16 FLOPs | cumulative 2.821e+18 (94.0% of budget)
+Step 601 | math | mean reward 0.078 | math 1.91e+07/2e+07 code 9.56e+06/1e+07 tokens | 2376s
+Step 602 | math | mean reward 0.074 | math 1.91e+07/2e+07 code 9.56e+06/1e+07 tokens | 2379s
+Step 603 | code | mean reward 0.184 | math 1.91e+07/2e+07 code 9.61e+06/1e+07 tokens | 2385s
+Step 604 | math | mean reward 0.043 | math 1.92e+07/2e+07 code 9.61e+06/1e+07 tokens | 2388s
+Step 605 | math | mean reward 0.035 | math 1.92e+07/2e+07 code 9.61e+06/1e+07 tokens | 2391s
+Step 606 | math | mean reward 0.047 | math 1.93e+07/2e+07 code 9.61e+06/1e+07 tokens | 2394s
+Step 607 | code | mean reward 0.270 | math 1.93e+07/2e+07 code 9.67e+06/1e+07 tokens | 2400s
+Step 608 | math | mean reward 0.125 | math 1.93e+07/2e+07 code 9.67e+06/1e+07 tokens | 2403s
+Step 609 | math | mean reward 0.043 | math 1.93e+07/2e+07 code 9.67e+06/1e+07 tokens | 2406s
+Step 610 | code | mean reward 0.242 | math 1.93e+07/2e+07 code 9.72e+06/1e+07 tokens | 2412s
+Step 611 | math | mean reward 0.082 | math 1.94e+07/2e+07 code 9.72e+06/1e+07 tokens | 2415s
+Step 612 | math | mean reward 0.074 | math 1.94e+07/2e+07 code 9.72e+06/1e+07 tokens | 2418s
+Step 613 | math | mean reward 0.160 | math 1.95e+07/2e+07 code 9.72e+06/1e+07 tokens | 2421s
+Step 614 | code | mean reward 0.227 | math 1.95e+07/2e+07 code 9.78e+06/1e+07 tokens | 2427s
+Step 615 | math | mean reward 0.094 | math 1.95e+07/2e+07 code 9.78e+06/1e+07 tokens | 2430s
+Step 616 | math | mean reward 0.074 | math 1.96e+07/2e+07 code 9.78e+06/1e+07 tokens | 2433s
+Step 617 | math | mean reward 0.129 | math 1.96e+07/2e+07 code 9.78e+06/1e+07 tokens | 2436s
+Step 618 | code | mean reward 0.312 | math 1.96e+07/2e+07 code 9.83e+06/1e+07 tokens | 2442s
+Step 619 | math | mean reward 0.098 | math 1.96e+07/2e+07 code 9.83e+06/1e+07 tokens | 2445s
+Step 620 | math | mean reward 0.113 | math 1.97e+07/2e+07 code 9.83e+06/1e+07 tokens | 2447s
+Step 621 | code | mean reward 0.070 | math 1.97e+07/2e+07 code 9.89e+06/1e+07 tokens | 2454s
+Step 622 | math | mean reward 0.039 | math 1.97e+07/2e+07 code 9.89e+06/1e+07 tokens | 2456s
+Step 623 | math | mean reward 0.078 | math 1.98e+07/2e+07 code 9.89e+06/1e+07 tokens | 2459s
+Step 624 | math | mean reward 0.105 | math 1.98e+07/2e+07 code 9.89e+06/1e+07 tokens | 2462s
+Step 625 | code | mean reward 0.227 | math 1.98e+07/2e+07 code 9.94e+06/1e+07 tokens | 2468s
+Step 626 | math | mean reward 0.074 | math 1.99e+07/2e+07 code 9.94e+06/1e+07 tokens | 2471s
+Step 627 | math | mean reward 0.059 | math 1.99e+07/2e+07 code 9.94e+06/1e+07 tokens | 2474s
+Step 628 | code | mean reward 0.141 | math 1.99e+07/2e+07 code 1e+07/1e+07 tokens | 2480s
+Step 629 | math | mean reward 0.164 | math 1.99e+07/2e+07 code 1e+07/1e+07 tokens | 2483s
+Step 630 | math | mean reward 0.062 | math 2e+07/2e+07 code 1e+07/1e+07 tokens | 2486s
+Step 631 | math | mean reward 0.023 | math 2e+07/2e+07 code 1e+07/1e+07 tokens | 2489s
+Saved /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code_m2c1 step 631: C_RL = 5.600e+16 FLOPs | cumulative 2.823e+18 (94.1% of budget)
+Autodetected device type: cuda
+Model: rl:d14_code_m2c1:100 | official solver | config: {'num_samples': 1, 'temperature': 0.0, 'top_k': 50, 'max_new_tokens': 512, 'math_aggregation': 'first', 'code_selection': 'first'}
+Evaluating on 638 problems from data/val
+  [640/638] running accuracy 35.62% | 11s
+================================================================================
+              code/mbpp_easy:   4.40%  (n=91)
+            code/python_math:  55.50%  (n=200)
+             math/arithmetic:  35.50%  (n=200)
+             math/gsm8k_easy:  21.77%  (n=147)
+                 family code:  29.95%
+                 family math:  28.63%
+                 FINAL SCORE:  29.29
+--------------------------------------------------------------------------------
+      inference tokens: mean 145 / max 613 per problem (allowance 16,384; inference FLOPs, not charged: 4.83e+10 per problem)
+            C_pretrain: 2.678e+18 FLOPs ( 89.26% of budget)
+                 C_SFT: 8.962e+16 FLOPs (  2.99% of budget)
+                  C_RL: 9.173e+15 FLOPs (  0.31% of budget)
+               C_total: 2.777e+18 FLOPs ( 92.55% of budget B=3.0e+18)
+                status: OK, within budget
+     C_data (not in B): 0.000e+00 FLOPs declared for data selection
+Evaluation time: 31s
+Wrote results/rl_d14_code_m2c1_s100.json
+Wrote results/rl_d14_code_m2c1_s100_outputs.jsonl
+Autodetected device type: cuda
+Model: rl:d14_code_m2c1:200 | official solver | config: {'num_samples': 1, 'temperature': 0.0, 'top_k': 50, 'max_new_tokens': 512, 'math_aggregation': 'first', 'code_selection': 'first'}
+Evaluating on 638 problems from data/val
+  [640/638] running accuracy 39.38% | 11s
+================================================================================
+              code/mbpp_easy:   4.40%  (n=91)
+            code/python_math:  58.50%  (n=200)
+             math/arithmetic:  45.00%  (n=200)
+             math/gsm8k_easy:  22.45%  (n=147)
+                 family code:  31.45%
+                 family math:  33.72%
+                 FINAL SCORE:  32.59
+--------------------------------------------------------------------------------
+      inference tokens: mean 155 / max 665 per problem (allowance 16,384; inference FLOPs, not charged: 5.17e+10 per problem)
+            C_pretrain: 2.678e+18 FLOPs ( 89.26% of budget)
+                 C_SFT: 8.962e+16 FLOPs (  2.99% of budget)
+                  C_RL: 1.776e+16 FLOPs (  0.59% of budget)
+               C_total: 2.785e+18 FLOPs ( 92.84% of budget B=3.0e+18)
+                status: OK, within budget
+     C_data (not in B): 0.000e+00 FLOPs declared for data selection
+Evaluation time: 12s
+Wrote results/rl_d14_code_m2c1_s200.json
+Wrote results/rl_d14_code_m2c1_s200_outputs.jsonl
+Autodetected device type: cuda
+Model: rl:d14_code_m2c1:300 | official solver | config: {'num_samples': 1, 'temperature': 0.0, 'top_k': 50, 'max_new_tokens': 512, 'math_aggregation': 'first', 'code_selection': 'first'}
+Evaluating on 638 problems from data/val
+  [640/638] running accuracy 40.00% | 11s
+================================================================================
+              code/mbpp_easy:   4.40%  (n=91)
+            code/python_math:  58.00%  (n=200)
+             math/arithmetic:  35.00%  (n=200)
+             math/gsm8k_easy:  28.57%  (n=147)
+                 family code:  31.20%
+                 family math:  31.79%
+                 FINAL SCORE:  31.49
+--------------------------------------------------------------------------------
+      inference tokens: mean 140 / max 593 per problem (allowance 16,384; inference FLOPs, not charged: 4.66e+10 per problem)
+            C_pretrain: 2.678e+18 FLOPs ( 89.26% of budget)
+                 C_SFT: 8.962e+16 FLOPs (  2.99% of budget)
+                  C_RL: 2.597e+16 FLOPs (  0.87% of budget)
+               C_total: 2.793e+18 FLOPs ( 93.11% of budget B=3.0e+18)
+                status: OK, within budget
+     C_data (not in B): 0.000e+00 FLOPs declared for data selection
+Evaluation time: 12s
+Wrote results/rl_d14_code_m2c1_s300.json
+Wrote results/rl_d14_code_m2c1_s300_outputs.jsonl
+Autodetected device type: cuda
+Model: rl:d14_code_m2c1:400 | official solver | config: {'num_samples': 1, 'temperature': 0.0, 'top_k': 50, 'max_new_tokens': 512, 'math_aggregation': 'first', 'code_selection': 'first'}
+Evaluating on 638 problems from data/val
+  [640/638] running accuracy 31.25% | 12s
+================================================================================
+              code/mbpp_easy:   2.20%  (n=91)
+            code/python_math:  55.00%  (n=200)
+             math/arithmetic:  26.50%  (n=200)
+             math/gsm8k_easy:  26.53%  (n=147)
+                 family code:  28.60%
+                 family math:  26.52%
+                 FINAL SCORE:  27.56
+--------------------------------------------------------------------------------
+      inference tokens: mean 144 / max 802 per problem (allowance 16,384; inference FLOPs, not charged: 4.80e+10 per problem)
+            C_pretrain: 2.678e+18 FLOPs ( 89.26% of budget)
+                 C_SFT: 8.962e+16 FLOPs (  2.99% of budget)
+                  C_RL: 3.414e+16 FLOPs (  1.14% of budget)
+               C_total: 2.802e+18 FLOPs ( 93.38% of budget B=3.0e+18)
+                status: OK, within budget
+     C_data (not in B): 0.000e+00 FLOPs declared for data selection
+Evaluation time: 12s
+Wrote results/rl_d14_code_m2c1_s400.json
+Wrote results/rl_d14_code_m2c1_s400_outputs.jsonl
+Autodetected device type: cuda
+Model: rl:d14_code_m2c1:500 | official solver | config: {'num_samples': 1, 'temperature': 0.0, 'top_k': 50, 'max_new_tokens': 512, 'math_aggregation': 'first', 'code_selection': 'first'}
+Evaluating on 638 problems from data/val
+  [640/638] running accuracy 28.75% | 12s
+================================================================================
+              code/mbpp_easy:   4.40%  (n=91)
+            code/python_math:  53.50%  (n=200)
+             math/arithmetic:  13.00%  (n=200)
+             math/gsm8k_easy:  17.69%  (n=147)
+                 family code:  28.95%
+                 family math:  15.34%
+                 FINAL SCORE:  22.15
+--------------------------------------------------------------------------------
+      inference tokens: mean 165 / max 802 per problem (allowance 16,384; inference FLOPs, not charged: 5.52e+10 per problem)
+            C_pretrain: 2.678e+18 FLOPs ( 89.26% of budget)
+                 C_SFT: 8.962e+16 FLOPs (  2.99% of budget)
+                  C_RL: 4.339e+16 FLOPs (  1.45% of budget)
+               C_total: 2.811e+18 FLOPs ( 93.69% of budget B=3.0e+18)
+                status: OK, within budget
+     C_data (not in B): 0.000e+00 FLOPs declared for data selection
+Evaluation time: 12s
+Wrote results/rl_d14_code_m2c1_s500.json
+Wrote results/rl_d14_code_m2c1_s500_outputs.jsonl
+Autodetected device type: cuda
+Model: rl:d14_code_m2c1:600 | official solver | config: {'num_samples': 1, 'temperature': 0.0, 'top_k': 50, 'max_new_tokens': 512, 'math_aggregation': 'first', 'code_selection': 'first'}
+Evaluating on 638 problems from data/val
+  [640/638] running accuracy 25.62% | 12s
+================================================================================
+              code/mbpp_easy:   3.30%  (n=91)
+            code/python_math:  44.50%  (n=200)
+             math/arithmetic:  18.00%  (n=200)
+             math/gsm8k_easy:  21.77%  (n=147)
+                 family code:  23.90%
+                 family math:  19.88%
+                 FINAL SCORE:  21.89
+--------------------------------------------------------------------------------
+      inference tokens: mean 164 / max 802 per problem (allowance 16,384; inference FLOPs, not charged: 5.51e+10 per problem)
+            C_pretrain: 2.678e+18 FLOPs ( 89.26% of budget)
+                 C_SFT: 8.962e+16 FLOPs (  2.99% of budget)
+                  C_RL: 5.316e+16 FLOPs (  1.77% of budget)
+               C_total: 2.821e+18 FLOPs ( 94.02% of budget B=3.0e+18)
+                status: OK, within budget
+     C_data (not in B): 0.000e+00 FLOPs declared for data selection
+Evaluation time: 30s
+Wrote results/rl_d14_code_m2c1_s600.json
+Wrote results/rl_d14_code_m2c1_s600_outputs.jsonl
+Autodetected device type: cuda
+Model: rl:d14_code_m2c1:631 | official solver | config: {'num_samples': 1, 'temperature': 0.0, 'top_k': 50, 'max_new_tokens': 512, 'math_aggregation': 'first', 'code_selection': 'first'}
+Evaluating on 638 problems from data/val
+  [640/638] running accuracy 23.75% | 12s
+================================================================================
+              code/mbpp_easy:   5.49%  (n=91)
+            code/python_math:  45.00%  (n=200)
+             math/arithmetic:  14.50%  (n=200)
+             math/gsm8k_easy:  23.81%  (n=147)
+                 family code:  25.25%
+                 family math:  19.15%
+                 FINAL SCORE:  22.20
+--------------------------------------------------------------------------------
+      inference tokens: mean 157 / max 663 per problem (allowance 16,384; inference FLOPs, not charged: 5.25e+10 per problem)
+            C_pretrain: 2.678e+18 FLOPs ( 89.26% of budget)
+                 C_SFT: 8.962e+16 FLOPs (  2.99% of budget)
+                  C_RL: 5.600e+16 FLOPs (  1.87% of budget)
+               C_total: 2.823e+18 FLOPs ( 94.11% of budget B=3.0e+18)
+                status: OK, within budget
+     C_data (not in B): 0.000e+00 FLOPs declared for data selection
+Evaluation time: 31s
+Wrote results/rl_d14_code_m2c1_s631.json
+Wrote results/rl_d14_code_m2c1_s631_outputs.jsonl
+Autodetected device type: cuda
+RL budget: 1e+07 math tokens + 1e+07 code tokens | sources: ['gsm8k', 'tinygsm', 'mbpp']
+Step 1 | math | mean reward 0.031 | math 5.32e+04/1e+07 code 0/1e+07 tokens | 11s
+Step 2 | code | mean reward 0.465 | math 5.32e+04/1e+07 code 5.1e+04/1e+07 tokens | 17s
+Step 3 | code | mean reward 0.367 | math 5.32e+04/1e+07 code 9.84e+04/1e+07 tokens | 23s
+Step 4 | math | mean reward 0.035 | math 1.12e+05/1e+07 code 9.84e+04/1e+07 tokens | 25s
+Step 5 | code | mean reward 0.250 | math 1.12e+05/1e+07 code 1.59e+05/1e+07 tokens | 31s
+Step 6 | math | mean reward 0.023 | math 1.72e+05/1e+07 code 1.59e+05/1e+07 tokens | 34s
+Step 7 | code | mean reward 0.418 | math 1.72e+05/1e+07 code 2.11e+05/1e+07 tokens | 40s
+Step 8 | math | mean reward 0.102 | math 2.26e+05/1e+07 code 2.11e+05/1e+07 tokens | 43s
+Step 9 | code | mean reward 0.496 | math 2.26e+05/1e+07 code 2.6e+05/1e+07 tokens | 48s
+Step 10 | math | mean reward 0.082 | math 2.83e+05/1e+07 code 2.6e+05/1e+07 tokens | 51s
+Step 11 | code | mean reward 0.402 | math 2.83e+05/1e+07 code 3.13e+05/1e+07 tokens | 57s
+Step 12 | math | mean reward 0.031 | math 3.36e+05/1e+07 code 3.13e+05/1e+07 tokens | 60s
+Step 13 | code | mean reward 0.500 | math 3.36e+05/1e+07 code 3.64e+05/1e+07 tokens | 69s
+Step 14 | math | mean reward 0.047 | math 3.91e+05/1e+07 code 3.64e+05/1e+07 tokens | 72s
+Step 15 | code | mean reward 0.508 | math 3.91e+05/1e+07 code 4.09e+05/1e+07 tokens | 77s
+Step 16 | math | mean reward 0.035 | math 4.51e+05/1e+07 code 4.09e+05/1e+07 tokens | 80s
+Step 17 | code | mean reward 0.441 | math 4.51e+05/1e+07 code 4.61e+05/1e+07 tokens | 90s
+Step 18 | math | mean reward 0.062 | math 5.07e+05/1e+07 code 4.61e+05/1e+07 tokens | 93s
+Step 19 | code | mean reward 0.457 | math 5.07e+05/1e+07 code 5.15e+05/1e+07 tokens | 99s
+Step 20 | math | mean reward 0.027 | math 5.66e+05/1e+07 code 5.15e+05/1e+07 tokens | 102s
+Step 21 | code | mean reward 0.508 | math 5.66e+05/1e+07 code 5.64e+05/1e+07 tokens | 108s
+Step 22 | code | mean reward 0.570 | math 5.66e+05/1e+07 code 6.13e+05/1e+07 tokens | 112s
+Step 23 | math | mean reward 0.027 | math 6.16e+05/1e+07 code 6.13e+05/1e+07 tokens | 115s
+Step 24 | code | mean reward 0.359 | math 6.16e+05/1e+07 code 6.66e+05/1e+07 tokens | 125s
+Step 25 | math | mean reward 0.082 | math 6.7e+05/1e+07 code 6.66e+05/1e+07 tokens | 128s
+Step 26 | code | mean reward 0.527 | math 6.7e+05/1e+07 code 7.16e+05/1e+07 tokens | 137s
+Step 27 | math | mean reward 0.031 | math 7.2e+05/1e+07 code 7.16e+05/1e+07 tokens | 139s
+Step 28 | code | mean reward 0.484 | math 7.2e+05/1e+07 code 7.72e+05/1e+07 tokens | 145s
+Step 29 | math | mean reward 0.062 | math 7.75e+05/1e+07 code 7.72e+05/1e+07 tokens | 148s
+Step 30 | code | mean reward 0.445 | math 7.75e+05/1e+07 code 8.24e+05/1e+07 tokens | 153s
+Step 31 | math | mean reward 0.059 | math 8.23e+05/1e+07 code 8.24e+05/1e+07 tokens | 156s
+Step 32 | math | mean reward 0.051 | math 8.71e+05/1e+07 code 8.24e+05/1e+07 tokens | 159s
+Step 33 | code | mean reward 0.617 | math 8.71e+05/1e+07 code 8.76e+05/1e+07 tokens | 164s
+Step 34 | math | mean reward 0.070 | math 9.19e+05/1e+07 code 8.76e+05/1e+07 tokens | 167s
+Step 35 | code | mean reward 0.520 | math 9.19e+05/1e+07 code 9.26e+05/1e+07 tokens | 173s
+Step 36 | math | mean reward 0.090 | math 9.68e+05/1e+07 code 9.26e+05/1e+07 tokens | 176s
+Step 37 | code | mean reward 0.383 | math 9.68e+05/1e+07 code 9.79e+05/1e+07 tokens | 181s
+Step 38 | math | mean reward 0.047 | math 1.01e+06/1e+07 code 9.79e+05/1e+07 tokens | 184s
+Step 39 | code | mean reward 0.492 | math 1.01e+06/1e+07 code 1.03e+06/1e+07 tokens | 192s
+Step 40 | math | mean reward 0.035 | math 1.07e+06/1e+07 code 1.03e+06/1e+07 tokens | 195s
+Step 41 | code | mean reward 0.496 | math 1.07e+06/1e+07 code 1.08e+06/1e+07 tokens | 200s
+Step 42 | math | mean reward 0.035 | math 1.12e+06/1e+07 code 1.08e+06/1e+07 tokens | 203s
+Step 43 | code | mean reward 0.410 | math 1.12e+06/1e+07 code 1.14e+06/1e+07 tokens | 209s
+Step 44 | math | mean reward 0.066 | math 1.17e+06/1e+07 code 1.14e+06/1e+07 tokens | 212s
+Step 45 | code | mean reward 0.391 | math 1.17e+06/1e+07 code 1.19e+06/1e+07 tokens | 223s
+Step 46 | math | mean reward 0.074 | math 1.22e+06/1e+07 code 1.19e+06/1e+07 tokens | 226s
+Step 47 | code | mean reward 0.496 | math 1.22e+06/1e+07 code 1.24e+06/1e+07 tokens | 231s
+Step 48 | math | mean reward 0.070 | math 1.27e+06/1e+07 code 1.24e+06/1e+07 tokens | 234s
+Step 49 | code | mean reward 0.465 | math 1.27e+06/1e+07 code 1.3e+06/1e+07 tokens | 240s
+Step 50 | math | mean reward 0.035 | math 1.32e+06/1e+07 code 1.3e+06/1e+07 tokens | 243s
+Step 51 | code | mean reward 0.484 | math 1.32e+06/1e+07 code 1.34e+06/1e+07 tokens | 254s
+Step 52 | math | mean reward 0.051 | math 1.37e+06/1e+07 code 1.34e+06/1e+07 tokens | 257s
+Step 53 | code | mean reward 0.523 | math 1.37e+06/1e+07 code 1.39e+06/1e+07 tokens | 266s
+Step 54 | math | mean reward 0.066 | math 1.42e+06/1e+07 code 1.39e+06/1e+07 tokens | 269s
+Step 55 | code | mean reward 0.426 | math 1.42e+06/1e+07 code 1.44e+06/1e+07 tokens | 279s
+Step 56 | math | mean reward 0.074 | math 1.46e+06/1e+07 code 1.44e+06/1e+07 tokens | 282s
+Step 57 | code | mean reward 0.430 | math 1.46e+06/1e+07 code 1.5e+06/1e+07 tokens | 292s
+Step 58 | math | mean reward 0.094 | math 1.51e+06/1e+07 code 1.5e+06/1e+07 tokens | 295s
+Step 59 | code | mean reward 0.441 | math 1.51e+06/1e+07 code 1.55e+06/1e+07 tokens | 305s
+Step 60 | math | mean reward 0.051 | math 1.56e+06/1e+07 code 1.55e+06/1e+07 tokens | 308s
+Step 61 | code | mean reward 0.676 | math 1.56e+06/1e+07 code 1.6e+06/1e+07 tokens | 317s
+Step 62 | math | mean reward 0.109 | math 1.61e+06/1e+07 code 1.6e+06/1e+07 tokens | 320s
+Step 63 | code | mean reward 0.449 | math 1.61e+06/1e+07 code 1.65e+06/1e+07 tokens | 335s
+Step 64 | math | mean reward 0.047 | math 1.65e+06/1e+07 code 1.65e+06/1e+07 tokens | 338s
+Step 65 | code | mean reward 0.266 | math 1.65e+06/1e+07 code 1.71e+06/1e+07 tokens | 348s
+Step 66 | math | mean reward 0.059 | math 1.7e+06/1e+07 code 1.71e+06/1e+07 tokens | 351s
+Step 67 | math | mean reward 0.098 | math 1.75e+06/1e+07 code 1.71e+06/1e+07 tokens | 354s
+Step 68 | code | mean reward 0.461 | math 1.75e+06/1e+07 code 1.76e+06/1e+07 tokens | 364s
+Step 69 | math | mean reward 0.098 | math 1.79e+06/1e+07 code 1.76e+06/1e+07 tokens | 367s
+Step 70 | code | mean reward 0.520 | math 1.79e+06/1e+07 code 1.8e+06/1e+07 tokens | 376s
+Step 71 | math | mean reward 0.109 | math 1.83e+06/1e+07 code 1.8e+06/1e+07 tokens | 379s
+Step 72 | code | mean reward 0.504 | math 1.83e+06/1e+07 code 1.86e+06/1e+07 tokens | 388s
+Step 73 | math | mean reward 0.102 | math 1.88e+06/1e+07 code 1.86e+06/1e+07 tokens | 391s
+Step 74 | code | mean reward 0.422 | math 1.88e+06/1e+07 code 1.91e+06/1e+07 tokens | 397s
+Step 75 | math | mean reward 0.059 | math 1.93e+06/1e+07 code 1.91e+06/1e+07 tokens | 400s
+Step 76 | code | mean reward 0.520 | math 1.93e+06/1e+07 code 1.96e+06/1e+07 tokens | 405s
+Step 77 | math | mean reward 0.125 | math 1.97e+06/1e+07 code 1.96e+06/1e+07 tokens | 408s
+Step 78 | code | mean reward 0.527 | math 1.97e+06/1e+07 code 2e+06/1e+07 tokens | 418s
+Step 79 | math | mean reward 0.137 | math 2.01e+06/1e+07 code 2e+06/1e+07 tokens | 421s
+Step 80 | code | mean reward 0.324 | math 2.01e+06/1e+07 code 2.06e+06/1e+07 tokens | 431s
+Step 81 | math | mean reward 0.059 | math 2.06e+06/1e+07 code 2.06e+06/1e+07 tokens | 433s
+Step 82 | code | mean reward 0.480 | math 2.06e+06/1e+07 code 2.11e+06/1e+07 tokens | 439s
+Step 83 | math | mean reward 0.156 | math 2.11e+06/1e+07 code 2.11e+06/1e+07 tokens | 442s
+Step 84 | math | mean reward 0.016 | math 2.16e+06/1e+07 code 2.11e+06/1e+07 tokens | 445s
+Step 85 | code | mean reward 0.594 | math 2.16e+06/1e+07 code 2.15e+06/1e+07 tokens | 451s
+Step 86 | code | mean reward 0.586 | math 2.16e+06/1e+07 code 2.21e+06/1e+07 tokens | 457s
+Step 87 | math | mean reward 0.168 | math 2.2e+06/1e+07 code 2.21e+06/1e+07 tokens | 460s
+Step 88 | math | mean reward 0.090 | math 2.24e+06/1e+07 code 2.21e+06/1e+07 tokens | 463s
+Step 89 | code | mean reward 0.316 | math 2.24e+06/1e+07 code 2.26e+06/1e+07 tokens | 468s
+Step 90 | math | mean reward 0.066 | math 2.29e+06/1e+07 code 2.26e+06/1e+07 tokens | 471s
+Step 91 | code | mean reward 0.527 | math 2.29e+06/1e+07 code 2.31e+06/1e+07 tokens | 482s
+Step 92 | math | mean reward 0.066 | math 2.33e+06/1e+07 code 2.31e+06/1e+07 tokens | 485s
+Step 93 | code | mean reward 0.453 | math 2.33e+06/1e+07 code 2.36e+06/1e+07 tokens | 491s
+Step 94 | math | mean reward 0.113 | math 2.37e+06/1e+07 code 2.36e+06/1e+07 tokens | 493s
+Step 95 | code | mean reward 0.516 | math 2.37e+06/1e+07 code 2.41e+06/1e+07 tokens | 499s
+Step 96 | math | mean reward 0.109 | math 2.42e+06/1e+07 code 2.41e+06/1e+07 tokens | 502s
+Step 97 | code | mean reward 0.445 | math 2.42e+06/1e+07 code 2.46e+06/1e+07 tokens | 512s
+Step 98 | math | mean reward 0.129 | math 2.46e+06/1e+07 code 2.46e+06/1e+07 tokens | 515s
+Step 99 | math | mean reward 0.090 | math 2.5e+06/1e+07 code 2.46e+06/1e+07 tokens | 517s
+Step 100 | code | mean reward 0.391 | math 2.5e+06/1e+07 code 2.52e+06/1e+07 tokens | 528s

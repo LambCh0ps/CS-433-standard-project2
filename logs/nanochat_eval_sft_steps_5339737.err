@@ -1,0 +1,18 @@
+2026-12-15 14:05:08,822 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 1
+2026-12-15 14:05:08,823 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code with step 25
+2026-12-15 14:05:09,869 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 14, 'n_head': 7, 'n_kv_head': 7, 'n_embd': 896, 'window_pattern': 'L'}
+2026-12-15 14:06:07,451 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 1
+2026-12-15 14:06:07,451 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code with step 50
+2026-12-15 14:06:08,121 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 14, 'n_head': 7, 'n_kv_head': 7, 'n_embd': 896, 'window_pattern': 'L'}
+2026-12-15 14:07:09,048 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 1
+2026-12-15 14:07:09,049 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code with step 75
+2026-12-15 14:07:09,686 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 14, 'n_head': 7, 'n_kv_head': 7, 'n_embd': 896, 'window_pattern': 'L'}
+2026-12-15 14:08:07,637 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 1
+2026-12-15 14:08:07,637 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code with step 100
+2026-12-15 14:08:08,393 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 14, 'n_head': 7, 'n_kv_head': 7, 'n_embd': 896, 'window_pattern': 'L'}
+2026-12-15 14:09:15,246 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 1
+2026-12-15 14:09:15,246 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code with step 125
+2026-12-15 14:09:16,041 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 14, 'n_head': 7, 'n_kv_head': 7, 'n_embd': 896, 'window_pattern': 'L'}
+2026-12-15 14:10:24,254 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 1
+2026-12-15 14:10:24,256 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code with step 150
+2026-12-15 14:10:25,125 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 14, 'n_head': 7, 'n_kv_head': 7, 'n_embd': 896, 'window_pattern': 'L'}

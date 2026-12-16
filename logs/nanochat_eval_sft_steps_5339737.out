@@ -1,0 +1,150 @@
+Autodetected device type: cuda
+Model: sft:d14_code:25 | official solver | config: {'num_samples': 1, 'temperature': 0.0, 'top_k': 50, 'max_new_tokens': 512, 'math_aggregation': 'first', 'code_selection': 'first'}
+Evaluating on 638 problems from data/val
+  [256/638] running accuracy 10.55% | 22s
+  [512/638] running accuracy 17.58% | 42s
+  [638/638] running accuracy 17.55% | 52s
+================================================================================
+              code/mbpp_easy:   5.49%  (n=91)
+            code/python_math:  37.00%  (n=200)
+             math/arithmetic:  12.00%  (n=200)
+             math/gsm8k_easy:   6.12%  (n=147)
+                 family code:  21.25%
+                 family math:   9.06%
+                 FINAL SCORE:  15.15
+--------------------------------------------------------------------------------
+      inference tokens: mean 269 / max 648 per problem (allowance 16,384; inference FLOPs, not charged: 9.10e+10 per problem)
+            C_pretrain: 2.678e+18 FLOPs ( 89.26% of budget)
+                 C_SFT: 1.494e+16 FLOPs (  0.50% of budget)
+                  C_RL: 0.000e+00 FLOPs (  0.00% of budget)
+               C_total: 2.693e+18 FLOPs ( 89.76% of budget B=3.0e+18)
+                status: OK, within budget
+     C_data (not in B): 0.000e+00 FLOPs declared for data selection
+Evaluation time: 52s
+Wrote results/sft_d14_code_s25.json
+Wrote results/sft_d14_code_s25_outputs.jsonl
+Autodetected device type: cuda
+Model: sft:d14_code:50 | official solver | config: {'num_samples': 1, 'temperature': 0.0, 'top_k': 50, 'max_new_tokens': 512, 'math_aggregation': 'first', 'code_selection': 'first'}
+Evaluating on 638 problems from data/val
+  [256/638] running accuracy 6.64% | 21s
+  [512/638] running accuracy 8.01% | 45s
+  [638/638] running accuracy 7.52% | 58s
+================================================================================
+              code/mbpp_easy:   1.10%  (n=91)
+            code/python_math:  12.50%  (n=200)
+             math/arithmetic:   7.00%  (n=200)
+             math/gsm8k_easy:   5.44%  (n=147)
+                 family code:   6.80%
+                 family math:   6.22%
+                 FINAL SCORE:   6.51
+--------------------------------------------------------------------------------
+      inference tokens: mean 344 / max 802 per problem (allowance 16,384; inference FLOPs, not charged: 1.17e+11 per problem)
+            C_pretrain: 2.678e+18 FLOPs ( 89.26% of budget)
+                 C_SFT: 2.987e+16 FLOPs (  1.00% of budget)
+                  C_RL: 0.000e+00 FLOPs (  0.00% of budget)
+               C_total: 2.708e+18 FLOPs ( 90.25% of budget B=3.0e+18)
+                status: OK, within budget
+     C_data (not in B): 0.000e+00 FLOPs declared for data selection
+Evaluation time: 58s
+Wrote results/sft_d14_code_s50.json
+Wrote results/sft_d14_code_s50_outputs.jsonl
+Autodetected device type: cuda
+Model: sft:d14_code:75 | official solver | config: {'num_samples': 1, 'temperature': 0.0, 'top_k': 50, 'max_new_tokens': 512, 'math_aggregation': 'first', 'code_selection': 'first'}
+Evaluating on 638 problems from data/val
+  [256/638] running accuracy 3.52% | 20s
+  [512/638] running accuracy 16.41% | 41s
+  [638/638] running accuracy 16.61% | 52s
+================================================================================
+              code/mbpp_easy:   4.40%  (n=91)
+            code/python_math:  45.50%  (n=200)
+             math/arithmetic:   3.50%  (n=200)
+             math/gsm8k_easy:   2.72%  (n=147)
+                 family code:  24.95%
+                 family math:   3.11%
+                 FINAL SCORE:  14.03
+--------------------------------------------------------------------------------
+      inference tokens: mean 289 / max 802 per problem (allowance 16,384; inference FLOPs, not charged: 9.80e+10 per problem)
+            C_pretrain: 2.678e+18 FLOPs ( 89.26% of budget)
+                 C_SFT: 4.481e+16 FLOPs (  1.49% of budget)
+                  C_RL: 0.000e+00 FLOPs (  0.00% of budget)
+               C_total: 2.723e+18 FLOPs ( 90.75% of budget B=3.0e+18)
+                status: OK, within budget
+     C_data (not in B): 0.000e+00 FLOPs declared for data selection
+Evaluation time: 52s
+Wrote results/sft_d14_code_s75.json
+Wrote results/sft_d14_code_s75_outputs.jsonl
+Autodetected device type: cuda
+Model: sft:d14_code:100 | official solver | config: {'num_samples': 1, 'temperature': 0.0, 'top_k': 50, 'max_new_tokens': 512, 'math_aggregation': 'first', 'code_selection': 'first'}
+Evaluating on 638 problems from data/val
+  [256/638] running accuracy 7.81% | 15s
+  [512/638] running accuracy 24.02% | 33s
+  [638/638] running accuracy 23.51% | 64s
+================================================================================
+              code/mbpp_easy:   4.40%  (n=91)
+            code/python_math:  58.50%  (n=200)
+             math/arithmetic:   9.50%  (n=200)
+             math/gsm8k_easy:   6.80%  (n=147)
+                 family code:  31.45%
+                 family math:   8.15%
+                 FINAL SCORE:  19.80
+--------------------------------------------------------------------------------
+      inference tokens: mean 209 / max 802 per problem (allowance 16,384; inference FLOPs, not charged: 7.04e+10 per problem)
+            C_pretrain: 2.678e+18 FLOPs ( 89.26% of budget)
+                 C_SFT: 5.974e+16 FLOPs (  1.99% of budget)
+                  C_RL: 0.000e+00 FLOPs (  0.00% of budget)
+               C_total: 2.738e+18 FLOPs ( 91.25% of budget B=3.0e+18)
+                status: OK, within budget
+     C_data (not in B): 0.000e+00 FLOPs declared for data selection
+Evaluation time: 64s
+Wrote results/sft_d14_code_s100.json
+Wrote results/sft_d14_code_s100_outputs.jsonl
+Autodetected device type: cuda
+Model: sft:d14_code:125 | official solver | config: {'num_samples': 1, 'temperature': 0.0, 'top_k': 50, 'max_new_tokens': 512, 'math_aggregation': 'first', 'code_selection': 'first'}
+Evaluating on 638 problems from data/val
+  [256/638] running accuracy 10.16% | 15s
+  [512/638] running accuracy 26.37% | 31s
+  [638/638] running accuracy 26.02% | 61s
+================================================================================
+              code/mbpp_easy:   5.49%  (n=91)
+            code/python_math:  63.50%  (n=200)
+             math/arithmetic:   8.00%  (n=200)
+             math/gsm8k_easy:  12.24%  (n=147)
+                 family code:  34.50%
+                 family math:  10.12%
+                 FINAL SCORE:  22.31
+--------------------------------------------------------------------------------
+      inference tokens: mean 187 / max 802 per problem (allowance 16,384; inference FLOPs, not charged: 6.27e+10 per problem)
+            C_pretrain: 2.678e+18 FLOPs ( 89.26% of budget)
+                 C_SFT: 7.468e+16 FLOPs (  2.49% of budget)
+                  C_RL: 0.000e+00 FLOPs (  0.00% of budget)
+               C_total: 2.752e+18 FLOPs ( 91.75% of budget B=3.0e+18)
+                status: OK, within budget
+     C_data (not in B): 0.000e+00 FLOPs declared for data selection
+Evaluation time: 61s
+Wrote results/sft_d14_code_s125.json
+Wrote results/sft_d14_code_s125_outputs.jsonl
+Autodetected device type: cuda
+Model: sft:d14_code:150 | official solver | config: {'num_samples': 1, 'temperature': 0.0, 'top_k': 50, 'max_new_tokens': 512, 'math_aggregation': 'first', 'code_selection': 'first'}
+Evaluating on 638 problems from data/val
+  [256/638] running accuracy 13.28% | 14s
+  [512/638] running accuracy 27.54% | 31s
+  [638/638] running accuracy 26.65% | 41s
+================================================================================
+              code/mbpp_easy:   5.49%  (n=91)
+            code/python_math:  59.50%  (n=200)
+             math/arithmetic:  14.50%  (n=200)
+             math/gsm8k_easy:  11.56%  (n=147)
+                 family code:  32.50%
+                 family math:  13.03%
+                 FINAL SCORE:  22.76
+--------------------------------------------------------------------------------
+      inference tokens: mean 182 / max 802 per problem (allowance 16,384; inference FLOPs, not charged: 6.11e+10 per problem)
+            C_pretrain: 2.678e+18 FLOPs ( 89.26% of budget)
+                 C_SFT: 8.962e+16 FLOPs (  2.99% of budget)
+                  C_RL: 0.000e+00 FLOPs (  0.00% of budget)
+               C_total: 2.767e+18 FLOPs ( 92.25% of budget B=3.0e+18)
+                status: OK, within budget
+     C_data (not in B): 0.000e+00 FLOPs declared for data selection
+Evaluation time: 41s
+Wrote results/sft_d14_code_s150.json
+Wrote results/sft_d14_code_s150_outputs.jsonl

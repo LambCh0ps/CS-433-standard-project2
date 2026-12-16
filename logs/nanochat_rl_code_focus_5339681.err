@@ -1,0 +1,28 @@
+2026-12-15 14:09:22,066 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 4
+2026-12-15 14:09:22,072 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code with step 150
+2026-12-15 14:09:26,122 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 14, 'n_head': 7, 'n_kv_head': 7, 'n_embd': 896, 'window_pattern': 'L'}
+2026-12-15 14:18:25,041 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code_m1c1/model_000100.pt
+2026-12-15 14:18:25,043 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code_m1c1/meta_000100.json
+2026-12-15 14:25:35,166 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code_m1c1/model_000200.pt
+2026-12-15 14:25:35,174 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code_m1c1/meta_000200.json
+2026-12-15 14:32:37,259 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code_m1c1/model_000300.pt
+2026-12-15 14:32:37,265 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code_m1c1/meta_000300.json
+2026-12-15 14:39:34,587 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code_m1c1/model_000400.pt
+2026-12-15 14:39:34,589 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code_m1c1/meta_000400.json
+2026-12-15 14:40:45,694 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code_m1c1/model_000417.pt
+2026-12-15 14:40:45,695 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code_m1c1/meta_000417.json
+2026-12-15 14:41:18,121 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 4
+2026-12-15 14:41:18,121 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code_m1c1 with step 100
+2026-12-15 14:41:20,034 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 14, 'n_head': 7, 'n_kv_head': 7, 'n_embd': 896, 'window_pattern': 'L'}
+2026-12-15 14:41:41,147 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 4
+2026-12-15 14:41:41,147 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code_m1c1 with step 200
+2026-12-15 14:41:42,686 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 14, 'n_head': 7, 'n_kv_head': 7, 'n_embd': 896, 'window_pattern': 'L'}
+2026-12-15 14:42:08,365 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 4
+2026-12-15 14:42:08,365 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code_m1c1 with step 300
+2026-12-15 14:42:09,667 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 14, 'n_head': 7, 'n_kv_head': 7, 'n_embd': 896, 'window_pattern': 'L'}
+2026-12-15 14:42:48,917 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 4
+2026-12-15 14:42:48,917 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code_m1c1 with step 400
+2026-12-15 14:42:49,369 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 14, 'n_head': 7, 'n_kv_head': 7, 'n_embd': 896, 'window_pattern': 'L'}
+2026-12-15 14:43:09,143 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 4
+2026-12-15 14:43:09,143 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code_m1c1 with step 417
+2026-12-15 14:43:09,547 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 14, 'n_head': 7, 'n_kv_head': 7, 'n_embd': 896, 'window_pattern': 'L'}

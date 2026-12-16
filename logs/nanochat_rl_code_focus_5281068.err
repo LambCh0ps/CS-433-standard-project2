@@ -1,0 +1,124 @@
+2026-12-13 09:33:01,734 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 4
+2026-12-13 09:33:01,735 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code with step 100
+2026-12-13 09:33:05,189 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 14, 'n_head': 7, 'n_kv_head': 7, 'n_embd': 896, 'window_pattern': 'L'}
+2026-12-13 09:33:29,905 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 4
+2026-12-13 09:33:29,905 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code with step 200
+2026-12-13 09:33:31,321 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 14, 'n_head': 7, 'n_kv_head': 7, 'n_embd': 896, 'window_pattern': 'L'}
+2026-12-13 09:34:09,918 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 4
+2026-12-13 09:34:09,919 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code with step 300
+2026-12-13 09:34:11,553 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 14, 'n_head': 7, 'n_kv_head': 7, 'n_embd': 896, 'window_pattern': 'L'}
+2026-12-13 09:34:50,108 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 4
+2026-12-13 09:34:50,108 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code with step 400
+2026-12-13 09:34:51,664 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 14, 'n_head': 7, 'n_kv_head': 7, 'n_embd': 896, 'window_pattern': 'L'}
+2026-12-13 09:35:30,107 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 4
+2026-12-13 09:35:30,108 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code with step 500
+2026-12-13 09:35:31,629 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 14, 'n_head': 7, 'n_kv_head': 7, 'n_embd': 896, 'window_pattern': 'L'}
+2026-12-13 09:36:09,742 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 4
+2026-12-13 09:36:09,743 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code with step 600
+2026-12-13 09:36:11,058 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 14, 'n_head': 7, 'n_kv_head': 7, 'n_embd': 896, 'window_pattern': 'L'}
+2026-12-13 09:36:49,318 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 4
+2026-12-13 09:36:49,318 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code with step 700
+2026-12-13 09:36:50,598 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 14, 'n_head': 7, 'n_kv_head': 7, 'n_embd': 896, 'window_pattern': 'L'}
+2026-12-13 09:37:28,436 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 4
+2026-12-13 09:37:28,436 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code with step 717
+2026-12-13 09:37:29,795 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 14, 'n_head': 7, 'n_kv_head': 7, 'n_embd': 896, 'window_pattern': 'L'}
+2026-12-13 09:38:11,953 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 4
+2026-12-13 09:38:11,954 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code with step 150
+2026-12-13 09:38:15,682 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 14, 'n_head': 7, 'n_kv_head': 7, 'n_embd': 896, 'window_pattern': 'L'}
+2026-12-13 09:45:47,464 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code_m2c1/model_000100.pt
+2026-12-13 09:45:47,468 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code_m2c1/meta_000100.json
+2026-12-13 09:52:20,024 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code_m2c1/model_000200.pt
+2026-12-13 09:52:20,025 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code_m2c1/meta_000200.json
+2026-12-13 09:58:22,590 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code_m2c1/model_000300.pt
+2026-12-13 09:58:22,591 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code_m2c1/meta_000300.json
+2026-12-13 10:04:23,086 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code_m2c1/model_000400.pt
+2026-12-13 10:04:23,090 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code_m2c1/meta_000400.json
+2026-12-13 10:11:06,470 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code_m2c1/model_000500.pt
+2026-12-13 10:11:06,476 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code_m2c1/meta_000500.json
+2026-12-13 10:17:49,828 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code_m2c1/model_000600.pt
+2026-12-13 10:17:49,840 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code_m2c1/meta_000600.json
+2026-12-13 10:19:45,741 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code_m2c1/model_000631.pt
+2026-12-13 10:19:45,742 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code_m2c1/meta_000631.json
+2026-12-13 10:19:59,582 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 4
+2026-12-13 10:19:59,582 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code_m2c1 with step 100
+2026-12-13 10:20:00,153 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 14, 'n_head': 7, 'n_kv_head': 7, 'n_embd': 896, 'window_pattern': 'L'}
+2026-12-13 10:20:38,798 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 4
+2026-12-13 10:20:38,799 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code_m2c1 with step 200
+2026-12-13 10:20:39,197 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 14, 'n_head': 7, 'n_kv_head': 7, 'n_embd': 896, 'window_pattern': 'L'}
+2026-12-13 10:20:58,306 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 4
+2026-12-13 10:20:58,306 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code_m2c1 with step 300
+2026-12-13 10:20:58,724 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 14, 'n_head': 7, 'n_kv_head': 7, 'n_embd': 896, 'window_pattern': 'L'}
+2026-12-13 10:21:18,003 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 4
+2026-12-13 10:21:18,003 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code_m2c1 with step 400
+2026-12-13 10:21:18,469 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 14, 'n_head': 7, 'n_kv_head': 7, 'n_embd': 896, 'window_pattern': 'L'}
+2026-12-13 10:21:37,390 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 4
+2026-12-13 10:21:37,391 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code_m2c1 with step 500
+2026-12-13 10:21:37,855 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 14, 'n_head': 7, 'n_kv_head': 7, 'n_embd': 896, 'window_pattern': 'L'}
+2026-12-13 10:21:57,349 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 4
+2026-12-13 10:21:57,350 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code_m2c1 with step 600
+2026-12-13 10:21:57,781 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 14, 'n_head': 7, 'n_kv_head': 7, 'n_embd': 896, 'window_pattern': 'L'}
+2026-12-13 10:22:35,576 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 4
+2026-12-13 10:22:35,577 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /home/nstaehel/.cache/nanochat/chatrl_checkpoints/d14_code_m2c1 with step 631
+2026-12-13 10:22:36,020 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 14, 'n_head': 7, 'n_kv_head': 7, 'n_embd': 896, 'window_pattern': 'L'}
+2026-12-13 10:23:15,638 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 4
+2026-12-13 10:23:15,639 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /home/nstaehel/.cache/nanochat/chatsft_checkpoints/d14_code with step 150
+2026-12-13 10:23:18,633 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 14, 'n_head': 7, 'n_kv_head': 7, 'n_embd': 896, 'window_pattern': 'L'}
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/home/nstaehel/CS-433-standard-project2/.venv/lib/python3.10/site-packages/torch/serialization.py", line 967, in save
+[rank0]:     _save(
+[rank0]:   File "/home/nstaehel/CS-433-standard-project2/.venv/lib/python3.10/site-packages/torch/serialization.py", line 1268, in _save
+[rank0]:     zip_file.write_record(name, storage, num_bytes)
+[rank0]: RuntimeError: [enforce fail at inline_container.cc:858] . PytorchStreamWriter failed writing file data/4: file write failed
+
+[rank0]: During handling of the above exception, another exception occurred:
+
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/home/nstaehel/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+[rank0]:     return _run_code(code, main_globals, None,
+[rank0]:   File "/home/nstaehel/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/runpy.py", line 86, in _run_code
+[rank0]:     exec(code, run_globals)
+[rank0]:   File "/home/nstaehel/CS-433-standard-project2/scripts/chat_rl.py", line 152, in <module>
+[rank0]:     save(step)
+[rank0]:   File "/home/nstaehel/CS-433-standard-project2/scripts/chat_rl.py", line 91, in save
+[rank0]:     save_checkpoint(checkpoint_dir, step, model.state_dict(), None,
+[rank0]:   File "/home/nstaehel/CS-433-standard-project2/nanochat/checkpoint_manager.py", line 46, in save_checkpoint
+[rank0]:     torch.save(model_data, model_path)
+[rank0]:   File "/home/nstaehel/CS-433-standard-project2/.venv/lib/python3.10/site-packages/torch/serialization.py", line 966, in save
+[rank0]:     with _open_zipfile_writer(f) as opened_zipfile:
+[rank0]:   File "/home/nstaehel/CS-433-standard-project2/.venv/lib/python3.10/site-packages/torch/serialization.py", line 798, in __exit__
+[rank0]:     self.file_like.write_end_of_file()
+[rank0]: RuntimeError: [enforce fail at inline_container.cc:664] . unexpected pos 21376 vs 21268
+[rank0]:[W1213 10:32:07.575196321 ProcessGroupNCCL.cpp:1524] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+W1213 10:32:09.094000 2464350 torch/distributed/elastic/multiprocessing/api.py:908] Sending process 2464372 closing signal SIGTERM
+W1213 10:32:09.097000 2464350 torch/distributed/elastic/multiprocessing/api.py:908] Sending process 2464373 closing signal SIGTERM
+W1213 10:32:09.103000 2464350 torch/distributed/elastic/multiprocessing/api.py:908] Sending process 2464374 closing signal SIGTERM
+E1213 10:32:09.589000 2464350 torch/distributed/elastic/multiprocessing/api.py:882] failed (exitcode: 1) local_rank: 0 (pid: 2464371) of binary: /home/nstaehel/CS-433-standard-project2/.venv/bin/python
+Traceback (most recent call last):
+  File "/home/nstaehel/CS-433-standard-project2/.venv/bin/torchrun", line 10, in <module>
+    sys.exit(main())
+  File "/home/nstaehel/CS-433-standard-project2/.venv/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 357, in wrapper
+    return f(*args, **kwargs)
+  File "/home/nstaehel/CS-433-standard-project2/.venv/lib/python3.10/site-packages/torch/distributed/run.py", line 936, in main
+    run(args)
+  File "/home/nstaehel/CS-433-standard-project2/.venv/lib/python3.10/site-packages/torch/distributed/run.py", line 927, in run
+    elastic_launch(
+  File "/home/nstaehel/CS-433-standard-project2/.venv/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 156, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/home/nstaehel/CS-433-standard-project2/.venv/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 293, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+scripts.chat_rl FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-12-13_10:32:09
+  host      : kl018.kuma.cluster
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 2464371)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

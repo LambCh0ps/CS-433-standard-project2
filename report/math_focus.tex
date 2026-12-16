@@ -1,0 +1,46 @@
+\section{Introduction}
+To train a small language model for specific tasks, we managed our computing power carefully across three steps: pretraining, supervised fine-tuning (SFT) and reinforcement learning (RL). This was performed with the constraint of staying under a strict total budget of $3.0 \times 10^{18}$ FLOPs, a measure of total computer operations. Instead of splitting this budget evenly across every task from the beginning, we organize our work into three steps. The first step consists of pretraining a model \texttt{d14} on math and improve its ability to solve math problems using SFT and GRPO RL. We also check whether this math training helps the model write general Python code. At the same time, as the second step we trained a model specifically on computer code to see how much computing power is needed to write valid programs. Finally, the third step aimed to use what we learn from first and the second step, by combining math and code training. Instead of blindly splitting the data 50/50, we adjust the balance based on how well each subject transfers to the other.
+
+\section{Axis 1: Math Training}
+
+A model with 14 layers deep (\texttt{d14}) was chosen as the baseline because it aligns well with our strict budget of $3.0 \times 10^{18}$ FLOPs. Indeed, although a smaller model is cheaper to train and could run more training steps, the model is too small to solve math problems with multiple steps. A larger model is smarter, but it is so expensive to train that all the budgets would be used during pretraining, leaving nothing left for supervised fine-tuning (SFT) and reinforcement learning (RL).
+
+The budget was split across three stages. The first stage consists of performing a math pretraining of our model. We spent $98.04\%$ of the budget to train the model with math concepts, numbers and formulas. In the second stage we ran $40$ steps of SFT, using $0.80\%$ of the budget. The model was taught to show its work step-by-step and format the final answer clearly. Finally, the third stage was devoted to GRPO RL. We trained the model on $2 \times 10^{7}$ generated tokens, using $1.08\%$ of the budget. During this stage the model received a reward when it got the right final answer, reinforcing the model ability to solve problems properly without needing extra heavy helper models. In total, all three stages used $99.92\%$ of our strict budget of $3.0 \times 10^{18}$ FLOPs and $0.08\%$ is our unused margin (Figure~\ref{fig2}).
+
+Regarding the result, for each stage the model was tested on four benchmarks with $638$ problems in total. \texttt{Arithmetic} contains basic math problem, \texttt{GSM8K-Easy} gathers math word problems, \texttt{Python-Math} consists of solving math using short Python scripts and \texttt{MBPP-Easy} includes general Python coding tasks. The results are summarized in Table~\ref{tab:axe1_results} and illustrated in Figure~\ref{fig1}.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{lccccc}
+\toprule
+Training Stage & Arithmetic & GSM8K-Easy & Python-Math & MBPP-Easy & Overall Score \\
+\midrule
+Base (\texttt{d14}) & 11.50 & 4.30 & 19.68 & 0.00 & 8.87 \\
++ SFT (40 steps) & 9.00 & 6.80 & 27.00 & 1.10 & 10.98 \\
++ GRPO RL ($2 \times 10^7$ tokens) & 45.00 & 21.09 & 37.00 & 0.00 & 25.77 \\
+\midrule
+Net Gain ($\text{Base} \to \text{GRPO RL}$) & $+33.50$ & $+16.79$ & $+17.32$ & $0.00$ & $+16.90$ \\
+\bottomrule
+\end{tabular}
+\caption{Axis 1 (\texttt{d14}) benchmark accuracy (\%) across specialization stages on \texttt{data/val} (638 problems). Bold values denote the best score per benchmark.}
+\label{tab:axe1_results}
+\end{table}
+
+\begin{figure}[ht]
+\centering
+\begin{minipage}[b]{0.48\linewidth}
+    \centering
+    \includegraphics[width=\linewidth]{axe1_progression.pdf}
+    \caption{Accuracy progression across \texttt{Base}, \texttt{+ SFT (40 steps)}, and \texttt{+ GRPO RL ($2\times 10^7$ tokens)} for \texttt{d14}.}
+    \label{fig1}
+\end{minipage}
+\hfill
+\begin{minipage}[b]{0.48\linewidth}
+    \centering
+    \includegraphics[width=\linewidth]{axe1_flops_budget.pdf}
+    \caption{Compute budget breakdown for \texttt{d14} ($99.92\%$ of $3.0 \times 10^{18}$ FLOPs used).}
+    \label{fig2}
+\end{minipage}
+\end{figure}
+
+These results are meaningful for Axis 3, because for example by spending only $1.88\%$ of the budget on SFT and RL it nearly triples the overall score from $8.87\%$ to $25.77\%$. This increase is mostly due to GRPO RL that jumps from $10.98\%$ to $25.77\%$. After SFT  each answer was $265.5$ tokens long, highlighting long explanation. However, after RL the model gives shorter answer, dropping the answer to $185.4$ tokens. Also, with GRPO RL there are big improvements on math tasks, for example \texttt{Arithmetic} jumps from $9.00\%$ to $45.00\%$, and \texttt{GSM8K-Easy} increases from $6.80\%$ to $21.09\%$. Therefore, rewarding correct final answers of problems with clear math rules works very well. While \texttt{Python-Math} improves from $19.68\%$ to $37.00\%$, \texttt{MBPP-Easy} stays at $0.00\%$ after RL. We can conclude that writing short Python scripts to calculate numbers does not teach the model general coding. It highlights the importance to train the model with real code in Axis 3. However, Axis 3 would rather avoid a rigid 50/50 split and balances math and code data based on what each task needs, since math responds quickly to small amounts of fine-tuning while general coding requires broader practice.

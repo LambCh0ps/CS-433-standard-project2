@@ -1,0 +1,40 @@
+\section{Axis 2: Code Training}
+
+The code family (\texttt{Python-Math} and \texttt{MBPP-Easy}) counts for half of the overall score, and it is where the baseline is weakest. The provided \texttt{d12} baseline solves only $20.50\%$ of \texttt{Python-Math} and $1.10\%$ of \texttt{MBPP-Easy}, for an overall score of $7.00\%$, while using only $35.2\%$ of the budget. Axis 1 also showed that math training alone does not teach general coding (\texttt{MBPP-Easy} stays at $0.00\%$). The specific problem we address here is that the baseline model has seen almost no short, function-level Python during pretraining, so it cannot write the kind of programs the code tasks ask for. We therefore study how far a code-heavy data recipe can take a \texttt{d14} model under the same budget of $3.0 \times 10^{18}$ FLOPs, and how the RL tokens should be split between math and code.
+
+\paragraph{Pretraining data} The pretraining mixture is $40\%$ \texttt{fineweb}, $35\%$ filtered CodeParrot (\texttt{codeparrot\_q}, 10 shards) and $25\%$ \texttt{finemath} (8 shards) by token share. FineMath is included because the \texttt{Python-Math} questions are word problems. CodeParrot is passed through a rule-based filter (\texttt{my\_filters.python\_quality}) that keeps files resembling the target tasks: $200$ to $50{,}000$ characters, no ``auto-generated'' or ``do not edit'' marker in the header, at least one \texttt{def}, no line longer than $1{,}000$ characters, a mean line length of at most $100$, an alphabetic fraction of at least $0.25$ and a digit fraction of at most $0.2$. This removes $14.7\%$ of the $477{,}028$ files and exact deduplication removes $4{,}121$ more, leaving $400{,}605$ files ($\approx 0.72$B tokens, seen about $1.14$ times). Since the filter uses no model, $C_\text{data}=0$.
+
+\paragraph{Training pipeline} We pretrain a \texttt{d14} model (width $896$) on $2.35$B tokens ($4{,}482$ steps of $512 \times 1{,}024$ tokens, $14.3$ tokens per parameter), keeping the default context length, learning rates and Muon+AdamW optimiser. This stage uses $89.26\%$ of the budget, which leaves no room for a larger model: a \texttt{d16} would see at most $\approx 8$ tokens per parameter even with the whole budget. SFT then runs for $150$ steps ($2.99\%$ of the budget, learning rate decayed to 0 over the second half) on a code-heavy mixture of $221$K conversations: TinyGSM ($150$K Python solutions in the \texttt{Python-Math} format), Magicoder OSS-Instruct ($37.8$K), MBPP-train repeated $10$ times, GSM8K repeated twice and $15$K SmolTalk conversations. Finally, GRPO RL starts from the SFT model. We compare three splits of the RL tokens: \textbf{RL-code} ($10^7$ math + $3 \times 10^7$ code tokens), \textbf{RL-even} ($10^7$ + $10^7$) and \textbf{RL-math} ($2 \times 10^7$ + $10^7$). A checkpoint is saved every $100$ steps and evaluated on the $638$ validation problems (greedy decoding), and we keep the checkpoint with the best overall score. Only the RL steps up to that checkpoint count towards the budget.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{lcccccc}
+\toprule
+Model & Arithmetic & GSM8K-Easy & Python-Math & MBPP-Easy & Overall Score & Budget \\
+\midrule
+Baseline (\texttt{d12}) & 3.00 & 3.40 & 20.50 & 1.10 & 7.00 & 35.22 \\
+\texttt{d14} code + SFT (150 steps) & 17.00 & 11.60 & \textbf{59.00} & 4.40 & 22.99 & 92.25 \\
++ RL-code, end (717 steps) & 7.50 & 21.80 & 51.00 & \textbf{5.50} & 21.44 & 94.60 \\
++ RL-even, end (417 steps) & 20.00 & 23.10 & 58.00 & \textbf{5.50} & 26.66 & 93.46 \\
++ RL-math, end (631 steps) & 14.50 & \textbf{23.80} & 45.00 & \textbf{5.50} & 22.20 & 94.11 \\
++ RL-math, step 200 (selected) & \textbf{45.00} & 22.40 & 58.50 & 4.40 & \textbf{32.59} & 92.84 \\
+\midrule
+Net Gain ($\text{Baseline} \to \text{selected}$) & $+42.00$ & $+19.00$ & $+38.00$ & $+3.30$ & $+25.59$ & \\
+\bottomrule
+\end{tabular}
+\caption{Axis 2 benchmark accuracy (\%) on \texttt{data/val} (638 problems) and share of the $3.0 \times 10^{18}$ FLOPs budget used. Bold values denote the best score per benchmark. The bootstrap standard error of the overall score is $\approx 1.5$.}
+\label{tab:axe2_results}
+\end{table}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.6\linewidth]{figures/code_rl.pdf}
+\caption{Overall score (top) and code-family score (bottom) along the three RL runs, starting from the SFT model (step 0, dashed line).}
+\label{fig:axe2_rl}
+\end{figure}
+
+The results are summarized in Table~\ref{tab:axe2_results} and Figure~\ref{fig:axe2_rl}. The code-focused pretraining and SFT triple the code family score (from $10.80\%$ to $31.70\%$) and raise the overall score from $7.00\%$ to $22.99\%$. Almost all of this gain comes from \texttt{Python-Math}, which jumps from $20.50\%$ to $59.00\%$. However, \texttt{MBPP-Easy} stays very low ($4.40\%$, i.e.\ 4 of 91 problems). Note that this comparison changes the data, the model size and the SFT mixture at the same time, so we cannot attribute the gain to one of them alone.
+
+Contrary to math, RL does not improve code. No RL run beats the SFT model on the code family by more than noise at any checkpoint, and the long runs lose code accuracy (\texttt{Python-Math} drops to $51.00\%$ for RL-code and $45.00\%$ for RL-math). This happens even though the code reward is the denser signal (about $45\%$ of the samples are rewarded at the start, against $6\%$ for math), which suggests that RL fits the TinyGSM/MBPP training rewards in a way that does not carry over to the validation programs. RL does help math, mostly \texttt{Arithmetic}, which rises from $17.00\%$ to $45.00\%$ at step 200 of RL-math. These gains are fragile, since by the end of every run \texttt{Arithmetic} is back near its SFT level. Comparing the splits, extra code RL tokens do not help (RL-even beats RL-code at every checkpoint after step 100), whereas doubling the math tokens gives the best checkpoint overall. We therefore select RL-math at step 200, which reaches an overall score of $32.59\%$ ($+9.6 \pm 1.7$ over SFT, paired bootstrap) using $92.84\%$ of the budget. Since this checkpoint is chosen among 21 on the same validation set, its score is probably optimistic by about one standard error.
+
+For Axis 3, this shows that code skills come mainly from pretraining and SFT data, and that the RL tokens are better spent on math, with a 2:1 math to code ratio. The main remaining weakness is \texttt{MBPP-Easy}: neither Magicoder, MBPP in SFT nor MBPP rewards in RL moved it above $7.7\%$.
